@@ -1,4 +1,3 @@
-# Action Points
 When a character comes up in the [turn order](Taking-Turns), they receive 3 AP. They may spend these at any time between the beginning of their turn and the end of the round.
 
 Different actions have different AP costs, but the easiest rule to remember is that anything that requires a roll, except dodging, costs 2 AP.
