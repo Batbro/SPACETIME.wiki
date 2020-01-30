@@ -34,9 +34,9 @@ These times may overlap.  For example, a character who rests for 6 hours to reco
 * ## Fatigued
      When a character runs out of SP or FP they may choose to push themselves, fully replenishing one of these pools but imposing physical or mental fatigue on themselves.
 
-     Physical fatigue imposes disadvantage on all AGI and FIT rolls.
+     Physical fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all AGI and FIT rolls.
 
-     Mental fatigue imposes disadvantage on all KNO and PER rolls.
+     Mental fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all KNO and PER rolls.
 
      Fatigue is removed when a character rests for at least 1 hour.
 
