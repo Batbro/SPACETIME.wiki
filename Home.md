@@ -7,6 +7,7 @@
   * [Action Points](Action-Points)
   * [Healing & Harm](Healing-&-Harm)
   * [Time](Time)
+  * [Star Tokens](Star-Tokens)
 * Characters
   * [Creating A Character](Creating-A-Character)
   * [Species](Species)
