@@ -1,3 +1,3 @@
 * [Introduction](Introduction)
-* [How To Play](How To Play)
-** [Time](Time)
+* [How To Play](How-To-Play)
+* * [Time](Time)
