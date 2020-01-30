@@ -14,4 +14,4 @@ Knowledge is a measure of a character's ability to retain and recall information
 Perception is a measure of how keen a character's senses and intuition are. It's used to perform actions that require awareness and quick processing of information, such as aiming weapons, noticing small details, and intuiting people's intentions.
 
 # Luck
-Luck is a measure of a character's good fortune, and it is not used for any actions. The Luck die is added to rolls when they are critical successes, or when a player spends a [Star Token](Star-Tokens). It's also used to break ties in opposed rolls and turn order.
+Luck is a measure of a character's good fortune, and it is not used for any actions. The Luck die is added to rolls when they are [critical successes](Making-Rolls#criticals), or when a player spends a [Star Token](Star-Tokens). It's also used to break ties in opposed rolls and [turn order](Taking-Turns).
