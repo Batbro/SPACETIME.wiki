@@ -1,3 +1,5 @@
 * [Introduction](Introduction)
-* [How To Play](How-To-Play)
+* How to Play
+  * [Materials](Materials)
+  * [Playing The Game](Playing-The-Game)
   * [Time](Time)
