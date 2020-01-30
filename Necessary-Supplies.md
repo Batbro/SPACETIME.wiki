@@ -1,6 +1,4 @@
-# You Will Need
-
-## This Handbook
+## This Wiki
 Obviously
 
 ## The Commander
