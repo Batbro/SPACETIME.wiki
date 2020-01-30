@@ -4,5 +4,5 @@
   * [Playing The Game](Playing-The-Game)
   * [Making Rolls](Making-Rolls)
   * [Taking Turns](Taking-Turns)
-  * [Taking Action](Taking-Action)
+  * [Action Points](Action-Points)
   * [Time](Time)
