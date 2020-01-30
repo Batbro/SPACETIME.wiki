@@ -1,7 +1,7 @@
 # Creating Characters
 Before the adventure can begin, the players will each need to make characters to play. Players are encouraged to work together during character creation. Establishing a common goal and picking a diverse array of skill sets are great ways to improve team cohesion and synergy.
 
-Full details can be found in [Creating Characters.](Creating-Characters)
+Further details can be found in [Creating Characters.](Creating-Characters)
 
 # Setting the Scene
 Once everyone has their materials and characters, the Commander will begin by describing the setting in which the story takes place. Where the characters are, what they can see around them, what their first objective might be, all these and more are important details to establish before players might consider taking action.
@@ -9,12 +9,14 @@ Once everyone has their materials and characters, the Commander will begin by de
 # Taking Action
 When a player has an idea for what their character would do, they simply announce their intentions to the Commander. If the action is simple and there is nothing impeding the character from performing it, a roll is not required. If it's complex enough that failure is a possibility, the character must make a roll to determine whether or not they succeed.
 
+Further details can be found in [Taking Action.](Taking-Action)
+
 # Making Rolls
 Rolls are always made with two dice, usually taken from one of a character's attributes and another from one of their skills. The Commander will tell the player which ones are most appropriate for the action being attempted, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
 
 In order for a roll to succeed, the sum of the two dice must be greater than or equal to the action's difficulty, set by the Commander before the roll is made.
 
-Full details can be found in [Making Rolls.](Making-Rolls)
+Further details can be found in [Making Rolls.](Making-Rolls)
 
 # Rule 0
 This handbook provides all the basic rules for running and playing an adventure in Spacetime, but they are designed to be flexible in their application. The Commander is free to add, change, or ignore any rules to ensure a fair and fun game experience for everyone.
