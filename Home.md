@@ -24,7 +24,7 @@
   * [Talents](Talents)
   * [Experience](Experience)
 * Equipment
-  * (Credits)[Credits]
-  * (Watches)[Watches]
-  * (Gear)[Gear]
+  * [Credits](Credits)
+  * [Watches](Watches)
+  * [Gear](Gear)
 * Starships
