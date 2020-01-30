@@ -22,7 +22,7 @@
 # Optional Aids
 
 * ## Scratch Paper
-     For taking notes.
+     For taking notes or doing math.
 
 * ## Maps
      Star systems, planets, cities, everywhere the adventure goes!
@@ -31,10 +31,13 @@
      For those who want tactical gameplay and combat.
 
 * ## Tokens
-     For tracking pools or other resources.
+     For tracking [pools](pools) or other resources.
 
 * ## Item Cards
-     Index cards can work too.
+     For tracking [gear](gear). Index cards can work too.
+
+* ## Starship Sheet
+     If the characters have one.
 
 * ## Clock
-     For tracking [Time.](Time)
+     For tracking [time](Time).
