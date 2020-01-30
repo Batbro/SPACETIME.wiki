@@ -8,7 +8,8 @@
   * [Healing & Harm](Healing-&-Harm)
   * [Time](Time)
 * Characters
-  * Species
+  * [Creating A Character](Creating-A-Character)
+  * [Species](Species)
     * [Arban](Arban)
     * [Ferlings](Ferlings)
     * [Humans](Humans)
