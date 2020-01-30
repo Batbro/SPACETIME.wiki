@@ -2,4 +2,5 @@
 * How to Play
   * [Materials](Materials)
   * [Playing The Game](Playing-The-Game)
+  * [Making Rolls](Making-Rolls)
   * [Time](Time)
