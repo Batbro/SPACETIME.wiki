@@ -37,4 +37,4 @@ For tracking pools or other resources.
 Index cards can work too.
 
 ## Clock
-See [Keeping Time](Keeping Time)
+See [Time](Time)
