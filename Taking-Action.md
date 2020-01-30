@@ -5,19 +5,29 @@ Different actions have different AP costs, but the easiest rule to remember is t
 
 ## 0 AP
 * ### Drop
+      Release hold of something.
 * ### Fall Prone
+      Assuming there's gravity.
 * ### Speak
+      Talk is cheap, but not if it needs a roll; then it's Use Skill.
 
 ## 1 AP
 * ### Move
+      Travel up to one's speed, or 2x that amount for 1 SP per action.
 * ### Stand Up
+      Get up offa that thing.
 * ### Dodge
+      Use AGI + Reflex to make an opposing roll for an attack.
 * ### Retrieve/Stow
+      Switching what gear is currently being held.
 * ### Interact With
+      Open, close, push, pull, or press almost anything.
 * ### Build FP/SP
+      Gird oneself for great effort.
 
 ## 2 AP
 * ### Use [Skill](Skills)
+      Anything and everything else that requires making a roll.
 
 # Readying Actions
 A character may choose to ready an action to be performed when specific  conditions are met.
