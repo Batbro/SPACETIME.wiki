@@ -12,7 +12,7 @@
 * ## Dice
      Spacetime is played with an array of dice ranging from 2 to 12-sided, abbreviated as d2, d4, d6, d8, d10, and d12. Most rolls require 2 dice, so having at least 2 of each is recommended.
 
-A coin or other die with an even number of sides may be used in place of a d2 (heads or odd numbers=1, tails or even numbers=2).
+     A coin or other die with an even number of sides may be used in place of a d2 (heads or odd numbers=1, tails or even numbers=2).
 
 * ## Character Sheets
      At least one for each player.
