@@ -4,6 +4,16 @@ It is influenced by the complexity of the action, the circumstances under which 
 
 Average difficulty for any action is 8; this is a good value to default to when in doubt.
 
+|Difficulty|Roll |
+|----------|-----|
+|Trivial   |3-5  |
+|Easy      |6-7  |
+|Average   |8    |
+|Complex   |9-10 |
+|Hard      |11-13|
+|Master    |14-17|
+|Legendary |18+  |
+
 # Modifiers
 The difficulty of any given action can change from moment to moment as the situation does, and modifiers are used to reflect this. The Commander applies appropriate modifiers to the base difficulty before announcing the final value.
 
