@@ -1,1 +1,1 @@
-Welcome to the SPACETIME wiki!
+[Introduction](introduction)
