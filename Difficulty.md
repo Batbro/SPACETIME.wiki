@@ -22,4 +22,4 @@ The character's very surroundings may be used as a modifier to represent hazards
 A character may choose to increase or decrease their attempted degree of accuracy to modify the roll's difficulty. For example, laying down suppressing fire in an area is easier than aiming for an person, which is easier than aiming for that person's left eye.
 
 ## Time
-Characters may change the amount of time they allocate to a task to modify its difficulty. Hastening one's efforts naturally makes things harder, while taking one's time eases things. See Keeping Time for further details.
+Characters may change the amount of time they allocate to a task to modify its difficulty. Hastening one's efforts naturally makes things harder, while taking one's time eases things. See [Time](Time) for further details.
