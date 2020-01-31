@@ -1,0 +1,52 @@
+Talents are purchasable specializations for characters, each providing unique bonuses to specific actions or abilities. Characters may purchase as many talents as they can afford, and can learn new ones after character creation is complete, but they may only purchase each talent once.
+
+Every talent costs 100 XP.
+
+# Quickdraw
+The character may retrieve and stow gear they are holding for 0 AP.
+
+# Dual-Wield
+If the character is holding two weapons, they may use both when making an attack. Roll for each weapon separately.
+
+# Longshot
+The character doesn't suffer disadvantage when using ranged weapons above their base range.
+
+# Point Blank
+The character doesn't suffer disadvantage when using ranged weapons at close range.
+
+# Nimble
+The character may divide their move actions into smaller movements totalling the character's speed.
+
+# Speedy
+The character's base speed increases by 1m.
+
+# Hoarder
+The character's base carry capacity increases by 10kg.
+
+# Brawler
+The character may use their FIT die for unarmed damage.
+
+# Upgrade
+_Robot Only_
+
+The character may select an additional robot creation talent.
+
+# Acuity
+_Xel Only_
+
+The character's telekinesis can lift an additional 5kg and at an additional 10m range.
+
+# Meat Shield
+_Ferling Only_
+
+The character may use medium or larger characters as cover.
+
+# Hard Shell
+_Scray Only_
+
+The character's carapace damage reduction increases by 1.
+
+# Natural Remedy
+_Arban Only_
+
+The character has advantage on rolls to heal themselves or anyone else with their regenerative sap.
