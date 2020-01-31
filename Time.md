@@ -1,6 +1,10 @@
 Every planet operates on a unique calendar, so to better coordinate their interstellar efforts, the people of the Network have adopted a timekeeping standard for use across all systems. The current star date is measured in the number of seconds elapsed since first contact between the Arban and Xel.
 
-A fully-formatted star date is written as Year.Day.Hour.Minute.Second, with there being 60 seconds in a minute, 60 minutes in an hour, 30 hours in a day, and 300 days in a year.
+A fully-formatted star date is written as
+
+**YEAR.DAY.HOUR.MINUTE.SECONDS**
+
+with there being 60 seconds in a minute, 60 minutes in an hour, 30 hours in a day, and 300 days in a year.
 
 # Keeping Time
 Different actions take different amounts of time, and any good story will have pacing that changes as the tension rises and falls. How much time exactly passes between events is largely up to a mix of player initiative and the Commander's judgment.
