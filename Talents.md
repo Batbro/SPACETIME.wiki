@@ -17,7 +17,7 @@ The character doesn't suffer disadvantage when using ranged weapons at close ran
 # Nimble
 The character may divide their move actions into smaller movements totalling the character's speed.
 
-# Speedy
+# Runner
 The character's base speed increases by 1m.
 
 # Hoarder
@@ -50,3 +50,8 @@ The character's carapace damage reduction increases by 1.
 _Arban Only_
 
 The character has advantage on rolls to heal themselves or anyone else with their regenerative sap.
+
+# ??????
+_Human Only_
+
+I dunno stamina or something
