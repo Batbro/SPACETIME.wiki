@@ -1,5 +1,5 @@
 # Details
-**Root World:** Aepra
+**Root World:** Aepra, Leyev System
 
 **Size:** Medium, 2-2.5m, 100kg
 
