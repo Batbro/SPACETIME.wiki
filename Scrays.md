@@ -7,11 +7,11 @@
 
 |**Maturity**|**Years**|
 |------------|---------|
-|Infant      |0-10     |
-|Child       |10-30    |
-|Adolescent  |30-40    |
-|Adult       |40-150   |
-|Elder       |150+     |
+|Infant      |0-8      |
+|Child       |8-18     |
+|Adolescent  |18-30    |
+|Adult       |30-100   |
+|Elder       |100+     |
 
 # Culture
 
