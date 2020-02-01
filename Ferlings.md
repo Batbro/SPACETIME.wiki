@@ -1,5 +1,5 @@
 # Details
-**Root World:** Temhob
+**Root World:** Temhob, Subban System
 
 **Size:** Small, 1-1.5m, 20kg
 
