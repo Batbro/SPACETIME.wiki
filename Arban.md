@@ -1,7 +1,7 @@
 # Details
 **Root World:** Aepra, Leyev System
 
-**Size:** Medium, 2-2.5m, 100kg
+**Size:** Medium, 1.7-2.3m, 100kg
 
 **Diet:** Fruits and sunlight
 
