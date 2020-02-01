@@ -7,11 +7,11 @@
 
 |**Maturity**|**Years**|
 |------------|---------|
-|Infant      |0-8      |
-|Child       |8-18     |
-|Adolescent  |18-30    |
-|Adult       |30-100   |
-|Elder       |100+     |
+|Infant      |0-6      |
+|Child       |6-14     |
+|Adolescent  |14-20    |
+|Adult       |20-60    |
+|Elder       |60+      |
 
 # Culture
 
@@ -22,24 +22,24 @@
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
 |---|---|---|---|---|----|
-|d2 |d4 |d6 |d8 |d4 |d4  |
+|d4 |d4 |d2 |d6 |d8 |d4  |
 
 # Pools
 |HP|FP|SP|Limit|Speed|Carry|
 |--|--|--|-----|-----|-----|
-|9 |9 |6 |1    |4m   |40kg |
+|7 |10|7 |1    |5m   |25kg |
 
 # Talents
 
-## Regeneration
-Arban are naturally fast healers, capable of regrowing entire appendages if necessary. They recover 1dFIT HP for every hour they spend resting.
+## Telekinesis
+Xel are capable of mentally projecting force, enabling them to manipulate objects from a distance. They must be able to see their target, or at least know its precise position.
 
-If they rest for 6 hours, they may produce a natural remedy, healing another character for 1dFIT HP. The character uses their own FIT die for the roll, and they must not be a robot.
+Using this ability costs 2 AP and 1 FP per turn. If a roll is required, the Xel uses PER + Concentrate. It's limited to a range of 10m from the Xel and a maximum mass of 5Kg. Held objects can be moved up to 10m per turn.
 
-## Solar Power
-The leaves on an Arban aren't just for show; they perform a form of photosynthesis which provides them with extra energy. If an Arban rests for 6 hours while exposed to light from a sun, they get 3 temporary bonus points to add to their HP, FP, or SP. These points may be divided in any way and may push the character over their maximum, but they go away the next time the character rests.
+## Telepathy
+Xel can mentally project thoughts and messages to other beings just as easily as they can speak. They cannot "read" minds or obtain any information from the subject, only express their own meaning. This is limited to a range of 30m from the character.
 
-## Grapple
-Arban limbs are well-suited to wrapping around objects and maintaining a firm grip. They receive a +1 bonus to all rolls that require holding onto something or someone.
+## All-Seeing
+Xel eyes are highly-sensitive receptors adapted for underground life. They can see perfectly in low-light conditions and their vision extends slightly into the infrared range.
 
 # Fun Facts
