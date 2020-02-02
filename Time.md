@@ -9,7 +9,7 @@ with there being 60 seconds in a minute, 60 minutes in an hour, 30 hours in a da
 # Keeping Time
 Different actions take different amounts of time, and any good story will have pacing that changes as the tension rises and falls. How much time exactly passes between events is largely up to a mix of player initiative and the Commander's judgment.
 
-When players are operating in turn order, each round of action represents a single unit of time, to be incremented at the end of the round. In a heated situation, these units may be as short as 3 seconds in length, but longer durations may be used for slower-paced sequences.
+When players are operating in turn order, each round of action represents a single unit of time, to be incremented at the end of the round. In a heated situation, these units may be as short as 3-5 seconds in length, but longer durations may be used for slower-paced sequences.
 
 ## Timers
 If an action takes longer to complete than the time alloted in a single round, the Commander will impose a timer on the character performing it, a value between 2 and 20. On any turn the character succeeds at their roll, they decrease the timer by 1. When the timer reaches 0, the action is successfully completed.
