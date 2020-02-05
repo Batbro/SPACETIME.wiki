@@ -50,7 +50,7 @@ These times may overlap.  For example, a character who rests for 6 hours to reco
      Stuck characters cannot take any move or dodge actions until they break themselves free of whatever has ensnared them.
 
 * ## Stunned
-     Stunning a character removes some or all of their AP from their next turn.
+     Stunning a character removes some or all of their [Action Points](Action-points) from their next turn.
 
 * ## Unconscious
      Characters that are unconscious are unaware of their surroundings and cannot act until something or someone wakes them.
