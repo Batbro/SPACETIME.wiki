@@ -14,7 +14,7 @@
 
      A coin or other die with an even number of sides may be used in place of a d2 (heads or odd numbers=1, tails or even numbers=2).
 
-* ## Character Sheets
+* ## [Character Sheets](character-sheet)
      At least one for each player.
 
 * ## Pencils and Erasers
