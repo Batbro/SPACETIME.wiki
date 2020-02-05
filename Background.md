@@ -22,7 +22,7 @@ Concentrate, Deception, Diplomacy, Electronics, History, Insight, Intimidate, La
 # Criminal
 _Pirates, smugglers, and gangsters_
 
-Aim, Athletics, Deception, Electronics, Explosives, Finesse, Intimidate, Mechanics, Melee, Pilot, Reflex, Search, Stealth, Etiquette (Criminal or Security)
+Aim, Athletics, Deception, Electronics, Explosives, Finesse, Intimidate, Mechanics, Melee, Pilot, Reflex, Spot, Stealth, Etiquette (Criminal or Security)
 
 # Entertainer
 _Performers, artists, and athletes_
@@ -32,7 +32,7 @@ Aim, Athletics, Concentrate, Deception, Diplomacy, Endurance, Finesse, Insight, 
 # Explorer
 _Cartographers, surveyors, and vagabonds_
 
-Athletics, Electronics, Endurance, History, Mechanics, Medical, Navigate, Pilot, Reflex, Research, Search, Stealth, Survival, Etiquette (Academic), Science (ANY)
+Athletics, Electronics, Endurance, History, Mechanics, Medical, Navigate, Pilot, Reflex, Research, Spot, Stealth, Survival, Etiquette (Academic), Science (ANY)
 
 # Pilot
 _Aviators, couriers, and chauffeurs_
@@ -52,9 +52,9 @@ Aim, Athletics, Deception, Endurance, Explosives, Insight, Intimidate, Law, Medi
 # Spy
 _Agents, informants, and saboteurs_
 
-Aim, Deception, Diplomacy, Explosives, Finesse, History, Insight, Intimidate, Melee, Perform, Reflex, Search, Stealth, Etiquette (ANY)
+Aim, Deception, Diplomacy, Explosives, Finesse, History, Insight, Intimidate, Melee, Perform, Reflex, Spot, Stealth, Etiquette (ANY)
 
 # Technician
 _Maintenance workers, hackers, and engineers_
 
-Athletics, Concentrate, Electronics, Endurance, Explosives, Finesse, Mechanics, Medical, Navigate, Pilot, Reflex, Research, Search, Science (ANY)
+Athletics, Concentrate, Electronics, Endurance, Explosives, Finesse, Mechanics, Medical, Navigate, Pilot, Reflex, Research, Spot, Science (ANY)
