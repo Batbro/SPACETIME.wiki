@@ -40,6 +40,7 @@ Using this ability costs 2 AP and 1 FP per turn. If a roll is required, the Xel 
 Xel can mentally project thoughts and messages to other beings just as easily as they can speak. They cannot "read" minds or obtain any information from the subject, only express their own meaning. This is limited to a range of 30m from the character.
 
 ## All-Seeing
-Xel eyes are highly-sensitive receptors adapted for underground life. They can see perfectly in low-light conditions and their vision extends slightly into the infrared range.
+Xel eyes are highly-sensitive receptors adapted for night and underground life. They can see perfectly in low-light conditions and their vision extends slightly into the infrared range.
 
 # Fun Facts
+* Xel are naturally nocturnal predators.
