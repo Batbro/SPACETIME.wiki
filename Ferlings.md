@@ -13,6 +13,8 @@
 |Adult       |15-50    |
 |Elder       |50+      |
 
+# Appearance
+
 # Culture
 
 # Technology
