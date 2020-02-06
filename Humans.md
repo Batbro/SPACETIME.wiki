@@ -13,6 +13,8 @@
 |Adult       |20-70    |
 |Elder       |70+      |
 
+# Appearance
+
 # Culture
 
 # Technology
