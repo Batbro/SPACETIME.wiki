@@ -24,7 +24,9 @@ If the roll was a test of a character's knowledge base or passive awareness, lik
 If the roll was an attempt to persuade, deceive, or intimidate another character, then subsequent attempts will be made much more difficult if not impossible due to the initial failure.
 
 # Assisting Rolls
-When one character wants to help another, they may make a roll using relevant skills to assist them. Players should describe how they are using those skills to aid their ally's action. Examples might include a doctor might lending medical jargon to someone faking an illness, or one person providing a distraction for another's stealthy escape.  If successful, their ally gains advantage on the action.
+When one character wants to help another, they may attempt an assisting roll. Players should describe how they are using their skills to aid their ally's action. Examples might include a doctor might lending medical jargon to someone faking an illness, or one person providing a distraction for another's stealthy escape.
+
+The assisting character makes a roll using their own attributes and skills. If it succeeds, their ally gains advantage on the action they are attempting.
 
 # Opposing Rolls
 When one character wants to counter another's action, they can take action and make an opposing roll.  Examples include dodging away from laser fire, trying to detect if someone is lying, and searching for someone in hiding.
