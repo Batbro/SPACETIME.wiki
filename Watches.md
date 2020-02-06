@@ -2,6 +2,7 @@ Virtually anyone with places to be and things to do wears a digital device, coll
 
 Their basic functions include:
 * [Timekeeping](time)
+* Wireless communication
 * Data transfer and storage
 * [Credit](credits) exchange
 * Translator
