@@ -3,126 +3,126 @@ Skills are measures of a character's proficiency in various areas of expertise. 
 # Aim
 _AGI, PER_
 
-The ability to accurately direct projectiles at distant targets. Use AGI for thrown items and PER for aimed weapons.
+Accurately directing projectiles at distant targets. Use AGI for thrown items and PER for aimed weapons.
 
 # Athletics
 _AGI, FIT_
 
-A character's aptitude for performing feats of physical strength, speed, and dexterity.
+Performing feats of physical strength, speed, and dexterity.
 
 # Concentrate
 _PER_
 
-The ability to block out distractions and maintain attention on the task at hand.
+Blocking out distractions and maintaining attention on the task at hand.
 
 # Deception
 _CHA_
 
-The ability to convincingly hide the truth from others.
+Convincingly hiding the truth from others.
 
 # Diplomacy
 _CHA_
 
-A character's ability to charm and persuade others.
+Charming, persuading, and negotiating with people.
 
 # Electronics
 _KNO_
 
-Expertise in effectively using, programming, and troubleshooting digital devices.
+Using, programming, hacking, and troubleshooting digital devices.
 
 # Endurance
 _FIT_
 
-The ability to withstand pain, poisons, and deprivation from necessities like air.
+Withstanding pain, poisons, and deprivation from necessities like air.
 
 # Explosives
 _KNO_
 
-Expertise in the safe handling of bombs, grenades, and other flammable reagents.
+Safely handling bombs, grenades, and other flammable reagents.
 
 # Finesse
 _AGI_
 
-Proficiency in performing actions that require manual dexterity and coordination.
+Performing actions that require manual dexterity and coordination.
 
 # History
 _KNO_
 
-Knowledge of past events, civilizations, languages, and their paths through time.
+Remembering past events, civilizations, languages, and their paths through time.
 
 # Insight
 _CHA, PER_
 
-The ability to recognize people's motivations, intentions, and deceptions.
+Recognizing people's motivations, intentions, and deceptions.
 
 # Intimidate
 _CHA, FIT_
 
-A character's ability to coerce and instill fear in others.
+Coercing and instilling fear in others.
 
 # Law
 _KNO_
 
-Expertise in legal procedure, enforcement, and bureaucracy.
+Understanding legal procedure, enforcement, and bureaucracy.
 
 # Mechanics
 _KNO_
 
-Expertise in machines and their inner workings, especially how to repair and maintain them.
+Repairing and maintaining machinery and its components.
 
 # Medical
 _KNO_
 
-Knowledge of how to diagnose and treat wounds and illnesses.
+Diagnosing and treating wounds and illnesses.
 
 # Melee
 _AGI, FIT_
 
-Proficiency in close-quarters combat, either unarmed or with weapons.
+Fighting in close-quarters, either unarmed or with melee weapons.
 
 # Navigate
 _KNO, PER_
 
-The ability for a character to maintain their bearings and chart a path to their destination.
+Maintaining one's bearings and charting a path to a destination.
 
 # Perform
 _CHA_
 
-Talent for public presentation, whether it be acting, music, or any other display of artistry.
+Displaying for public presentation, whether it be acting, music, or any other demonstration of artistry.
 
 # Pilot
 _MAN_
 
-The ability to maneuver and steer starships, rovers, aircraft, and other vehicles. Usually used with the vehicle's Maneuvering (MAN) attribute.
+Maneuvering and steering starships, rovers, aircraft, and other vehicles. Usually used with the vehicle's Maneuvering (MAN) attribute.
 
 # Reflex
 _AGI, PER_
-The ability to react quickly to danger and take action to avoid it. Used in rolls for determining [turn order](Taking-Turns).
+Reacting quickly to danger and taking action to avoid it. Used in rolls for determining [turn order](Taking-Turns).
 
 # Research
 _KNO_
 
-A character's aptitude for studying unfamiliar subjects and obtaining new information.
+Studying unfamiliar subjects and obtaining new information.
 
 # Spot
 _PER_
 
-A character's competency at noticing subtle or hidden details.
+Noticing subtle or hidden details.
 
 # Stealth
 _AGI_
 
-The ability to move quickly, quietly and stay out of sight.
+Moving quickly, quietly and staying out of sight.
 
 # Survival
 _KNO_
 
-The knowledge and expertise needed to stay alive in the wilderness.
+Knowing how to stay alive in the wilderness.
 
 # Etiquettes
 _CHA, KNO_
 
-Knowledge of specific social norms and conventions. Each etiquette must be learned and upgraded separately.
+Remembering specific social norms and conventions. Each etiquette must be learned and upgraded separately.
 * ## Academic
      Scientists, historians, scholars, and other varieties of nerd.
 * ## Commerce
@@ -137,7 +137,7 @@ Knowledge of specific social norms and conventions. Each etiquette must be learn
 # Sciences
 _KNO_
 
-Knowledge of specific scientific fields and their leading theories. Each science must be learned and upgraded separately.
+Remembering information about specific scientific fields and their leading theories. Each science must be learned and upgraded separately.
 * ## Astronomy
      The study of space, stars, planets, and other cosmic phenomena.
 * ## Biology
