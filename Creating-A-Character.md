@@ -1,5 +1,5 @@
 # 1. Select A [Species](Species)
-All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Record the character's base attributes, pools, and talents from the species' page.
+All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Record the character's size, mass, base attributes, pools, and talents from the species' page.
 
 # 2. Determine [Attributes](attributes)
 Characters may spend a budget of 1000 [XP](Experience) improving their base attributes.
