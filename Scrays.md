@@ -41,4 +41,4 @@ A Scray's hard outer shell serves as a form of natural armor, reducing all damag
 Scray pincers are potentially powerful weapons; they may use their FIT die for unarmed damage rolls.
 
 # Fun Facts
-*Scrays are amphibious and spend their first years of life submerged in water.
+* Scrays are amphibious and spend their first years of life submerged in water.
