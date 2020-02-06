@@ -34,7 +34,7 @@
 ## Lightfoot
 Ferlings are remarkably lightweight and naturally well-adapted to stealth. They get a +1 bonus to all rolls to move silently, hide, climb, or jump.
 
-## Scamper
+## Scurry
 Ferling characters are tiny and nimble, enabling them to squeeze past and between people with ease. They can move through occupied spaces unhindered, though they must end their turn on an unoccupied space.
 
 ## Hole Up
