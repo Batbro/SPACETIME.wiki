@@ -41,4 +41,4 @@ Ferling characters are tiny and nimble, enabling them to squeeze past and betwee
 Ferlings' small stature also allows them to take greater advantage of concealment; they receive double all defensive bonuses from taking cover.
 
 # Fun Facts
-* The average Ferling has 18.3 siblings.
+* The average Ferling has 18 siblings.
