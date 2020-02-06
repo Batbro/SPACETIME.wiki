@@ -1,7 +1,7 @@
 # Details
 **Root World:** None
 
-**Size:** Varies
+**Size:** Varies. When creating a robot character, select a Small, Medium, or Large frame size, which will determine their base statistics and potential talents.
 
 **Diet:** Electricity
 
@@ -34,7 +34,8 @@
 ## Inorganic
 Robots do not need food, water, air, or sleep to survive. However, they also do not have a natural healing rate, and must recover HP through the use of repair supplies.
 
-## Choose 2:
+## Custom Build
+Robots characters also receive any 2 of the following talents of their choosing:
 
 ### Flight
 _Small frame only_
@@ -51,10 +52,11 @@ The robot gains a natural healing rate and recovers 1dFIT HP for every 6 hours t
 The robot may choose one piece of equipment to be installed in their person. They must purchase the item at full price, but it does not count towards their carry capacity and cannot be removed from them without disassembly.
 
 ### Armored
-The robot gains 1 point of Damage Reduction for their HP.
+The robot gains 1 point of armor, reducing all damage dealt to their HP by 1.
 
 ### Scray-Built
 _Large frame only_
 
-The robot has a Scray design and can use their secondary arms to use up to 4 AP on any turn they don't take a move action. These actions must be divided amongst their various arms.
+The robot's design is a Scray model and they can use their secondary arms to use up to 4 AP on any turn they don't take a move action. These actions must be divided between their various arms.
+
 # Fun Facts
