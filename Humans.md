@@ -36,7 +36,7 @@ Humans are nothing if not persistent, and frequently overcome their foes by simp
 
 ## ?????
 
-## Adaptable
+## Versatile
 Humans have had to make a lot of adjustments to thrive in the Network, and they've each done it differently. Human characters may select one additional [talent](talents).
 
 # Fun Facts
