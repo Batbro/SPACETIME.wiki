@@ -32,10 +32,11 @@
 # Talents
 
 ## Adrenaline Rush
+Humans are nothing if not persistent, and frequently overcome their foes by simply outlasting them. Any time a human spends [Stamina](Pools#focus-fp--stamina-sp) on a roll and succeeds, they regain 1 SP.
 
 ## ?????
 
 ## Adaptable
-Humans have had to make a lot of adjustments to thrive in the Network, and they've all done it differently. Human characters may select one additional [talent](talents).
+Humans have had to make a lot of adjustments to thrive in the Network, and they've each done it differently. Human characters may select one additional [talent](talents).
 
 # Fun Facts
