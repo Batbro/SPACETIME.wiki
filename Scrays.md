@@ -37,7 +37,7 @@ On any turn a Scray takes no move or dodge actions, they can use their frontmost
 ## Carapace
 A Scray's hard outer shell serves as a form of natural armor, reducing all damage dealt to their HP by 1.
 
-## Pincers
+## Heavily-Armed
 Scray pincers are potentially powerful weapons; they may use their FIT die for unarmed damage rolls.
 
 # Fun Facts
