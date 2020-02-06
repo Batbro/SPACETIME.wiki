@@ -9,6 +9,8 @@
 |------------|---------|
 |Robot       |0+       |
 
+# Appearance
+
 # Culture
 
 # Technology
