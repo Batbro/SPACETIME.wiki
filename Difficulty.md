@@ -29,7 +29,7 @@ When a character attempts to influence another person's attitude, that person's 
 The character's very surroundings may be used as a modifier to represent hazards, hindrances, safeguards, supports, or anything else that may affect the character's ability to act.
 
 ## Precision
-A character may choose to increase or decrease their attempted degree of accuracy to modify the roll's difficulty. For example, laying down suppressing fire in an area is easier than aiming for an person, which is easier than aiming for that person's left eye.
+A character may choose to increase or decrease their attempted degree of accuracy to modify the roll's difficulty. For example, laying down suppressing fire in an area is easier than aiming for a person, which is easier than aiming for that person's left eye.
 
 ## Time
 Characters may change the amount of time they allocate to a task to modify its difficulty. Hastening one's efforts naturally makes things harder, while taking one's time eases things. See [Time](Time) for further details.
