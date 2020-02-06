@@ -31,10 +31,11 @@
 
 # Talents
 
-## Adrenaline Rush
-Humans are nothing if not persistent, and frequently overcome their foes by simply outlasting them. Any time a human spends [Stamina](Pools#focus-fp--stamina-sp) on a roll and succeeds, they regain 1 SP.
+## Marathoner
+Humans evolved as persistence hunters, often catching their prey by simply outlasting it. A human only needs to spend 1 SP to double their movement speed for the entire round.
 
-## ?????
+## Adrenaline Rush
+The thrill of action can drive humans to push themselves even further than they thought possible. Any time a human spends [Stamina](Pools#focus-fp--stamina-sp) on a roll and succeeds, they regain 1 SP.
 
 ## Versatile
 Humans have had to make a lot of adjustments to thrive in the Network, and they've each done it differently. Human characters may select one additional [talent](talents).
