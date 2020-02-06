@@ -29,12 +29,12 @@ The character may use their FIT die for unarmed damage.
 # Upgrade
 _Robot Only_
 
-The character may select an additional robot creation talent.
+The character may select an additional [Custom Build talent](Robots#custom-build).
 
 # Acuity
 _Xel Only_
 
-The character's telekinesis can lift an additional 5kg and at an additional 10m range.
+The character's [Telekinesis](Xel#telekinesis) can lift an additional 5kg and at an additional 10m range.
 
 # Meat Shield
 _Ferling Only_
@@ -44,12 +44,12 @@ The character may use medium or larger characters as cover.
 # Hard Shell
 _Scray Only_
 
-The character's carapace damage reduction increases by 1.
+The character's [Carapace](Scrays#carapace) damage reduction increases by 1.
 
 # Natural Remedy
 _Arban Only_
 
-The character has advantage on rolls to heal themselves or anyone else with their regenerative sap.
+The character has advantage on rolls to heal themselves or anyone else with their [Regeneration](Arban#regeneration).
 
 # Adventurous Spirit
 _Human Only_
