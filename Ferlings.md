@@ -35,7 +35,7 @@
 Ferlings are remarkably lightweight and naturally well-adapted to stealth. They get a +1 bonus to all rolls to move silently, hide, climb, or jump.
 
 ## Scamper
-Ferling characters are tiny and nimble, enabling them to move through occupied spaces unhindered, though they must end their turn on an unoccupied space.
+Ferling characters are tiny and nimble, enabling them to squeeze past and between people with ease. They can move through occupied spaces unhindered, though they must end their turn on an unoccupied space.
 
 ## Hole Up
 Ferlings' small stature also allows them to take greater advantage of concealment; they receive double all defensive bonuses from taking cover.
