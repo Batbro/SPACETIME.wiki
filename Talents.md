@@ -51,7 +51,7 @@ _Arban Only_
 
 The character has advantage on rolls to heal themselves or anyone else with their regenerative sap.
 
-# ??????
+# Adventurous Spirit
 _Human Only_
 
-I dunno stamina or something
+The character may recover up to 2 SP from their [Adrenaline Rush](Humans#adrenaline-rush) if they spend at least 2 SP on the roll.
