@@ -29,7 +29,7 @@ Long-term sustainable planning is essential for a species that lives for centuri
 Arban tech is famously efficient and waste-free, frequently making use of organic components in its design. Their solar energy cells are unparalleled in performance and are in widespread use throughout the Network, not to mention their impressive results in the field of environmental engineering.
 
 # Reputation
-As founding members of the Network, Arban culture can be found in all corners of it. Their pacifism and generosity make them easy allies, though some find their attitudes to be paternalistic, condescending, or lacking boldness.
+As founding members of the Network, Arban culture can be found in all corners of it. Their pacifism and generosity make them easy allies, though some find their attitudes to be paternalistic, condescending, or lacking boldness. Not everyone has the patience to wait on Arban timetables.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
