@@ -14,17 +14,22 @@
 |Elder       |60+      |
 
 # Appearance
-Xel have petite figures with disproportionately large heads. They have a thin pair of arms to match the two slender legs they stand upon, and naturally a long tail to help balance out those massive skulls.
+Xel have petite figures with disproportionately large heads. They have a thin pair of arms to match the two slender legs they stand upon, and naturally a long tail to help balance out their massive skulls.
 
-Xel skin is covered in smooth scales ranging in coloration from gray to green and sometimes decorated in striped or spotted patterns.
+Xel skin is covered in smooth scales ranging in coloration from gray to green. Some Xel have naturally-occurring striped or spotted patterns as well.
 
-Their faces betray little emotion through their two prominent black eyes which render their much smaller nostrils and mouth barely perceptible by comparison.
+Their faces betray little emotion, as their visage is dominated by two large and prominent black eyes, which render their much smaller nostrils and mouth barely perceptible by comparison.
 
 # Culture
+Xel culture is as inscrutable to outsiders as the Xel themselves, and this is at least partially by design. They greatly enjoy intrigue and conspiracy, and take great delight in creating, sharing, and learning secrets. Successfully navigating Xel society requires earning rank in numerous secret societies and inner circles.
+
+The biggest and furthest-reaching conspiracy of all is the Xel Directorate, the de facto government of Vesium and most of their branch worlds. Its inner workings and full capabilities are all deliberately obscured, but its not afraid of exerting its influence anywhere in the Network, usually through clandestine means.
 
 # Technology
+Xel scientists are some of the most famous in the Network, and their contributions to the fields of math, physics, and astronomy cannot be understated. Tractor beams, projected energy weaponry, shield generators, cloaking technology, all of these inventions and more can be originally credited to Xel designs. The Directorate is always funding ambitious new research and development initiatives.
 
 # Reputation
+People who like the Xel might describe them as fascinating, or perhaps praise their intelligence or cleverness, but cynics would be quick to label them cryptic and untrustworthy. Even Xel who do not associate with the Directorate have a difficult time escaping its shadow. Nonetheless, as founding members of the Network, they can be found commonly almost everywhere within it.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
@@ -50,4 +55,4 @@ Xel can mentally project thoughts and messages to other beings just as easily as
 Xel eyes are highly-sensitive receptors adapted for night and underground life. They can see perfectly in low-light conditions and their vision extends slightly into the infrared range.
 
 # Fun Facts
-* Xel are naturally nocturnal predators.
+* Xel are naturally nocturnal, and dig their homes underground to sleep during the day. There are entire underground cities on Vesium!
