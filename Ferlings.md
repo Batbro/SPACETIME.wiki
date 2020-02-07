@@ -14,18 +14,20 @@
 |Elder       |50+      |
 
 # Appearance
-Ferlings are easily the smallest Network member species, by height, mass, and really almost any other metric besides population. They're bipedal, with a skinny tail for counterbalance, and a pair of arms with a set of delicate little hands. Most of their bodies are covered in thick fur, which comes in a variety of textures, patterns, and colors, primarily shades of brown, black, white, gray, or orange.
+Ferlings are easily the smallest Network member species, by height, mass, and really almost any other metric besides population. They're bipedal, with a skinny tail for counterbalance, and a pair of arms with a set of delicate little hands at the ends. Most of their bodies are covered in thick fur, which comes in a variety of textures, patterns, and colors, primarily shades of brown, black, white, gray, or orange.
 
 Ferling heads feature two large colorful eyes, a protruding snout with a soft button nose at the end, and a pair of round and highly-expressive ears. They are widely considered to be, by most people's standards, exceedingly adorable.
 
 # Culture
-Ferlings are all about family, and their households usually include dozens of relations living under one roof. They are highly social creatures with a strong sense of community and interdependence.
+Ferlings are all about family, and their households usually include dozens of relations living under one roof. Most other species would find such arrangements maddening, but Ferlings are highly social creatures with a strong sense of community and interdependence. With such well-practiced manners, most Ferlings who leave home have an easy time assimilating into other cultures.
 
-With so many mouths to feed, Ferling celebrations more often than not revolve around food, especially in planting and harvesting seasons.
+Given how many mouths they have to feed, Agriculture is central to Ferling existence, and its history is the history of their society. Ferling holidays and celebrations more often than not revolve around food, especially in planting and harvesting seasons, and they naturally take great pride in their cuisine.
 
 # Technology
+Ferlings are on the cutting edge of the field of agricultural science, not just on their root world but on branch worlds, even those with hazardous environments or atmospheres. The challenges of keeping so many individuals alive in space pushed them to develop innovative life support technologies that every other species have since copied.
 
 # Reputation
+Ferlings are famously affable and naturally adept at blending in anywhere, through either charm or subtlety. Many people think they're cute, and while some use that to their advantage, others dislike being infantilized. Still, most of them agree it's better than the times they were compared to invasive vermin.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
