@@ -21,7 +21,7 @@ Xel skin is covered in smooth scales ranging in coloration from gray to green. S
 Their faces betray little emotion, as their visage is dominated by two large and prominent black eyes, which render their much smaller nostrils and mouth barely perceptible by comparison.
 
 # Culture
-Xel culture is as inscrutable to outsiders as the Xel themselves, and this is at least partially by design. They greatly enjoy intrigue and conspiracy, and take great delight in creating, sharing, and learning secrets. Successfully navigating Xel society requires earning rank in numerous secret societies and inner circles.
+Xel culture is as inscrutable to outsiders as the Xel themselves, and this is at least partially by design. They greatly enjoy intrigue and conspiracy, and take great delight in creating, keeping, sharing, and learning secrets. Successfully navigating Xel society requires earning rank in numerous secret societies and inner circles.
 
 The biggest and furthest-reaching conspiracy of all is the Xel Directorate, the de facto government of Vesium and most of their branch worlds. Its inner workings and full capabilities are all deliberately obscured, but its not afraid of exerting its influence anywhere in the Network, usually through clandestine means.
 
