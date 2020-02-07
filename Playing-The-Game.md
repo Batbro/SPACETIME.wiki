@@ -9,7 +9,7 @@ Once everyone has their materials and characters, the Commander will begin by de
 # Taking Action
 When a player has an idea for what their character would do, they simply announce their intentions to the Commander. If the action is simple and there is nothing impeding the character from performing it, a roll is not required. If it's complex enough that failure is a possibility, the character must make a roll to determine whether or not they succeed.
 
-See [Taking Action](Taking-Action).
+When multiple characters want to take action, it may be necessary to start [taking turns](Taking-turns), in which each character will receive an allotment of [Action Points](Action-Points) to spend.
 
 # Making Rolls
 Rolls are always made with two dice, usually taken from one of a character's attributes and another from one of their skills. The Commander will tell the player which ones are most appropriate for the action being attempted, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
