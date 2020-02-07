@@ -4,6 +4,7 @@
     * [Character Sheet](Character-Sheet)
   * [Playing The Game](Playing-The-Game)
     * [Making Rolls](Making-Rolls)
+      * [Difficulty](difficulty)
     * [Taking Turns](Taking-Turns)
     * [Action Points](Action-Points)
     * [Healing & Harm](Healing-&-Harm)
