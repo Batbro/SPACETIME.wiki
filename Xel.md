@@ -14,7 +14,7 @@
 |Elder       |60+      |
 
 # Appearance
-Xel have petite figures with disproportionately large heads. They have a thin pair of arms to match the two slender legs they stand upon, and naturally a long tail to help balance out those massive craniums. Their skin is covered in smooth scales ranging in coloration from gray to green and sometimes decorated in striped or spotted patterns.
+Xel have petite figures with disproportionately large heads. They have a thin pair of arms to match the two slender legs they stand upon, and naturally a long tail to help balance out those massive skulls. Their skin is covered in smooth scales ranging in coloration from gray to green and sometimes decorated in striped or spotted patterns.
 
 Their faces are dominated by their two large black eyes, which render their much smaller nostrils and mouth barely perceptible by comparison.
 
