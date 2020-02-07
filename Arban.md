@@ -21,13 +21,13 @@ Their bodies are thick flexible trunks on which they slither, supported by a tan
 # Culture
 At the center of Arban philosophy is the responsibility to exist in a state of balance with one's natural environment and other lifeforms. Some Arban even go so far as to invite symbiotic plants or animals to live on their person.
 
-The concepts of pollution or destructive resource extraction are anathema to Arban society. Social norms dictate that one should never create anything without a plan to eventually recycle it or return it to nature.
+Long-term sustainable planning is essential for a species that lives for centuries. The concepts of pollution or destructive resource extraction are anathema to Arban society. Social norms dictate that one should never create anything without a plan to eventually recycle it or return it to nature.
 
 # Technology
 Arban tech is famously efficient and waste-free, frequently making use of organic components in its design. Their solar energy cells are unparalleled in performance and are in widespread use throughout the Network, not to mention their impressive results in the field of environmental engineering.
 
 # Reputation
-
+As founding members of the Network, Arban culture can be found in all corners of it. Their pacifism and generosity make them easy allies, though some find their attitudes to be paternalistic, condescending, or lacking boldness.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
