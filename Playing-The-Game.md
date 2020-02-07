@@ -14,7 +14,7 @@ When multiple characters want to take action, it may be necessary to start [taki
 # Making Rolls
 [Rolls](making-rolls) are always made with two dice, usually taken from one of a character's attributes and another from one of their skills. The Commander will tell the player which ones are most appropriate for the action being attempted, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
 
-In order for a roll to succeed, the sum of the two dice must be greater than or equal to the action's difficulty, set by the Commander before the roll is made.
+In order for a roll to succeed, the sum of the two dice must be greater than or equal to the action's [difficulty](difficulty), set by the Commander before the roll is made.
 
 # Rule 0
 This handbook provides all the basic rules for running and playing an adventure in Spacetime, but they are designed to be flexible in their application. The Commander is free to add, change, or ignore any rules to ensure a fair and fun game experience for everyone.
