@@ -14,6 +14,9 @@
 |Elder       |50+      |
 
 # Appearance
+Ferlings are easily the smallest Network member species, by height, mass, and really almost any other metric besides population. They're bipedal, with a skinny tail for counterbalance, and a pair of arms with a set of delicate little hands. Most of their bodies are covered in thick fur, which comes in a variety of textures, patterns, and colors, primarily shades of brown, black, white, gray, or orange.
+
+Ferling heads feature two large colorful eyes, a protruding snout with a soft button nose at the end, and a pair of round and highly-expressive ears. They are widely considered to be, by most people's standards, exceedingly adorable.
 
 # Culture
 Ferlings are all about family, and their households usually include dozens of relations living under one roof. They are highly social creatures with a strong sense of community and interdependence.
