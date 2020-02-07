@@ -16,7 +16,9 @@
 # Appearance
 Arban physiology more closely resembles that of plants than of animals in many ways. Their faces are long, with two nostrils and a pointed mouth for examining and eating fruits. They have two eyes, located on the sides of their head, which is topped with abundant foliage that is unique in pattern and style to each arban.
 
-Their bodies are thick flexible trunks on which they slither, supported by a tangled weave of prehensile roots that braid themselves together to form strong pseudo-limbs. Their coloration is primarily in shades of green and brown, but there are virtually no limits to the hues their foliage may produce.
+Their bodies are thick flexible trunks on which they slither, supported by a tangled weave of prehensile roots that braid themselves together to form strong pseudo-limbs.
+
+Arban coloration is primarily in shades of green and brown, but there are virtually no limits to the hues their foliage may produce.
 
 # Culture
 At the center of Arban philosophy is the responsibility to exist in a state of balance with one's natural environment and other lifeforms. Some Arban even go so far as to invite symbiotic plants or animals to live on their person.
