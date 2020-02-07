@@ -16,6 +16,9 @@
 # Appearance
 
 # Culture
+Ferlings are all about family, and their households usually include dozens of relations living under one roof. They are highly social creatures with a strong sense of community and interdependence.
+
+With so many mouths to feed, Ferling celebrations more often than not revolve around food, especially in planting and harvesting seasons.
 
 # Technology
 
