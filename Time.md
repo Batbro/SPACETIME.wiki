@@ -16,7 +16,7 @@ If an action takes longer to complete than the time alloted in a single round, t
 
 Characters in a hurry may choose to hasten their efforts. Before the roll, the player chooses how many levels of haste to incur, between 1 and 4. Each level adds 2 to the difficulty of the roll, to a maximum of +8, but also adds 1 to the amount the timer decreases on success, to a maximum of -5.
 
-A character may also choose to take their time with a task, imposing a timer on themselves. The difficulty of the roll may be decreased by any value between -1 and -8, and each point reduced increases the size of the timer that will be imposed on the action, anywhere between 3 and 10 units.
+A character may also choose to take their time with a task. They may apply a -2 modifier on the roll's difficulty in exchange for imposing a timer of 4 units on the action. For every additional -2 modifier (to a maximum of -8), the timer gains another 2 units (to a maximum of 10 units).
 
 |Difficulty Modifier|Timer Change|
 |-------------------|------------|
@@ -25,11 +25,7 @@ A character may also choose to take their time with a task, imposing a timer on 
 |+4                 |-3          |
 |+2                 |-2          |
 |0                  |-1          |
-|-1                 |+3          |
 |-2                 |+4          |
-|-3                 |+5          |
 |-4                 |+6          |
-|-5                 |+7          |
 |-6                 |+8          |
-|-7                 |+9          |
 |-8                 |+10         |
