@@ -18,6 +18,8 @@ Characters in a hurry may choose to hasten their efforts. Before the roll, the p
 
 A character may also choose to take their time with a task. They may apply a -2 modifier to the roll's difficulty in exchange for imposing a timer of 4 units on the action. For every additional -2 modifier (to a maximum of -8), the timer gains another 2 units (to a maximum of 10 units).
 
+Warning: attempting to take one's time with a task and THEN deciding to hurry things up will result in either making it harder than it needs to be or making it still take at least twice as long.
+
 |Difficulty Modifier|Timer Change|
 |-------------------|------------|
 |+8                 |-5          |
