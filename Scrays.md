@@ -54,3 +54,4 @@ Scray pincers are potentially dangerous weapons; they may use their FIT die for 
 
 # Fun Facts
 * Scrays are amphibious and spend their first years of life submerged in water.
+* Large capes are customary Scray fashion, secured at the front with a guild crest.
