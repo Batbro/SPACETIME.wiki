@@ -1,4 +1,4 @@
-Skills are measures of a character's proficiency in various areas of expertise. They are measured in die sizes, which are used for making rolls with that skill. Which [attribute](attributes) they are used with will vary, though some general suggestions have been provided.
+Skills are measures of a character's proficiency in various areas of expertise. They are measured in die sizes, which are used for [making rolls](making-rolls) with that skill. Which [attribute](attributes) they are used with will vary, though some general suggestions have been provided.
 
 # Aim
 _AGI, PER_
