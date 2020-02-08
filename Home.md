@@ -1,6 +1,7 @@
 * [Introduction](Introduction)
 * How to Play
   * [Materials](Materials)
+    * [Dice](Dice)
     * [Character Sheet](Character-Sheet)
   * [Playing The Game](Playing-The-Game)
     * [Making Rolls](Making-Rolls)
