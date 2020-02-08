@@ -27,7 +27,7 @@ One commonality among many humans is the value placed on individuality and self-
 Humans are the newest member species to join the Network and have made very few scientific contributions in their short tenure. They had to radically restructure their understanding of many sciences, and most of the technology in widespread use was designed with minimal input from humans.
 
 # Reputation
-Humans didn't make the best first impression upon entering the Network, given that they had to evacuate their root world due to their own shortsightedness. Many people protested their welcome, fearing the humans might ruin another planet, but the decision was made. Humans have had a tough time finding a place to fit in ever since, as the first human branch worlds are just beginning to develop.
+Humans didn't make the best first impression upon entering the Network, given that they had to evacuate their root world due to their own shortsightedness. Many people protested their welcome, fearing the humans might ruin another planet, but the decision was made. Humans have had a tough time finding a place to fit in ever since, as their first branch worlds are just beginning to develop.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
