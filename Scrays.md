@@ -7,11 +7,11 @@
 
 |**Maturity**|**Years**|
 |------------|---------|
-|Infant      |0-8      |
-|Child       |8-18     |
-|Adolescent  |18-30    |
-|Adult       |30-100   |
-|Elder       |100+     |
+|Infant      |0-10     |
+|Child       |10-25    |
+|Adolescent  |25-40    |
+|Adult       |40-130   |
+|Elder       |130+     |
 
 # Appearance
 Scray are the most massive Network member species by a wide margin. Their bulky frames are covered in a sturdy exoskeleton that comes in a full rainbow of colors, from bright orange to slate blue and beyond.
@@ -21,6 +21,7 @@ Their heads are relatively small given their otherwise substantial proportions. 
 Scrays each have a whopping 8 limbs in total, with the frontmost pair serving as arms, the rearmost two pairs serving as legs, and the remaining pair switching between both purposes as needed. At the end of each limb is a powerful pincer; smaller digits near the base allow for more precise movements.
 
 # Culture
+
 
 # Technology
 
