@@ -9,7 +9,7 @@
 * ## 3-6 Players
      The players will create and play characters that serve as the protagonists of the adventure. Everything they do in the story will be done through this character's actions, and only they can say what those will be.
 
-* ## Dice
+* ## [Dice](Dice)
      Most rolls require 2 dice, so each player having at least 2 of each size is recommended.
 
 * ## [Character Sheets](character-sheet)
