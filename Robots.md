@@ -10,12 +10,18 @@
 |Robot       |0+       |
 
 # Appearance
+Robots come in countless makes and models, designed and built for countless purposes. Most robot characters have anatomy vaguely based on their organic inventors, but unless they're an android, they are unmistakably inorganic constructs.
 
 # Culture
+Robots do not have a society of their own; they exist in the margins of Network civilizations. They were built by organic beings to perform a function, and most robots do just that until the day they shut down for good.
+
+Robots that have obtained their freedom through one way or another are not uncommon, but their legal status can vary wildly between systems, despite the best efforts of robot advocacy groups. Nonetheless, most people will gladly accept a robot's credits, and robots of means find a way to get by.
 
 # Technology
+Robots ARE technology. Even when profound discoveries or inventions are made possible thanks to an artificial intelligence, most people would much sooner give credit to the organic programmers.
 
 # Reputation
+Unless something clues them in otherwise, people will generally assume a robot to be someone's property, and it's definitely difficult to get them to accept the idea of a robot in a position of authority. Robots are an indispensable part of nearly every planet's workforce, however, so you'll rarely find anyone who resents their presence.
 
 # Attributes
 |Frame |AGI|CHA|FIT|KNO|PER|LUCK|
