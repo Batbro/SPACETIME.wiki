@@ -14,7 +14,7 @@
 |Elder       |130+     |
 
 # Appearance
-Scray are the most massive Network member species by a wide margin. Their bulky frames are covered in a sturdy exoskeleton that comes in a full rainbow of colors, from bright orange to slate blue and beyond.
+Scrays are the most massive Network member species by a wide margin. Their bulky frames are covered in a sturdy exoskeleton that comes in a full rainbow of colors, from bright orange to slate blue and beyond.
 
 Their heads are relatively small given their otherwise substantial proportions. They have four eyes and a set of long antennae, yet their senses aren't particularly sharp. Multiple pairs of sharp mandibles enclose their miniature mouths.
 
@@ -29,6 +29,7 @@ Smiths, artisans, engineers, architects, and other skilled craftspeople are some
 Scray-built means tough; made first and foremost to be durable. They've been building infrastructure to accommodate their massive bodies for all of their written history, and it has paid dividends. Architecture, metallurgy, construction, materials engineering, Scray designs are on the bleeding edge of all of these fields and more.
 
 # Reputation
+Scrays can come off as rather intimidating, being so large, so folks tend to give them a wide berth, and only an idiot picks a fight with one. The famous Scray pride another might come off as flagrant arrogance, depending on the listener. Extroverted Scrays who want to socialize with other species may find these first impressions difficult to overcome.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
