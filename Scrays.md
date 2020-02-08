@@ -1,5 +1,5 @@
 # Details
-**Root World:** Arkaya, Shoorh System
+**Root World:** Arkaya, Shoonh System
 
 **Size:** Large, 2-2.5m, 150kg
 
@@ -18,12 +18,15 @@ Scray are the most massive Network member species by a wide margin. Their bulky 
 
 Their heads are relatively small given their otherwise substantial proportions. They have four eyes and a set of long antennae, yet their senses aren't particularly sharp. Multiple pairs of sharp mandibles enclose their miniature mouths.
 
-Scrays each have a whopping 8 limbs in total, with the frontmost pair serving as arms, the rearmost two pairs serving as legs, and the remaining pair switching between both purposes as needed. At the end of each limb is a powerful pincer; smaller digits near the base allow for more precise movements.
+Scrays each have a whopping 8 limbs in total, with the frontmost pair are used as arms, the rearmost two pairs function as legs, and the remaining pair near their midsection can do both as needed. At the end of each limb is a powerful pincer; smaller digits near the base allow for more precise movements.
 
 # Culture
+Tradition is central to Scray culture; they are decidedly insular people and some of the slowest to adopt change. They are very proud and defensive of their history and accomplishments, both as individuals and as a civilization, and do not generally care for outsiders' opinions. Even the Scray root world of Arkaya is unconditionally off-limits to all non-Scray persons.
 
+Smiths, artisans, engineers, architects, and other skilled craftspeople are some of the most revered in Scray society; remembered for generations after their time through their great works. There is much honor to be found in the act of reshaping the world around oneself to create something beautiful and new.
 
 # Technology
+Scray-built means tough; made first and foremost to be durable. They've been building infrastructure to accommodate their massive bodies for all of their written history, and it has paid dividends. Architecture, metallurgy, construction, materials engineering, Scray designs are on the bleeding edge of all of these fields and more.
 
 # Reputation
 
