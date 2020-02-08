@@ -19,10 +19,15 @@ Humans are the tallest bipeds in the Network, and they've got a pair of highly-f
 Their faces feature two small colorful eyes, a slightly protruding nose, and a highly-expressive mouth, framed on either side of the head with a pair of ears.
 
 # Culture
+Humans in the Network are several generations removed from their root world, Earth, which they had to evacuate as refugees centuries ago. They are a people in diaspora, fractured and disparate. Some still maintain old traditions from Earth, others are assimilating themselves into other species' societies, and a few are trying to create new ways of life from square one.
+
+One commonality among many humans is the value placed on individuality and self-expression. Humans greatly pride themselves on their creativity and art, and for what it's worth, their music is quite popular throughout the Network.
 
 # Technology
+Humans are the newest member species to join the Network and have made very few scientific contributions in their short tenure. They had to radically restructure their understanding of many sciences, and most of the technology in widespread use was designed with minimal input from humans.
 
 # Reputation
+Humans didn't make the best first impression upon entering the Network, given that they had to evacuate their root world due to their own shortsightedness. Many people protested their welcome, fearing the humans might ruin another planet, but the decision was made. Humans have had a tough time finding a place to fit in ever since, as the first human branch worlds are just beginning to develop.
 
 # Attributes
 |AGI|CHA|FIT|KNO|PER|LUCK|
