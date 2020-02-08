@@ -14,6 +14,9 @@
 |Elder       |70+      |
 
 # Appearance
+Humans are the tallest bipeds in the Network, and they've got a pair of highly-flexible arms and dextrous hands as well. Their bodies are covered in soft skin, ranging from pale pink to dark brown, and patchy spots of hair, especially on their heads. It naturally grows in shades of black, brown, red, or yellow, but many humans take great joy in grooming, decorating, or styling their hair.
+
+Their faces feature two small colorful eyes, a slightly protruding nose, and a highly-expressive mouth, framed on either side of the head with a pair of ears.
 
 # Culture
 
