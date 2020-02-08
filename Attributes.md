@@ -1,4 +1,4 @@
-Attributes are measures of a character's natural aptitudes. They are measured in die sizes, which are used for making rolls with that attribute.
+Attributes are measures of a character's natural aptitudes. They are measured in die sizes, which are used for [making rolls](making-rolls) with that attribute.
 
 # Agility (AGI)
 Agility is a measure of a character's dexterity, flexibility, and balance. It's used to perform actions that require skillful and nimble movement, such as dodging, sneaking, and climbing.
