@@ -1,7 +1,9 @@
 # Details
 **Root World:** Arkaya, Shoonh System
 
-**Size:** Large, 2-2.5m, 150kg
+**Size:** Large, 2-2.5m
+
+**Mass:** 150kg
 
 **Diet:** Omnivorous, with algae as a staple
 
