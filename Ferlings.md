@@ -13,6 +13,8 @@
 |Adult       |15-50    |
 |Elder       |50+      |
 
+**Names:** Ferling names are usually short and named some convention their parents were following to remember over a dozen of them. Examples include Skett, Checc, and Plipp.
+
 # Appearance
 Ferlings are easily the smallest Network member species, by height, mass, and really almost any other metric besides population. They're bipedal, with a skinny tail for counterbalance, and a pair of arms with a set of delicate little hands at the ends. Most of their bodies are covered in thick fur, which comes in a variety of textures, patterns, and colors, primarily shades of brown, black, white, gray, or orange.
 
@@ -52,3 +54,5 @@ Ferlings' small stature also allows them to take greater advantage of concealmen
 
 # Fun Facts
 * The average Ferling has 18.3 siblings.
+* Ferlings used to flee predators by hiding in trees, and their settlements in forested regions still feature some of the canopy infrastructure.
+* With their natural magnetism, there are a great number of Ferling celebrities throughout the Network; actors, writers, talk personalities, and more.
