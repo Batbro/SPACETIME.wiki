@@ -55,3 +55,4 @@ Scray pincers are potentially dangerous weapons; they may use their FIT die for 
 # Fun Facts
 * Scrays are amphibious and spend their first years of life submerged in water.
 * Large capes are customary Scray fashion, secured at the front with a guild crest.
+* To pass the time on long space journeys, some Scrays invented the _Space Shanty_, a kind of improvisational singing game in which players take turns expanding an ever-growing tale of adventure.
