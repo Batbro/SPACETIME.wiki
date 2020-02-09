@@ -70,6 +70,6 @@ _Large frame only_
 The robot's design is a Scray model and they can use their secondary arms to use up to 4 AP on any turn they don't take a move action. These actions must be divided between their various arms.
 
 # Fun Facts
-* Robots are better than you!
+* _Robots are better than you!_
 * Every Network member species has designed and built robots, and they each reflect something different about their creators.
 * There are legends among runaway robots of a hidden planet, somewhere beyond the Network, founded and populated solely by robots.
