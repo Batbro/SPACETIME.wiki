@@ -13,6 +13,8 @@
 |Adult       |75-200   |
 |Elder       |200+     |
 
+**Names:** Arban names are composed of strings of words, usually concepts or objects that bear significance or meaning to the person naming them. Examples include River-Rapids, Deepest-Oceans Blooms-With-Lune.
+
 # Appearance
 Arban physiology more closely resembles that of plants than of animals in many ways. Their faces are long, with two nostrils and a pointed mouth for examining and eating fruits. They have two eyes, located on the sides of their head, which is topped with abundant foliage that is unique in pattern and style to each arban.
 
@@ -55,3 +57,6 @@ The leaves on an Arban aren't just for show; they perform a form of photosynthes
 Arban limbs are well-suited to wrapping around objects and maintaining a firm grip. They receive a +1 bonus to all rolls to hold onto something or someone.
 
 # Fun Facts
+* Arban written history dates back over 1 billion years, the oldest of any Network member species.
+* Spacefaring Arban frequently set up sunlamps in their quarters to help keep them healthy on the long journeys.
+* As Arban age, they slow down, and some retirement plans include settling down and planting one's roots somewhere for good.
