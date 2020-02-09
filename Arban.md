@@ -13,7 +13,7 @@
 |Adult       |75-200   |
 |Elder       |200+     |
 
-**Names:** Arban names are composed of strings of words, usually concepts or objects that bear significance or meaning to the person naming them. Examples include River-Rapids, Deepest-Oceans Blooms-With-Lune.
+**Names:** Arban names are composed of strings of words, usually concepts or objects that bear significance or meaning to the person naming them. Examples include River-Rapids, Deepest-Oceans, and Blooms-With-Lune.
 
 # Appearance
 Arban physiology more closely resembles that of plants than of animals in many ways. Their faces are long, with two nostrils and a pointed mouth for examining and eating fruits. They have two eyes, located on the sides of their head, which is topped with abundant foliage that is unique in pattern and style to each arban.
