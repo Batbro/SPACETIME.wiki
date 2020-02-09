@@ -5,13 +5,16 @@ When spending XP on any aspect of a character, players must purchase all interme
 XP may be redeemed with the Commander any time the character rests for at least 6 hours. Characters can accumulate and spend up to 5000 XP total over their lives, not counting any XP from the character creation process.
 
 # Attributes
+**Attribute XP Cost**
 ![Attributes XP Cost](https://i.imgur.com/6z6QJnl.png)
 
 # Skills
+**Skill XP Cost**
 ![Skills XP Cost](https://i.imgur.com/ydqWII2.png)
 
 # Health/Stamina/Focus
 Every point of HP, FP, or SP costs 50 XP.  Characters cannot have more than 20 points of each.
 
 # Limit
+**Limit XP Cost**
 ![Limit XP Cost](https://i.imgur.com/J9AGZGV.png)
