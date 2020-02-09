@@ -52,7 +52,7 @@ _Scray Only_
 
 The character's [Carapace](Scrays#carapace) damage reduction increases by 1.
 
-# Natural Remedy
+# Medicinal
 _Arban Only_
 
 The character has advantage on rolls to heal themselves or anyone else with their [Regeneration](Arban#regeneration).
