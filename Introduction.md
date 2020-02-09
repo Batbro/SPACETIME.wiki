@@ -1,3 +1,3 @@
 Spacetime is a tabletop role-playing game, a form of collaborative storytelling in which players create characters and act out scenarios, using dice to resolve conflicts. This game system is designed to facilitate the adventures of a small starship crew as they explore the universe, contend with danger, and boldly go who-knows-where.
 
-To begin, check that you have the proper [materials](materials), review the [rules of play](playing-the-game), and start [creating characters](creating-characters).
+To begin, check that you have the proper [materials](materials), review the [rules of play](playing-the-game), and start [creating characters](creating-a-character).
