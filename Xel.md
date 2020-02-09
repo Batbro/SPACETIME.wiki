@@ -1,7 +1,9 @@
 # Details
 **Root World:** Vesium, Myr-Konn System
 
-**Size:** Small, 1.3-1.7m, 50kg
+**Size:** Small, 1.3-1.7m
+
+**Mass:** 50kg
 
 **Diet:** Carnivorous
 
