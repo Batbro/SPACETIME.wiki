@@ -1,7 +1,9 @@
 # Details
 **Root World:** Earth, Helios System
 
-**Size:** Medium, 1.5-2m, 80kg
+**Size:** Medium, 1.5-2m
+
+**Mass:** 80kg
 
 **Diet:** Omnivorous
 
