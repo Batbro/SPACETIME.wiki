@@ -56,5 +56,5 @@ Humans have had to make a lot of adjustments to thrive in the Network, and they'
 
 # Fun Facts
 * There is still a sizable population of humans on Earth, living in controlled habitats, waiting their turn to be evacuated. Some others are still hiding in the wilderness or ruins of cities.
-* Despite being newcomers, humans are naturally curious and have spread all throughout the Network; they compose a stable percentage of the population across most Network systems.
+* Despite being newcomers, humans are naturally curious and have spread all throughout the Network; they comprise a stable percentage of the population across most Network systems.
 * The first Human-established branch world, Midgard in the Odin System, is rapidly expanding development.
