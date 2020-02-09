@@ -9,6 +9,8 @@
 |------------|---------|
 |Robot       |0+       |
 
+**Names:** Robot names are usually up to their owners, with the lucky ones getting nicknames instead of numerical designations or model numbers.
+
 # Appearance
 Robots come in countless makes and models, designed and built for countless purposes. Most robot characters have anatomy vaguely based on their organic inventors, but unless they're an android, they are unmistakably inorganic constructs.
 
@@ -68,4 +70,6 @@ _Large frame only_
 The robot's design is a Scray model and they can use their secondary arms to use up to 4 AP on any turn they don't take a move action. These actions must be divided between their various arms.
 
 # Fun Facts
+* Robots are better than you!
+* Every Network member species has designed and built robots, and they each reflect something different about their creators.
 * There are legends among runaway robots of a hidden planet, somewhere beyond the Network, founded and populated solely by robots.
