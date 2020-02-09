@@ -12,7 +12,7 @@ When a player has an idea for what their character would do, they simply announc
 When multiple characters want to take action, it may be necessary to start [taking turns](Taking-turns), in which each character will receive an allotment of [Action Points](Action-Points) to spend.
 
 # Making Rolls
-[Rolls](making-rolls) are always made with two dice, usually taken from one of a character's attributes and another from one of their skills. The Commander will tell the player which ones are most appropriate for the action being attempted, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
+[Rolls](making-rolls) are always made with two dice, usually taken from one of a character's [attributes](attributes) and another from one of their [skills](skills). The Commander will tell the player which ones are most appropriate for the action being attempted, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
 
 In order for a roll to succeed, the sum of the two dice must be greater than or equal to the action's [difficulty](difficulty), set by the Commander before the roll is made.
 
