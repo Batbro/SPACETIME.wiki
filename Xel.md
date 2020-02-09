@@ -13,6 +13,8 @@
 |Adult       |20-60    |
 |Elder       |60+      |
 
+**Names:** Xel names are often ornate things; each one designed to be unique and unlikely to be imitated. Examples include Daxprelian, Quazzica, and Orphoron.
+
 # Appearance
 Xel have petite figures with disproportionately large heads. They have a thin pair of arms to match the two slender legs they stand upon, and naturally a long tail to help balance out their massive skulls.
 
@@ -56,3 +58,5 @@ Xel eyes are highly-sensitive receptors adapted for night and underground life. 
 
 # Fun Facts
 * Xel are naturally nocturnal, and dig their homes underground to sleep during the day. There are entire underground cities on Vesium!
+* Xel are one of the Network's two founding member species, alongside the Arban, and the current [star date](time) is measured in seconds elapsed since their first contact.
+* `[R E D A C T E D]`
