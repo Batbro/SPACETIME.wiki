@@ -2,6 +2,11 @@
 **Root World:** None
 
 **Size:** Varies. When creating a robot character, select a Small, Medium, or Large frame size, which will determine their base statistics and potential talents.
+|Frame Size|Mass |
+|----------|-----|
+|Small     |30kg |
+|Medium    |110kg|
+|Large     |180kg|
 
 **Diet:** Electricity
 
