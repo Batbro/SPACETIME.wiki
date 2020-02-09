@@ -13,6 +13,8 @@
 |Adult       |40-130   |
 |Elder       |130+     |
 
+**Name:** Each Scray has a name of their own, but they have not earned true recognition in Scray society until a master of their craft grants them their name to append to it. Examples include Grenn Murnon, Tarbic Isken, or his apprentice, Silammin Isken.
+
 # Appearance
 Scrays are the most massive Network member species by a wide margin. Their bulky frames are covered in a sturdy exoskeleton that comes in a full rainbow of colors, from bright orange to slate blue and beyond.
 
