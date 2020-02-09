@@ -1,7 +1,9 @@
 # Details
 **Root World:** Temhob, Subban System
 
-**Size:** Small, 1-1.5m, 20kg
+**Size:** Small, 1-1.5m
+
+**Mass:** 20kg
 
 **Diet:** Herbivorous
 
