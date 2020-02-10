@@ -2,6 +2,7 @@ When a character comes up in the [turn order](Taking-Turns), they receive 3 Acti
 
 Different actions have different AP costs, but the easiest rule to remember is that anything that requires a roll, except dodging, costs 2 AP.
 
+# Action Point Costs
 ## 0 AP
 * ### Drop
      Release hold of something.
@@ -12,7 +13,7 @@ Different actions have different AP costs, but the easiest rule to remember is t
 
 ## 1 AP
 * ### Move
-     Travel up to one's speed, or 2x that amount for 1 SP per action.
+     Travel up to one's speed, or 2x that amount for 1 [SP](Pools#focus-fp--stamina-sp) per action.
 * ### Stand Up
      Get up offa that thing.
 * ### Dodge
