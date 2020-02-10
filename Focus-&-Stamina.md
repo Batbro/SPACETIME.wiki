@@ -6,11 +6,11 @@ For 1 [AP](action-points), a character may expend a number of FP/FP less than or
 
 **Stamina (SP)** represents a character's ability to channel energy through their muscles. It's used for physically demanding actions, like those that use [AGI](attributes#agility-agi) or [FIT](attributes#fitness-fit).
 
-## Limit
+# Limit
 A character's limit represents how hard they can push themselves. It is the maximum amount of SP or FP that can be spent on a single action.
 
-## Pushing
+# Pushing
 A character who is fully out of SP or FP may choose to push themselves. They fully replenish one of these pools, but suffer physical or mental [fatigue](conditions#fatigue).
 
-## Recovery
+# Recovery
 If a character [rests](resting) for at least 1 hour, they fully replenish their SP and FP, as well as remove any fatigue.
