@@ -23,7 +23,7 @@ Different actions have different AP costs, but the easiest rule to remember is t
 * ### Interact With
      Open, close, push, pull, or press almost anything.
 * ### Build [FP/SP](focus-&-stamina)
-     A character may expend a number of FP/SP less than or equal to their [limit](Focus-&-Stamina#limit). Each point spent provides +1 to their next roll, and they must be spent BEFORE making the roll.
+     A character may expend a number of FP/SP less than or equal to their [limit](Focus-&-Stamina#limit). Each point spent provides +1 to their next roll.
 
 ## 2 AP
 * ### Use [Skill](Skills)
