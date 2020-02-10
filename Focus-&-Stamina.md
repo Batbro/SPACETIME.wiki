@@ -1,6 +1,6 @@
 Focus (FP) and Stamina (SP) are [pools](pools) of resources characters can spend to improve their [rolls](making-rolls).
 
-For [1 AP](action-points), a character may expend a number of FP/FP less than or equal to their [limit](Focus-&-Stamina#limit). Each point spent provides +1 to the roll, and they must be spent BEFORE making the roll.
+For 1 [AP](action-points), a character may expend a number of FP/FP less than or equal to their [limit](Focus-&-Stamina#limit). Each point spent provides +1 to the roll, and they must be spent BEFORE making the roll.
 
 # Focus (FP)
 Focus represents a character's ability to concentrate under pressure. It's used for mentally taxing actions, like those that use KNO or PER.
