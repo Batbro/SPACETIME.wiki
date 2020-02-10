@@ -21,9 +21,9 @@ A character who exceeds their [carry](carry) capacity is encumbered. Their [spee
 **Counter:** Drop something.
 
 # Fatigued
-Physical fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all AGI and FIT rolls.
+Physical fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all [AGI](attributes#agility-agi) and [FIT](attributes#fitness-fit) rolls.
 
-Mental fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all KNO and PER rolls.
+Mental fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all [KNO](attributes#knowledge-kno) and [PER](attributes#perception-per) rolls.
 
 A character cannot endure more than one level of either fatigue.
 
