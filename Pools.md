@@ -14,9 +14,3 @@ How far the character can move in an [action](action-points).
 
 ## [Carry](carry)
 How much [gear](gear) the character can haul.
-
-## [Credits](Credits)
-The de facto currency of [the Network](The-Network).
-
-## [Experience (XP)](Experience)
-The means by which characters learn and improve themselves.
