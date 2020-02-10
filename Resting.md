@@ -5,3 +5,5 @@ If a character rests for at least 1 hour, they fully replenish their [Focus (FP)
 If a character rests for at least 6 hours, they recover 1dFIT [Health (HP)](Health).
 
 If a character rests for at least 1 day (30 hours), they remove 1 [injury](health#injuries).
+
+These times may overlap.  For example, a character who rests for 6 hours to recover HP also replenishes their SP and FP for resting at least 1 hour.
