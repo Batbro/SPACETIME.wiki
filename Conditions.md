@@ -16,7 +16,7 @@ Downed characters lose consciousness and can take no actions until revived. If t
 **Counter:** They must recover at least 1 [HP](health), either through the use of medical supplies or [rest](resting).
 
 # Encumbered
-A character who exceeds their [carry](carry) capacity is encumbered. Their [speed](speed) is reduced by 2m, they have disadvantage on all AGI rolls, and their arms are occupied holding some of the gear they're carrying.
+A character who exceeds their [carry](carry) capacity is encumbered. Their [speed](speed) is reduced by 2m, they have [disadvantage](making-rolls#disadvantage) on all [AGI](attributes#agility-agi) rolls, and their arms are occupied holding some of the gear they're carrying.
 
 **Counter:** Drop something.
 
@@ -32,7 +32,7 @@ A character cannot endure more than one level of either fatigue.
 # Held
 A character who is grappled is held in place, unable to move or take any action which requires use of their limbs.
 
-**Counter:** Roll [AGI](attributes#agility) or [FIT](attributes#fitness) + [Athletics](skills#athletics).
+**Counter:** Roll [AGI](attributes#agility-agi) or [FIT](attributes#fitness-fit) + [Athletics](skills#athletics).
 
 # Prone
 Prone characters are lying flat on the ground. Their speed is reduced to 1m via crawling or rolling.
