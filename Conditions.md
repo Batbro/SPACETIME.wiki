@@ -1,3 +1,5 @@
+Conditions are negative effects applied to characters that limit what actions they can take. Most conditions are temporary and have ways for characters to remove them.
+
 * # Blinded/Deafened
      When a character is blinded or deafened they cannot use their PER dice for any rolls that rely on sight or hearing, respectively.
 
@@ -17,7 +19,7 @@
      A character who is grappled is held in place, unable to move or take any action which requires use of their limbs until they break free.
 
 * # Prone
-     Prone characters are lying flat on the ground. Their speed is reduced to 1m via crawling or rolling, or they may spend 1 AP to stand up.
+     Prone characters are lying flat on the ground. Their speed is reduced to 1m via crawling or rolling, or they may spend 1 [action point](action-points) to stand up.
 
 * # Stuck
      Stuck characters cannot take any move or dodge actions until they break themselves free of whatever has ensnared them.
