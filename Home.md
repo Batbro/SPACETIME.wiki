@@ -7,7 +7,7 @@
     * [Difficulty](difficulty)
   * [Taking Turns](Taking-Turns)
   * [Action Points](Action-Points)
-  * [Healing & Harm](Healing-&-Harm)
+  * [Conditions](Conditions)
   * [Time](Time)
   * [Star Tokens](Star-Tokens)
 * Characters
