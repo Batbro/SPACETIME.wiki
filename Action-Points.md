@@ -17,7 +17,7 @@ Different actions have different AP costs, but the easiest rule to remember is t
 * ### Stand Up
      Get up offa that thing.
 * ### Dodge
-     Use [AGI](attributes#agility) + [Reflex](skills#reflex) to make an [opposing roll](Making-Rolls#opposing-rolls) for an attack.
+     Use [AGI](attributes#agility) + [Reflex](skills#reflex) to make an [opposing roll](Making-Rolls#opposing-rolls) for an attack. On a successful dodge, the character may move up to 1m if desired.
 * ### Retrieve/Stow
      Switch what [gear](gear) is currently being held.
 * ### Interact With
