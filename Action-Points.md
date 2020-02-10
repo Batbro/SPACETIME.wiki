@@ -13,16 +13,16 @@ Different actions have different AP costs, but the easiest rule to remember is t
 
 ## 1 AP
 * ### Move
-     Travel up to one's speed, or 2x that amount for 1 [SP](Pools#focus-fp--stamina-sp) per action.
+     Travel up to one's [speed](speed), or 2x that amount for 1 [SP](Pools#focus-fp--stamina-sp) per action.
 * ### Stand Up
      Get up offa that thing.
 * ### Dodge
-     Use AGI + Reflex to make an opposing roll for an attack.
+     Use [AGI](attributes#agility) + [Reflex](skills#reflex) to make an [opposing roll](Making-Rolls#opposing-rolls) for an attack.
 * ### Retrieve/Stow
-     Switching what gear is currently being held.
+     Switching what [gear](gear) is currently being held.
 * ### Interact With
      Open, close, push, pull, or press almost anything.
-* ### Build FP/SP
+* ### Build [FP/SP](focus-&-stamina)
      Gird oneself for great effort.
 
 ## 2 AP
