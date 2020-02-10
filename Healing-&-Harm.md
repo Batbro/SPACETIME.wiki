@@ -29,7 +29,7 @@ These times may overlap.  For example, a character who rests for 6 hours to reco
      When a character is blinded or deafened they cannot use their PER dice for any rolls that rely on sight or hearing, respectively.
 
 * ## Encumbered
-     A character who exceeds their carry capacity is encumbered. Their speed is reduced by 2m, they have disadvantage on all AGI rolls, and their arms are occupied holding some of the gear.
+     A character who exceeds their carry capacity is encumbered. Their speed is reduced by 2m, they have disadvantage on all AGI rolls, and their arms are occupied holding some of the gear they're carrying.
 
 * ## Fatigued
      When a character runs out of SP or FP they may choose to push themselves, fully replenishing one of these pools but imposing physical or mental fatigue on themselves.
