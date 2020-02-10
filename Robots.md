@@ -47,7 +47,7 @@ Unless something clues them in otherwise, people will generally assume a robot t
 # Talents
 
 ## Inorganic
-Robots do not need food, water, air, or sleep to survive. However, they also do not have a natural healing rate, and must recover HP through the use of repair supplies.
+Robots do not need food, water, air, or sleep to survive. However, they also do not have a natural healing rate, and must recover [HP](health) through the use of repair supplies.
 
 ## Technologic
 Robots do not have [FP or SP](focus-&-stamina) and instead have a pool of Power (PP). They may use PP for anything that would otherwise require FP or SP, interchangeably, and each point costs the same amount of [XP](experience) as well. Robot characters cannot have more than 30 PP.
