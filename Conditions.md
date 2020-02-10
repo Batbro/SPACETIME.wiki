@@ -21,8 +21,6 @@ A character who exceeds their [carry](carry) capacity is encumbered. Their [spee
 **Counter:** Drop something.
 
 # Fatigued
-When a character runs out of SP or FP they may choose to push themselves, fully replenishing one of these pools but imposing physical or mental fatigue on themselves.
-
 Physical fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all AGI and FIT rolls.
 
 Mental fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all KNO and PER rolls.
