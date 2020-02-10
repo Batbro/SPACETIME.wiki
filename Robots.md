@@ -57,11 +57,16 @@ _Small frame only_
 
 The robot may hover or fly indefinitely, but gaining altitude costs 1 PP per move action.
 
+### Power Lifter
+_Large frame only_
+
+The robot loses only 1m of speed when encumbered.
+
 ### Regenerative Tech
 The robot gains a natural healing rate and recovers 1dFIT HP for every 6 hours they rest.
 
 ### Built-In
-The robot may choose one piece of equipment to be installed in their person. They must purchase the item at full price, but it does not count towards their carry capacity and cannot be removed from them without disassembly.
+The robot may choose one piece of [gear](gear) to be installed in their person. They must purchase the item at full price, but it does not count towards their carry capacity and cannot be removed from them without disassembly.
 
 ### Armored
 The robot gains 1 point of armor, reducing all damage dealt to their HP by 1.
@@ -72,7 +77,7 @@ The robot may appear to others as a member of a species of equivalent size, prov
 To aid the disguise, the robot may select and learn one of the following talents from the species they resemble.
 * **Arban:** [Solar Power](Arban#solar-power) or [Grapple](Arban#grapple)
 * **Ferling:** [Scurry](ferlings#scurry) or [Hole Up](ferlings#hole-up)
-* **Human:** [Marathoner](humans#marathoner) or [Versatile](humans#versatile)
+* **Human:** [Marathoner](humans#marathoner) or any other qualifying [Talent](Talents)
 * **Scrays:** [Multitasking](scrays#multitasking) or [Heavily Armed](scrays#heavily-armed)
 * **Xel:** [Telepathy](xel#telepathy) or [All-Seeing](xel#all-seeing)
 
