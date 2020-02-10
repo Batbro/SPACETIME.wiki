@@ -58,7 +58,7 @@ _Small frame only_
 The robot may hover or fly indefinitely, but gaining altitude costs 1 PP per move action.
 
 ### Android
-The robot may appear to others as a member of a species of equivalent size, provided they maintain their cover.
+The robot may appear to others as a member of a species of equivalent size, provided they maintain their cover. To aid the disguise, the robot may select and learn one talent from the species they resemble.
 
 ### Regenerative Tech
 The robot gains a natural healing rate and recovers 1dFIT HP for every 6 hours they rest.
