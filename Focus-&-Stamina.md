@@ -2,11 +2,9 @@ Focus (FP) and Stamina (SP) are [pools](pools) of resources characters can spend
 
 For 1 [AP](action-points), a character may expend a number of FP/FP less than or equal to their [limit](Focus-&-Stamina#limit). Each point spent provides +1 to their next roll.
 
-## Focus (FP)
-Focus represents a character's ability to think clearly under pressure. It's used for mentally taxing actions, like those that use KNO or PER.
+**Focus (FP)** represents a character's ability to think clearly under pressure. It's used for mentally taxing actions, like those that use KNO or PER.
 
-## Stamina (SP)
-Stamina represents a character's ability to channel energy through their muscles. It's used for physically demanding actions, like those that use AGI or FIT.
+**Stamina (SP)** represents a character's ability to channel energy through their muscles. It's used for physically demanding actions, like those that use AGI or FIT.
 
 ## Limit
 A character's limit represents how hard they can push themselves. It is the maximum amount of SP or FP that can be spent on a single action.
