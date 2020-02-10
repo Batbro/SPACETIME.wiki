@@ -7,9 +7,9 @@
     * [Difficulty](difficulty)
   * [Taking Turns](Taking-Turns)
   * [Action Points](Action-Points)
+  * [Time](Time)
   * [Resting](Resting)
   * [Conditions](Conditions)
-  * [Time](Time)
   * [Star Tokens](Star-Tokens)
 * Characters
   * [Creating A Character](Creating-A-Character)
