@@ -7,7 +7,7 @@ Different actions have different AP costs, but the easiest rule to remember is t
 * ### Drop
      Release hold of something.
 * ### Fall Prone
-     Assuming there's gravity.
+     Assuming there's gravity, of course.
 * ### Speak
      Talk is cheap, but not if it needs a roll; then it's Use Skill.
 
@@ -19,7 +19,7 @@ Different actions have different AP costs, but the easiest rule to remember is t
 * ### Dodge
      Use [AGI](attributes#agility) + [Reflex](skills#reflex) to make an [opposing roll](Making-Rolls#opposing-rolls) for an attack.
 * ### Retrieve/Stow
-     Switching what [gear](gear) is currently being held.
+     Switch what [gear](gear) is currently being held.
 * ### Interact With
      Open, close, push, pull, or press almost anything.
 * ### Build [FP/SP](focus-&-stamina)
