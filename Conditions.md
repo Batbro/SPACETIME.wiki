@@ -1,7 +1,7 @@
 Conditions are negative effects applied to characters that limit what actions they can take. Most conditions are temporary, and characters can take action to remove them.
 
 # Blinded/Deafened
-When a character is blinded or deafened they cannot use their PER dice for any rolls that rely on sight or hearing, respectively.
+When a character is blinded or deafened they cannot use their [PER](attributes#perception-per) dice for any rolls that rely on sight or hearing, respectively.
 
 **Counter:** Wait for the condition to wear off with time or roll [PER](attributes#perception) + [Concentrate](skills#concentrate).
 
