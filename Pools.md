@@ -1,4 +1,4 @@
-Pools are some of a character's most valuable resources, each with a different function. They are all finite in nature, but can be replenished indefinitely.
+Pools are some of a character's most valuable resources, each with a different function. What they all have in common is that they are finite in nature.
 
 ## [Health (HP)](Health)
 A character's overall physical well-being; used to retain consciousness and not die.
