@@ -1,6 +1,6 @@
 Talents are purchasable specializations for characters, each providing unique bonuses to specific actions or abilities. Characters may purchase as many talents as they can afford, and can learn new ones after character creation is complete, but they may only purchase each talent once.
 
-Every talent costs 100 XP.
+Every talent costs 100 [XP](experience).
 
 # Acuity
 _Xel Only_
@@ -52,7 +52,7 @@ The character may retrieve and stow [gear](gear) they are holding for 0 [AP](act
 # Spirited
 _Human Only_
 
-The character may recover up to 2 [SP](Focus-&-Stamina#stamina-sp) from their [Adrenaline Rush](Humans#adrenaline-rush) if they spend at least 2 SP on the roll.
+The character may recover up to 2 [SP](Focus-&-Stamina) from their [Adrenaline Rush](Humans#adrenaline-rush) if they spend at least 2 SP on the roll.
 
 # Sprinter
 The character's [speed](speed) increases by 1m.
@@ -63,4 +63,4 @@ _Robot Only_
 The character may select an additional [Custom Build talent](Robots#custom-build).
 
 # Vigilant
-Before rolling for [turn order](Taking-Turns), the character may choose to apply [Focus Points](Focus-&-Stamina#focus-fp) to their roll, up to their [Limit](Focus-&-Stamina#limit).
+Before rolling for [turn order](Taking-Turns), the character may choose to apply [Focus Points](Focus-&-Stamina) to their roll, up to their [Limit](Focus-&-Stamina#limit).
