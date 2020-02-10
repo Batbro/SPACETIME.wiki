@@ -32,6 +32,9 @@ The character's base carry capacity increases by 10kg.
 # Brawler
 The character may use their FIT die for unarmed damage.
 
+# Evasive
+The character may move up to their [speed](speed) on a successful dodge.
+
 # Upgrade
 _Robot Only_
 
