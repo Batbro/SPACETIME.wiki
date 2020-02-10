@@ -57,9 +57,6 @@ _Small frame only_
 
 The robot may hover or fly indefinitely, but gaining altitude costs 1 PP per move action.
 
-### Android
-The robot may appear to others as a member of a species of equivalent size, provided they maintain their cover. To aid the disguise, the robot may select and learn one talent from the species they resemble.
-
 ### Regenerative Tech
 The robot gains a natural healing rate and recovers 1dFIT HP for every 6 hours they rest.
 
@@ -69,10 +66,15 @@ The robot may choose one piece of equipment to be installed in their person. The
 ### Armored
 The robot gains 1 point of armor, reducing all damage dealt to their HP by 1.
 
-### Scray-Built
-_Large frame only_
+### Android
+The robot may appear to others as a member of a species of equivalent size, provided they maintain their cover.
 
-The robot's design is a Scray model and they can use their secondary arms to use up to 4 AP on any turn they don't take a move action. These actions must be divided between their various arms.
+To aid the disguise, the robot may select and learn one of the following talents from the species they resemble.
+* **Arban:** [Solar Power](Arban#solar-power) or [Grapple](Arban#grapple)
+* **Ferling:** [Scurry](ferlings#scurry) or [Hole Up](ferlings#hole-up)
+* **Human:** [Marathoner](humans#marathoner) or [Versatile](humans#versatile)
+* **Scrays:** [Multitasking](scrays#multitasking) or [Heavily Armed](scrays#heavily-armed)
+* **Xel:** [Telepathy](xel#telepathy) or [All-Seeing](xel#all-seeing)
 
 # Fun Facts
 * _Robots are better than you!_
