@@ -16,7 +16,7 @@ Downed characters lose consciousness and can take no actions until revived. If t
 **Counter:** They must recover at least 1 [HP](health), either through the use of medical supplies or [rest](resting).
 
 # Encumbered
-A character who exceeds their [carry](carry) capacity is encumbered. Their [speed](speed) is reduced by 2m, they have [disadvantage](making-rolls#disadvantage) on all [AGI](attributes#agility-agi) rolls, and their arms are occupied holding some of the gear they're carrying.
+A character who exceeds their [carry](carry) capacity is encumbered. Their [speed](speed) is reduced by 2m, they have [disadvantage](making-rolls#disadvantage) on all [AGI](attributes#agility-agi) rolls, and their arms are occupied holding some of the [gear](gear) they're carrying.
 
 **Counter:** Drop something.
 
