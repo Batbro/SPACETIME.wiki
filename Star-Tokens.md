@@ -1,3 +1,3 @@
 Star Tokens are rewards given out by the Commander to players for doing things that contribute to the fun of the whole group. Telling good jokes, performing colorful roleplay, achieving amazing rolls, and bringing snacks are all great ways to earn star tokens.
 
-Star tokens can be spent by returning them to the Commander. A player may do this BEFORE a roll to add a character's Luck die to the roll, or AFTER a roll to reroll any one die of the player's choosing. A player may only spend 1 star token per turn.
+Star tokens can be spent by returning them to the Commander. A player may do this BEFORE a roll to add a character's [Luck](attributes#luck) die to the roll, or AFTER a roll to reroll any one die of the player's choosing. A player may only spend 1 star token per turn.
