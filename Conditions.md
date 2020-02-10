@@ -25,6 +25,8 @@ Physical fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on
 
 Mental fatigue imposes [disadvantage](Making-Rolls#advantage--disadvantage) on all KNO and PER rolls.
 
+A character cannot endure more than one level of either fatigue.
+
 **Counter:** [Rest](resting) for at least 1 hour.
 
 # Held
