@@ -4,4 +4,4 @@ Health (HP) represents a character's overall physical well-being and how much da
 Every time a character is downed, they suffer an injury. The Commander will randomly select one of their attributes to be reduced by 1 die size, to a minimum of d2. If the character cannot sustain any more injuries, they die.
 
 # Healing
-HP can be recovered through the use of medical supplies or by [resting](resting).
+HP can be recovered through the use of medical supplies or by [resting](resting). A character heals 1dFIT HP for every 6 hours they rest.
