@@ -35,7 +35,7 @@ A character who is grappled is held in place, unable to move or take any action 
 **Counter:** Roll [AGI](attributes#agility-agi) or [FIT](attributes#fitness-fit) + [Athletics](skills#athletics).
 
 # Prone
-Prone characters are lying flat on the ground. Their speed is reduced to 1m via crawling or rolling.
+Prone characters are lying flat on the ground. Their [speed](speed) is reduced to 1m via crawling or rolling.
 
 **Counter:** Spend 1 [AP](action-points) to stand up.
 
@@ -50,6 +50,6 @@ Stunning a character removes some or all of their [Action Points](Action-points)
 **Counter:** Avoid stunning attacks or succeed at the defense rolls against them.
 
 # Unconscious
-Characters that are unconscious are unaware of their surroundings and cannot act until something or someone wakes them.
+Characters that are unconscious are unaware of their surroundings and cannot act.
 
 **Counter:** Someone or something else usually has to wake them.
