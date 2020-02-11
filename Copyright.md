@@ -1,0 +1,1 @@
+The Spacetime game system, species, and setting are Copyright © 2020 Dean Gross. All rights reserved.
