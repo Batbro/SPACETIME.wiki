@@ -1,0 +1,1 @@
+This wiki provides all the basic rules for running and playing an adventure in the Spacetime game system, but they are designed to be flexible in their application. The Commander is free to add, change, or ignore any rules to ensure a fair and fun game experience for everyone.
