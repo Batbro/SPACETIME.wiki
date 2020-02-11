@@ -16,5 +16,5 @@ When multiple characters want to take action, it may be necessary to start [taki
 
 In order for a roll to succeed, the sum of the two dice must be greater than or equal to the action's [difficulty](difficulty), set by the Commander before the roll is made.
 
-# Rule 0
-This handbook provides all the basic rules for running and playing an adventure in Spacetime, but they are designed to be flexible in their application. The Commander is free to add, change, or ignore any rules to ensure a fair and fun game experience for everyone.
+# Continuing Play
+After the dice hit the table and the results are determined, the Commander will narrate how the scenario plays out and what the outcome looks like. If the roll was successful, they may invite the player to help describe how their character carries out their action. The situation changes, time advances, and the adventure continues.
