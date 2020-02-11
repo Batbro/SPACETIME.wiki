@@ -7,7 +7,7 @@ A character's overall physical well-being; used to retain consciousness and not 
 A character's ability to channel mental or physical energy into their efforts; used to provide bonuses to rolls.
 
 ## [Limit](focus-&-stamina#limit)
-The maximum amount of FP or SP a character can use at once.
+The maximum amount of [FP or SP](Focus-&-Stamina) a character can use at once.
 
 ## [Speed](speed)
 How far the character can move in an [action](action-points).
