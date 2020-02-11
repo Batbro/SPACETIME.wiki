@@ -12,7 +12,7 @@
   * [Resting](Resting)
   * [Conditions](Conditions)
   * [Star Tokens](Star-Tokens)
-* Characters
+* [Characters](Characters)
   * [Creating A Character](Creating-A-Character)
   * [Species](Species)
     * [Arban](Arban)
