@@ -55,6 +55,6 @@ The thrill of action can drive humans to push themselves even further than they 
 Humans have had to make a lot of adjustments to thrive in the Network, and they've each done it differently. Human characters may select one additional [talent](talents).
 
 # Fun Facts
-* There is still a sizable population of humans on Earth, living in controlled habitats, waiting their turn to be evacuated. Some others are still hiding in the wilderness or ruins of cities.
+* There is still a sizable population of humans on Earth, living in controlled habitats, waiting their turn to be evacuated. Some others are still hiding in the wilderness or ruins of the old world.
 * Despite being newcomers, humans are naturally curious and have spread all throughout the Network; they comprise a stable percentage of the population across most Network systems.
 * The first Human-established branch world, Midgard in the Odin System, is rapidly expanding development.
