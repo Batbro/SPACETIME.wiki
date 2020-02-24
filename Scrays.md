@@ -1,7 +1,7 @@
 # Details
 **Root World:** Arkaya, Shoonh System
 
-**Size:** Large, 2-2.5m
+**Size:** Large, 2.3-2.8m
 
 **Mass:** 150kg
 
