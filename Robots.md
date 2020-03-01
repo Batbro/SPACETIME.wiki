@@ -55,7 +55,7 @@ Robots do not need food, water, air, or sleep to survive. However, they also do 
 Robots do not have [FP or SP](focus-&-stamina) and instead have a pool of Power (PP). They may use PP for anything that would otherwise require FP or SP, interchangeably, and each point costs the same amount of [XP](experience) as well. Robot characters cannot have more than 30 PP.
 
 ## Custom Build
-Robots characters also receive any 1 of the following talents of their choosing:
+Robots characters also receive any two of the following talents of their choosing:
 
 ### Flight
 _Small frame only_
