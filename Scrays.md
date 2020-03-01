@@ -1,3 +1,5 @@
+![Scrays](https://i.imgur.com/qJf7fJa.png)
+
 # Details
 **Root World:** Arkaya, Shoonh System
 
