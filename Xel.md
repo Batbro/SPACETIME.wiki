@@ -1,3 +1,5 @@
+![Xel](https://i.imgur.com/GAHwz85.png)
+
 # Details
 **Root World:** Vesium, Myr-Konn System
 
