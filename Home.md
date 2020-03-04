@@ -33,7 +33,7 @@
   * [Experience](Experience)
 * Equipment
   * [Credits](Credits)
-  * [Watches](Watches)
+  * [NetCons](NetCons)
   * [Gear](Gear)
 * Starships
 * [The Network](The-Network)
