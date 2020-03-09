@@ -116,9 +116,9 @@ Projected Energy Weapons, or PEWs, never run out of ammunition and never need to
 ### Explosives
 |**Item**      |**Mass**|**Use**  |**Hold**|**Effect**|**Range**|**Damage**|**Defense**|**Price**|
 |--------------|--------|---------|--------|----------|---------|----------|-----------|---------|
-|Plasma Grenade|2 kg    |AGI + Aim|1       |          |30m      |1d12      |           |50 C     |
-|EMP Grenade   |2 kg    |AGI + Aim|1       |Drains and stuns robots|30m      |1d10 PP + 1d2 [AP](action-points)|FIT + Endurance vs [stunned](conditions#stunned)|50 C     |
-|Flash Grenade |2 kg    |AGI + Aim|1       |          |30m      |1 [AP](action-points)|PER + Reflex vs [blinded](conditions#blinded)|50 C     |
-|Smoke Grenade |2 kg    |AGI + Aim|1       |+4 cover bonus|30m      |          |           |50 C     |
-|Sticky Grenade|2 kg    |AGI + Aim|1       |Imposes [stuck](Conditions#stuck)|30m      |      |AGI/FIT + Athletics vs [held](Conditions#held)|50 C     |
-|Gas Grenade   |2 kg    |AGI + Aim|1       |          |30m      |1d2 [AP](action-points)|FIT + Endurance vs [stunned](conditions#stunned)|50 C     |
+|Plasma Grenade|2 kg    |AGI + Aim|1       |          |30 m thrown, 5 m radius|1d12      |           |50 C     |
+|EMP Grenade   |2 kg    |AGI + Aim|1       |Drains and stuns robots|30 m thrown, 5 m radius|1d10 PP + 1d2 [AP](action-points)|FIT + Endurance vs [stunned](conditions#stunned)|50 C     |
+|Flash Grenade |2 kg    |AGI + Aim|1       |          |30 m thrown, 5 m radius|1 [AP](action-points)|PER + Reflex vs [blinded](conditions#blinded)|50 C     |
+|Smoke Grenade |2 kg    |AGI + Aim|1       |+4 cover bonus|30 m thrown, 5 m radius|          |           |50 C     |
+|Sticky Grenade|2 kg    |AGI + Aim|1       |Imposes [stuck](Conditions#stuck)|30 m thrown, 5 m radius|      |AGI/FIT + Athletics vs [held](Conditions#held)|50 C     |
+|Gas Grenade   |2 kg    |AGI + Aim|1       |          |30 m thrown, 5 m radius|1d2 [AP](action-points)|FIT + Endurance vs [stunned](conditions#stunned)|50 C     |
