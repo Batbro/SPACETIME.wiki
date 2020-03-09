@@ -26,7 +26,7 @@ If the item is a weapon, this is how much it hurts.
 Some items force the target to make a defense roll, imposing an additional [condition](condition) on the target if they fail.
 
 ## Price
-The average market price for a new one of these items, listed in Credits (C).
+The average market price for a new one of these items, listed in [Credits (C)](credits).
 
 # Gear Tables
 
