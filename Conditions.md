@@ -45,7 +45,7 @@ Stuck characters cannot take any move or dodge actions.
 **Counter:** The character must free themselves from ensnarement, the means of which will vary.
 
 # Stunned
-Stunning a character removes some or all of their [Action Points](Action-points) from their next turn.
+Stunning a character removes all of their [Action Points](Action-points) from their next turn.
 
 **Counter:** Avoid stunning attacks or succeed at the defense rolls against them.
 
