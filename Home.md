@@ -2,6 +2,7 @@
 * [Materials](Materials)
   * [Dice](Dice)
   * [Character Sheet](Character-Sheet)
+  * [Item Cards](Item-Cards)
 * [Playing The Game](Playing-The-Game)
   * [Rule 0](Rule-0)
   * [Making Rolls](Making-Rolls)
