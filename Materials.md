@@ -31,7 +31,7 @@
 * ## Tokens
      For tracking [pools](pools) or other resources.
 
-* ## Item Cards
+* ## [Item Cards](Item-Cards)
      For tracking [gear](gear). Index cards can work too.
 
 * ## Starship Sheet
