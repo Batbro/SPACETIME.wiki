@@ -45,6 +45,7 @@ There's no such thing as one-size-fits-all-species in the Network. Each item of 
 |Basic Suit  |3/5/8 kg  |           |8 hours air, 8 HP         |300 C    |
 |Armored Suit|5/8/12 kg |1 point damage reduction|8 hours air, 10 HP        |800 C    |
 |Power Armor |8/12/18 kg|2 points damage reduction|8 hours air, 16 HP        |1800 C   |
+|Air Tank & Mask|2/3/5 kg| |8 hours air|100 C|
 
 ## Devices
 
