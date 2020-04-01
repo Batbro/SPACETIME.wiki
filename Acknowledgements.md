@@ -16,6 +16,7 @@ He would also like to thank the scientists, writers, artists, and creative teams
 * Isaac Asimov
 * Douglas Adams
 * Andy Weir
+* Mary Roach
 * Daniel Whiteson & Jorge Cham
 * Winchell Chung
 
