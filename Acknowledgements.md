@@ -28,6 +28,7 @@ He would also like to thank the scientists, writers, artists, and creative teams
 * Stars Without Number
 * Lasers & Feelings
 * Ashen Stars
+* Diaspora
 
 **Film and TV**
 * Star Trek
