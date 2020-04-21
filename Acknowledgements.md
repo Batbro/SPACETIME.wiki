@@ -7,6 +7,7 @@ The author of Spacetime would like to thank the following people for their suppo
 * Steve Underhill
 * Adam Birke
 * Turgut Ozal
+* David J Prokopetz
 
 He would also like to thank the scientists, writers, artists, and creative teams behind the following for their inspiration in the design of the game's rules and setting.
 
