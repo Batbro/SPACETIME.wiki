@@ -7,12 +7,12 @@ XP may be redeemed with the Commander any time the character rests for at least 
 # Attributes
 **XP Cost**
 
-![Attributes XP Cost](https://i.imgur.com/6z6QJnl.png)
+![Attributes XP Cost](https://i.imgur.com/oltNzDU.png)
 
 # Skills
 **XP Cost**
 
-![Skills XP Cost](https://i.imgur.com/ydqWII2.png)
+![Skills XP Cost](https://i.imgur.com/lbu9tHn.png)
 
 # Health/Stamina/Focus
 Every point of HP, FP, or SP costs 50 XP.  Characters cannot have more than 20 points of each.
@@ -20,4 +20,4 @@ Every point of HP, FP, or SP costs 50 XP.  Characters cannot have more than 20 p
 # Limit
 **XP Cost**
 
-![Limit XP Cost](https://i.imgur.com/J9AGZGV.png)
+![Limit XP Cost](https://i.imgur.com/FL1BEZ7.png)
