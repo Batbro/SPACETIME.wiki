@@ -14,4 +14,4 @@ Characters may spend a budget of 1000 [XP](Experience) improving their skills.
 If the player has any unspent [XP](Experience) remaining from the previous steps, they may spend it now on any talents their character may learn.
 
 # 6. Fill In Details
-The character's name, pronouns, age, and home system are all crucial details to establish. A physical description or picture, backstory, or unique personality can also help develop a character.
+Every character has a name, pronouns, and age. Players are also encouraged to also provide physical descriptions, personal backstories, or artistic renderings of their characters.
