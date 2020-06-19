@@ -1,14 +1,14 @@
 # 1. Select A [Species](Species)
-All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Record the character's size, mass, base attributes, pools, and talents from the species' page.
+All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Record the character's species, base attributes, pools, and talents from the species' page.
 
 # 2. Determine [Attributes](attributes)
 Characters may spend a budget of 1200 [XP](Experience) improving their base attributes.
 
-# 3. Improve [Pools](Pools)
-Characters may spend a budget of 500 [XP](Experience) improving their base pools.
-
-# 4. Learn [Skills](skills)
+# 3. Learn [Skills](skills)
 Characters may spend a budget of 1000 [XP](Experience) improving their skills.
+
+# 4. Improve [Pools](Pools)
+Characters may spend a budget of 500 [XP](Experience) improving their base pools.
 
 # 5. Purchase [Talents](talents)
 If the player has any unspent [XP](Experience) remaining from the previous steps, they may spend it now on any talents their character may learn.
