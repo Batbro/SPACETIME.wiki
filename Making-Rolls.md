@@ -9,12 +9,14 @@ Critical failure means the character not only doesn't accomplish their goal, but
 
 Critical success means the player gets to roll their Luck die and add it to their roll.  If the result is greater than the difficulty, they not only succeed, but do so in spectacular fashion and earn a bonus effect. If the result is still insufficient, they do not succeed at their goal but do achieve some small beneficial effect. If the Luck die lands on the same result as the first two, the player is awarded a star token.
 
-# Advantage & Disadvantage
-The Commander may sometimes apply advantage or disadvantage on a roll if circumstances outside of the character's control are influencing the outcome.  Only one of these may be applied at a time, and they cancel out if both are applied to the same roll.
+# Upgrades & Downgrades
+Sometimes a roll's outcome is influenced by factors outside of the character's control, things that provide them with an additional advantage or disadvantage. In these circumstances the Narrator may apply upgrades or downgrades to the roll.
 
-When a roll has advantage, add a third die to the roll, equal in size to the largest one, and remove the die with the lowest result.
+An upgrade increases the size of one die by one level, for example, upgrading a d6 to a d8. If both dice are already d12s, add 1d2 to the roll instead.
 
-When a roll has disadvantage, add a third die to the roll, equal in size to the largest one, and remove the die with the highest result.
+A downgrade decreases the size of one die by one level, for example, downgrading a d6 to a d4. If both dice are already d2s, the roll automatically fails.
+
+Upgrades and downgrades may stack with themselves or cancel each other out, but no more than 3 of them may be applied to any one roll.
 
 # Trying Again
 Generally, characters are free to retry failed actions as many times as their circumstances will permit, but there are some exceptions.
@@ -24,9 +26,9 @@ If the roll was a test of a character's knowledge base or passive awareness, lik
 If the roll was an attempt to persuade, deceive, or intimidate another character, then subsequent attempts will be made much more difficult if not impossible due to the initial failure.
 
 # Assisting Rolls
-When one character wants to help another, they may attempt an assisting roll. Players should describe how they are using their skills to aid their ally's action. Examples might include a doctor might lending medical jargon to someone faking an illness, or one person providing a distraction for another's stealthy escape.
+When one character wants to help another, they may attempt an assisting roll. Players should describe how they are using their skills to aid their ally's action. Examples might include a doctor might lending medical jargon to someone faking an illness, or one character providing a distraction for another's stealthy escape.
 
-The assisting character makes a roll using their own attributes and skills. If it succeeds, their ally gains advantage on the action they are attempting.
+The assisting character makes a roll using their own attributes and skills. If it succeeds, their ally can upgrade one die on the action they are attempting.
 
 # Opposing Rolls
 When one character wants to counter another's action, they can take action and make an opposing roll.  Examples include dodging away from laser fire, trying to detect if someone is lying, and searching for someone in hiding.
