@@ -29,7 +29,6 @@
     * [Focus (FP) & Stamina (SP)](Focus-&-Stamina)
     * [Speed](Speed)
     * [Carry](Carry)
-  * [Background](Background)
   * [Talents](Talents)
   * [Experience](Experience)
 * Equipment
