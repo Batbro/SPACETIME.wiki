@@ -39,6 +39,7 @@
   * [Ship Statistics](Ship-Statistics)
   * [Ship Systems](Ship-Systems)
   * [Ship Action](Ship-Action)
+  * Spaceship Sheet
 * [The Network](The-Network)
 * [Copyright](Copyright)
 * [Acknowledgements](Acknowledgements)
