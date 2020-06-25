@@ -1,10 +1,10 @@
 # Details
 
 ## Name
-No one likes referring to their spaceship by their transponder code, so every ship gets a name. Each player should write one or more name suggestions on a slip of paper, then the whole group votes to select their favorite one.
+No one likes referring to their spaceship by their transponder code, so every ship gets a name. Each player writes one or more name suggestions on a slip of paper, then the whole group votes to select their favorite one.
 
 ## Emblem
-Each ship also has a unique symbol or insignia painted on its exterior hull, for visual identification. Again, each player should draw their own suggestion and then vote as a group.
+Each ship also has a unique symbol or insignia painted on its exterior hull, for visual identification. Again, each player draws their own suggestion and then everyone votes as a group.
 
 # Statistics
 
