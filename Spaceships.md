@@ -4,4 +4,4 @@ Every ship is unique, which will be reflected in the strength of the ship's [sta
 
 Ships are expensive and require full teams to operate effectively, so they are usually treated as a communal resource for the whole crew. It can be fun and helpful to think of the spaceship as a "shared character" for all players.
 
-Most ships are not designed to handle both the pressures of deep space and planetary atmospheres. Most space crews will have two ships, an "orbit-to-orbit" rocket designed to travel between worlds and a "surface-to-orbit" lander docked inside it.
+Very few ships are designed to handle both the pressures of deep space and planetary atmospheres. Most space crews will have two ships, an "orbit-to-orbit" rocket designed to travel between worlds and a "surface-to-orbit" lander docked inside it.
