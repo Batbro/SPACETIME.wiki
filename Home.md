@@ -35,7 +35,10 @@
   * [Credits](Credits)
   * [NetCons](NetCons)
   * [Gear](Gear)
-* Starships
+* [Spaceships](Spaceships)
+  * [Ship Statistics](Ship-Statistics)
+  * [Ship Systems](Ship-Systems)
+  * [Ship Action](Ship-Action)
 * [The Network](The-Network)
 * [Copyright](Copyright)
 * [Acknowledgements](Acknowledgements)
