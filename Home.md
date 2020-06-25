@@ -2,6 +2,7 @@
 * [Materials](Materials)
   * [Dice](Dice)
   * [Character Sheet](Character-Sheet)
+  * Spaceship Sheet
   * [Item Cards](Item-Cards)
 * [Playing The Game](Playing-The-Game)
   * [Rule 0](Rule-0)
@@ -39,7 +40,6 @@
   * [Ship Statistics](Ship-Statistics)
   * [Ship Systems](Ship-Systems)
   * [Ship Action](Ship-Action)
-  * Spaceship Sheet
 * [The Network](The-Network)
 * [Copyright](Copyright)
 * [Acknowledgements](Acknowledgements)
