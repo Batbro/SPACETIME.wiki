@@ -37,13 +37,19 @@ Limit is the maximum amount of power that may be rerouted per turn.
 # Resources
 
 ## Funds
+Most crews maintain a shared fund of [credits](credits) to cover maintenance expenses and save for upgrades.
 
 ## Cargo
+Any equipment or goods not carried on someone's person go here.
 
 ## Supplies
+Maintaining a ship and crew in space comes with expenses, and every ship's stores are finite. However, all of these items can be easily replenished for a price at almost any spacedock.
 
 ### Provisions
+The food, water, air, and propellant required to traverse the great distances between worlds.
 
 ### Repair
+The spare parts and materials necessary for effecting [repairs](Ship-Action#repairs) on the ship.
 
 ### Medical
+The ship's stock of bandages, pharmaceuticals, and other supplies used to restore people's [health](health).
