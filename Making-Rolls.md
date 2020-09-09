@@ -10,13 +10,13 @@ Critical failure means the character not only doesn't accomplish their goal, but
 Critical success means the player gets to roll their Luck die and add it to their roll.  If the result is greater than the difficulty, they not only succeed, but do so in spectacular fashion and earn a bonus effect. If the result is still insufficient, they do not succeed at their goal but do achieve some small beneficial effect. If the Luck die lands on the same result as the first two, the player is awarded a star token.
 
 # Upgrades & Downgrades
-Sometimes a roll's outcome is influenced by factors outside of the character's control, things that provide them with an additional advantage or disadvantage. In these circumstances the Narrator may apply upgrades or downgrades to the roll.
+Sometimes a roll's outcome is influenced by factors outside of the character's control, things that provide them with an additional advantage or disadvantage. In these circumstances the Narrator may apply an upgrade or downgrade to the roll.
 
 An upgrade increases the size of one die by one level, for example, upgrading a d6 to a d8. If both dice are already d12s, add 1d2 to the roll instead.
 
 A downgrade decreases the size of one die by one level, for example, downgrading a d6 to a d4. If both dice are already d2s, the roll automatically fails.
 
-Upgrades and downgrades may stack with themselves or cancel each other out, but no more than 3 of them may be applied to any one roll.
+A roll can only be upgraded or downgraded once. If a roll is both upgraded and downgraded, they cancel out and the roll is made unmodified.
 
 # Trying Again
 Generally, characters are free to retry failed actions as many times as their circumstances will permit, but there are some exceptions.
