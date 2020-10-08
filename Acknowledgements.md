@@ -7,7 +7,6 @@ The author of Spacetime would like to thank the following people for their suppo
 * Steve Underhill
 * Adam Birke
 * Turgut Ozal
-* David J Prokopetz
 
 He would also like to thank the scientists, writers, artists, and creative teams behind the following for their inspiration in the design of the game's rules and setting.
 
@@ -20,6 +19,12 @@ He would also like to thank the scientists, writers, artists, and creative teams
 * Mary Roach
 * Daniel Whiteson & Jorge Cham
 * Winchell Chung
+
+**Game Designers**
+* Whitson John Kirk III
+* Michael E. Shea
+* David J. Prokopetz
+* Justin Alexander
 
 **Tabletop RPGs**
 * Traveller
