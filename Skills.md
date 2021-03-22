@@ -1,143 +1,68 @@
-Skills are measures of a character's proficiency in various areas of expertise. They are measured in die sizes, which are used for [making rolls](making-rolls) with that skill. Which [attribute](attributes) they are used with will vary, though some general suggestions have been provided.
+Skills are measures of a character's proficiency in various areas of expertise. They are measured in die sizes, which are used for [making rolls](making-rolls) with that skill.
 
-# Aim
-_AGI, PER_
+Which [attribute](attributes) they are used with will vary, though some general examples have been provided. The Narrator is free to call for any combination of attributes and skills they deem most appropriate, and players are encouraged to look for unique approaches that allow them to utilize their characters' strengths.
 
-Accurately directing projectiles at distant targets. Use AGI for thrown items and PER for aimed weapons.
+# ACCURACY
+Ranged precision.
+* _Aiming a weapon = SENSE + ACCURACY_
+* _Throwing an object = MOBILITY + ACCURACY_
 
-# Athletics
-_AGI, FIT_
+# APPEAL
+Persuading, charming, and negotiating.
+* _Making an emotional plea = SOCIAL + APPEAL_
+* _Engaging in intellectual debate = MIND + APPEAL_
 
-Performing feats of physical strength, speed, and dexterity.
+# ATHLETICS
+Performing feats of physical strength and agility.
+* _Climbing a fence = MOBILITY + ATHLETICS_
+* _Smashing through a door = BODY + ATHLETICS_
 
-# Concentrate
-_PER_
+# CULTURE
+Knowledge of history, law, language, or etiquette.
+* _Navigating a bureaucracy = MIND + CULTURE_
+* _Blending into a crowd = SOCIAL + CULTURE_
 
-Blocking out distractions and maintaining attention on the task at hand.
-
-# Deception
-_CHA_
-
+# DECEPTION
 Convincingly hiding the truth from others.
+* _Telling a lie = SOCIAL + DECEPTION_
+* _Sneaking silently = MOBILITY + DECEPTION_
 
-# Diplomacy
-_CHA_
+# ELECTRONICS
+Using, hacking, and troubleshooting digital devices.
+* _Reprogramming a machine = MIND + ELECTRONICS_
+* _Identifying security vulnerabilities = SENSE + ELECTRONICS_
 
-Charming, persuading, and negotiating with people.
-
-# Electronics
-_KNO_
-
-Using, programming, hacking, and troubleshooting digital devices.
-
-# Endurance
-_FIT_
-
-Withstanding pain, poisons, and deprivation from necessities like air.
-
-# Explosives
-_KNO_
-
-Safely handling bombs, grenades, and other flammable reagents.
-
-# Finesse
-_AGI_
-
-Performing actions that require manual dexterity and coordination.
-
-# History
-_KNO_
-
-Remembering past events, civilizations, languages, and their paths through time.
-
-# Insight
-_CHA, PER_
-
-Recognizing people's motivations, intentions, and deceptions.
-
-# Intimidate
-_CHA, FIT_
-
+# INTIMIDATE
 Coercing and instilling fear in others.
+* _Holding someone up by the collar = BODY + INTIMIDATE_
+* _Assessing what they're afraid of = SENSE + INTIMIDATE_
 
-# Law
-_KNO_
+# MECHANICS
+Repairing, maintaining, or sabotaging machinery.
+* _Diagnosing a mysterious problem = SENSE + MECHANICS_
+* _Affecting repairs = MIND + MECHANICS_
 
-Understanding legal procedure, enforcement, and bureaucracy.
+# MEDICAL
+Diagnosing and treating injuries and illnesses.
+* _Applying first aid = MIND + MEDICAL_
+* _Performing delicate surgery = MOBILITY + MEDICAL_
 
-# Mechanics
-_KNO_
+# MELEE
+Close-quarters fighting and grappling.
+* _Wrestling = BODY + MELEE_
+* _Fencing = MOBILITY + MELEE_
 
-Repairing and maintaining machinery and its components.
+# PILOT
+Maneuvering and navigating starships, rovers, aircraft, and other vehicles.
+* _Performing evasive maneuvers = MANEUVERING + PILOT_
+* _Manually plotting a course = MIND + PILOT_
 
-# Medical
-_KNO_
+# SCIENCE
+Knowledge about specific scientific fields and their leading theories. Each science must be learned separately.
 
-Diagnosing and treating wounds and illnesses.
+* _Recognizing scientific concepts out of context = SENSE + SCIENCE_
+* _Researching an anomaly = MIND + SCIENCE_
 
-# Melee
-_AGI, FIT_
-
-Fighting in close-quarters, either unarmed or with melee weapons.
-
-# Navigate
-_KNO, PER_
-
-Maintaining one's bearings and charting a path to a destination.
-
-# Perform
-_CHA_
-
-Displaying for public presentation, whether it be acting, music, or any other demonstration of artistry.
-
-# Pilot
-_MAN_
-
-Maneuvering and steering starships, rovers, aircraft, and other vehicles. Usually used with the vehicle's Maneuvering (MAN) attribute.
-
-# Reflex
-_AGI, PER_
-Reacting quickly to danger and taking action to avoid it. Used in rolls for determining [turn order](Taking-Turns).
-
-# Research
-_KNO_
-
-Studying unfamiliar subjects and obtaining new information.
-
-# Spot
-_PER_
-
-Noticing subtle or hidden details.
-
-# Stealth
-_AGI_
-
-Moving quickly, quietly and staying out of sight.
-
-# Survival
-_KNO_
-
-Knowing how to stay alive in the wilderness.
-
-# Etiquettes
-_CHA, KNO_
-
-Remembering specific social norms and conventions. Each etiquette must be learned and upgraded separately.
-* ## Academic
-     Scientists, historians, scholars, and other varieties of nerd.
-* ## Commerce
-     Merchants, accountants, investors, and other money-minded people.
-* ## Criminal
-     Smugglers, pirates, gangsters, and other folks of dubious repute.
-* ## Politics
-     Diplomats, legislators, bureaucrats, and other official representatives.
-* ## Security
-     Law enforcers, soldiers, mercenaries, and other armed guards.
-
-# Sciences
-_KNO_
-
-Remembering information about specific scientific fields and their leading theories. Each science must be learned and upgraded separately.
 * ## Astronomy
      The study of space, stars, planets, and other cosmic phenomena.
 * ## Biology
