@@ -7,7 +7,7 @@ Body is a measure of a character's physical fitness and fortitude. It's used to 
 Mind is a measure of a character's logical reasoning and memory. It's used to perform actions which require using one's intellect or education, such as applying first aid, repairing technology, or analyzing data.
 
 # MOBILITY
-Mobility is a measure of a character's dexterity and coordination. It's used to perform actions that require skillful and nimble movement, such as dodging, sneaking, and climbing. It's also used to determine a character's place in the [turn order](Taking-Turns).
+Mobility is a measure of a character's dexterity and reflexes. It's used to perform actions that require skillful and nimble movement, such as dodging, sneaking, and climbing. It's also used to determine a character's place in the [turn order](Taking-Turns).
 
 # SENSE
 Sense is a measure of a character's perception and intuition. It's used to perform actions that require awareness and quick processing of information, such as aiming weapons, noticing small details, and deducing people's intentions.
