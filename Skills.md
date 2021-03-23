@@ -58,16 +58,7 @@ Maneuvering and navigating starships, rovers, aircraft, and other vehicles.
 * _Manually plotting a course = MIND + PILOT_
 
 # SCIENCE
-Knowledge about specific scientific fields and their leading theories. Each science must be learned separately.
+Knowledge about scientific fields such as biology, physics, or chemistry and their leading theories.
 
 * _Recognizing scientific concepts out of context = SENSE + SCIENCE_
 * _Researching an anomaly = MIND + SCIENCE_
-
-* ## Astronomy
-     The study of space, stars, planets, and other cosmic phenomena.
-* ## Biology
-     The study of living organisms and the ecosystems they form.
-* ## Chemistry
-     The study of the elements and their reactions at the atomic or molecular level.
-* ## Physics
-     The study of matter, energy, and the fundamental forces that drive their motion.
