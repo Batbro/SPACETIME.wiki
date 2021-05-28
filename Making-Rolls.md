@@ -27,4 +27,4 @@ When one character wants to help another, they may attempt an assisting roll. Pl
 The assisting character makes a roll using their own attributes and skills. If it succeeds, their ally can Upgrade one die on their action.
 
 # Opposing Rolls
-If two player characters attempt to take action that brings them into conflict with one another, they can resolve it through an Opposed Roll. Both characters make their respective rolls and compare their rolls against each other rather than against a difficulty.  In the event of a tie, both players roll their Luck die and compare the results, repeating if necessary.
+If two player characters attempt to take action that brings them into conflict with one another, they can resolve it through an Opposed Roll. Both characters make their respective rolls and compare their results against each other rather than against a difficulty.  In the event of a tie, both players roll their Luck die and compare the results, repeating if necessary.
