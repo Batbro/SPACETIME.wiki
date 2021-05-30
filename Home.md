@@ -28,7 +28,6 @@
   * [Skills](Skills)
   * [Pools](Pools)
     * [Health (HP)](Health)
-    * [Focus (FP) & Stamina (SP)](Focus-&-Stamina)
     * [Speed](Speed)
     * [Carry](Carry)
   * [Talents](Talents)
