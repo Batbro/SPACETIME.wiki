@@ -26,8 +26,7 @@
     * [Robots](Robots)
   * [Attributes](Attributes)
   * [Skills](Skills)
-  * [Pools](Pools)
-    * [Carry](Carry)
+  * [Carry](Carry)
   * [Talents](Talents)
   * [Experience](Experience)
 * Equipment
