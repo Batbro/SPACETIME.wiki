@@ -17,7 +17,7 @@
 |Adult       |20-70    |
 |Elder       |70+      |
 
-**Names:** Humans are given unique names from their parents, sometimes after an ancestor or relative, and a surname from their family. Examples include Rey McScriff, Anatoli Smorin, and Karl Dandleton.
+**Names:** Humans are given unique names from their parents, sometimes after an ancestor or relative, and a surname from their family. Examples include Rey McScriff, Anatoli Smorin, and Karla Dandleton.
 
 # Appearance
 Humans are the tallest bipeds in the Network, and they've got a pair of highly-flexible arms and dextrous hands as well. Their bodies are covered in soft skin, ranging from pale pink to dark brown, and patchy spots of hair, especially on their heads. It naturally grows in shades of black, brown, red, or yellow, but many humans take great joy in grooming, decorating, or styling their hair.
