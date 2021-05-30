@@ -27,8 +27,6 @@
   * [Attributes](Attributes)
   * [Skills](Skills)
   * [Pools](Pools)
-    * [Health (HP)](Health)
-    * [Speed](Speed)
     * [Carry](Carry)
   * [Talents](Talents)
   * [Experience](Experience)
