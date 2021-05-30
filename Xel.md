@@ -62,5 +62,5 @@ Xel eyes are highly-sensitive receptors adapted for night and underground life. 
 
 # Fun Facts
 * Xel are naturally nocturnal, and dig their homes underground to sleep during the day. There are entire underground cities on Vesium!
-* Xel are one of the Network's two founding member species, alongside the Arban, and the current [star date](time) is measured in seconds elapsed since their first contact.
+* The Xel ability to overcome language barriers via telepathy was instrumental in early interstellar diplomatic relations.
 * `[R E D A C T E D]`
