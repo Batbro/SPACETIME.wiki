@@ -20,6 +20,7 @@
     * [Arban](Arban)
     * [Ferlings](Ferlings)
     * [Humans](Humans)
+    * [Pteru](Pteru)
     * [Scrays](Scrays)
     * [Xel](Xel)
     * [Robots](Robots)
