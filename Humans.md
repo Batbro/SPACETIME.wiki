@@ -20,9 +20,7 @@
 **Names:** Humans are given unique names from their parents, sometimes after an ancestor or relative, and a surname from their family. Examples include Rey McScriff, Anatoli Smorin, and Karla Dandleton.
 
 # Appearance
-Humans are the tallest bipeds in the Network, and they've got a pair of highly-flexible arms and dextrous hands as well. Their bodies are covered in soft skin, ranging from pale pink to dark brown, and patchy spots of hair, especially on their heads. It naturally grows in shades of black, brown, red, or yellow, but many humans take great joy in grooming, decorating, or styling their hair.
-
-Their faces feature two small colorful eyes, a slightly protruding nose, and a highly-expressive mouth, framed on either side of the head with a pair of ears.
+Humans are bipeds with a remarkably upright posture, and they've got a pair of highly-flexible arms with dextrous hands at the ends. Their bodies are covered in soft skin, ranging from pale pink to dark brown, and patchy spots of hair, especially on their heads. It naturally grows in shades of black, brown, red, or yellow, but many humans take great joy in grooming, decorating, or styling their hair. Their faces are extremely expressive, featuring two colorful eyes, a protruding nose, and a highly-articulated mouth.
 
 # Culture
 Humans in the Network are several generations removed from their root world, Earth, which they had to evacuate as refugees centuries ago. They are a people in diaspora, fractured and disparate. Some still maintain old traditions from Earth, others are assimilating themselves into other species' societies, and a few are trying to create new ways of life from square one.
