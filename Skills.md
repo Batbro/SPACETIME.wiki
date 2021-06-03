@@ -17,6 +17,11 @@ Performing feats of physical strength and agility.
 * _Climbing a fence = MOBILITY + ATHLETICS_
 * _Smashing through a door = BODY + ATHLETICS_
 
+# COERCION
+Intimidating and commanding others.
+* _Holding someone up by the collar = BODY + INTIMIDATE_
+* _Assessing what they're afraid of = SENSE + INTIMIDATE_
+
 # CULTURE
 Knowledge of history, law, language, or etiquette.
 * _Navigating a bureaucracy = MIND + CULTURE_
@@ -31,11 +36,6 @@ Convincingly hiding the truth from others.
 Using, hacking, and troubleshooting digital devices.
 * _Reprogramming a machine = MIND + ELECTRONICS_
 * _Identifying security vulnerabilities = SENSE + ELECTRONICS_
-
-# INTIMIDATE
-Coercing and instilling fear in others.
-* _Holding someone up by the collar = BODY + INTIMIDATE_
-* _Assessing what they're afraid of = SENSE + INTIMIDATE_
 
 # MECHANICS
 Repairing, maintaining, or sabotaging machinery.
