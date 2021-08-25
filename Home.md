@@ -11,6 +11,7 @@
   * [Taking Turns](Taking-Turns)
   * [Action Points](Action-Points)
   * [Damage & Healing](Damage-&-Healing)
+    * [Damage Types](Damage-Types)
   * [Time](Time)
   * [Conditions](Conditions)
   * [Star Tokens](Star-Tokens)
