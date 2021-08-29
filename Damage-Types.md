@@ -15,9 +15,9 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 **Defenses:** Fire-resistant materials may protect an individual user, but long-term defense against a fire requires extinguishing it, whether that be with water, chemical extinguishers, or simply depriving it of oxygen or fuel.
 
 # Laser
-**Typical Sources:** Projected Energy Weapons.
+**Typical Sources:** Projected energy weapons.
 
-**Effects:** Projected energy weaponry are some of the most common arms in use today, as kinetic projectile weapons are highly illegal in most inhabited systems. These beams of focused light impart huge amounts of energy into their target in fractions of a second, inflicting painful burns or even puncture wounds.
+**Effects:** Projected energy weapons are some of the most common arms in use today, as kinetic projectile weapons are highly illegal in most inhabited systems. These beams of focused light impart huge amounts of energy into their target in fractions of a second, inflicting painful burns or even puncture wounds.
 
 **Defenses:** Projected energy shields are the primary and most popular defense against lasers, as they were designed specifically to counter their devastating power.
 
@@ -52,13 +52,13 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Toxic
 **Typical Sources:** Poisons, venoms, noxious gases.
 
-**Effects:** When introduced into the body, toxic substances interfere with cellular activity and may degrade or destroy vital tissues. There are a wide variety of toxins in the universe, from slow to fast-acting, from mildly uncomfortable to exceedingly deadly, but thankfully advanced medicine offers numerous countermeasures to each type, provided the victim can receive medical aid in time. Lacking organic structures, robots are naturally immune to toxic damage.
+**Effects:** When introduced into the body, toxic substances interfere with cellular activity and may degrade or destroy vital tissues. There are a wide variety of toxins in the universe, from slow to fast-acting, from mildly uncomfortable to exceedingly deadly.
 
-**Defenses:** 
+**Defenses:** Medical intervention is the best countermeasure to most toxins, and the sooner it can be received the better. Lacking organic structures, robots are obviously immune to toxic damage.
 
 # Universal
 **Typical Sources:** Exhaustion, suffocation, thirst.
 
 **Effects:** Universal damage includes all sources of damage that do not fit into any of the above categories, or any sources of damage the Narrator decides should bypass all resistances and immunity. The most obvious examples involve a character deprived of what they need to live, whether that be air, water, or time to recharge, but the Narrator may find additional edge cases for its use.
 
-**Defenses:** 
+**Defenses:** There is no defense against universal damage; the victim must address the root cause of the problem soon or continue to suffer further damage until they perish.
