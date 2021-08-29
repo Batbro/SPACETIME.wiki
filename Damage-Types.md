@@ -3,7 +3,7 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Electric
 **Typical Sources:** Exposed wires, lightning strikes, overloading conduits.
 
-**Effects:** Electric damage occurs when an electric current passes through a person's body, and any tissues, organs, or neurons in the way, potentially inflicting severe burns or uncontrollable spasms that stun the victim. Robots are particularly vulnerable to electric damage, as the current may disrupt or fry their sensitive electronics.
+**Effects:** High-voltage currents passing through a person's body, and any tissues, organs, or neurons in the way, can potentially inflict severe burns or uncontrollable spasms that stun the victim. Robots are particularly vulnerable to electric damage, as the current may disrupt or overload their sensitive circuitry.
 
 **Defenses:** Protective equipment made from insulating materials is advised when dealing with electric hazards. Projected energy shields can also defend someone from arcs and discharges, but they'll be useless if the user makes contact with the electric source directly.
 
