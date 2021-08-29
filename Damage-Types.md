@@ -38,7 +38,8 @@ Everyone has an ideal temperature range in which they can survive, and existing 
 # Toxic
 **Typical Sources:** Poisons, venoms, noxious gases.
 
-
+When introduced into the body, toxic substances interfere with cellular activity and may degrade or destroy vital tissues. There are a wide variety of toxins in the universe, from slow to fast-acting, from mildly uncomfortable to exceedingly deadly, but thankfully advanced medicine offers numerous countermeasures to each type, provided the victim can receive medical aid in time. Lacking organic structures, robots are naturally immune to toxic damage.
 
 # Universal
-**Typical Sources:** Suffocation, starvation, thirst.
+**Typical Sources:** Exhaustion, suffocation, thirst.
+
