@@ -54,7 +54,7 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 
 **Effects:** When introduced into the body, toxic substances interfere with cellular activity and may degrade or destroy vital tissues. There are a wide variety of toxins in the universe, from slow to fast-acting, from mildly uncomfortable to exceedingly deadly.
 
-**Defenses:** Medical intervention is the best countermeasure to most toxins, and the sooner it can be received the better. Lacking organic structures, robots are obviously immune to toxic damage.
+**Defenses:** Medical intervention is the best countermeasure to most toxins, and the sooner it can be received the better. Lacking organic structures, robots are obviously immune to toxic damage, and Arban regenerative abilities give them resistance to it as well.
 
 # Universal
 **Typical Sources:** Exhaustion, suffocation, thirst.
