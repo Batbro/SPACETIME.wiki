@@ -23,7 +23,7 @@ Kinetic energy imparted into the body can destroy it in a variety of ways. A sha
 # Radioactive
 **Typical Sources:** Fusion reactors, cosmic rays, nuclear decay.
 
-High-energy particles ejected from nuclear processes can damage organisms at the cellular or even genetic level, potentially leading to long-term illness or death even if the person survives the initial exposure. Robots are not immune to the damaging potential of these particles either, as they can easily penetrate most materials and interfere with their delicate circuits. Arban, however, do boast an impressive resistance to radioactive damage with their natural regenerative abilities. Other organisms are advised to protect themselves with adequate radiation shielding, such as lead walls, hazardous environment suits, or projected energy shields.
+High-energy particles ejected from nuclear processes can damage organisms at the cellular or even genetic level. Robots are not immune to the damaging potential of these particles either, as they can easily penetrate most materials and interfere with their delicate circuits. Arban, however, do boast an impressive resistance to radioactive damage with their natural regenerative abilities. Other organisms are advised to protect themselves with adequate radiation shielding, such as lead walls, hazardous environment suits, or projected energy shields.
 
 # Sonic
 **Typical Sources:** Stun grenades, Pteru screeches, sonic booms.
