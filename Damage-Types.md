@@ -23,16 +23,22 @@ Kinetic energy imparted into the body can destroy it in a variety of ways. A sha
 # Radioactive
 **Typical Sources:** Fusion reactors, cosmic rays, nuclear decay.
 
-High-energy particles ejected from nuclear processes can damage organisms at the cellular or even genetic level. Robots are not immune to the damaging potential of these particles either, as they can easily penetrate most materials and interfere with their delicate circuits. Arban, however, do boast an impressive resistance to radioactive damage with their natural regenerative abilities. Other organisms are advised to protect themselves with adequate radiation shielding, such as lead walls, hazardous environment suits, or projected energy shields.
+High-energy ionizing radiation ejected from nuclear processes can damage people all the way down to the atomic level. These emissions can easily penetrate most materials and damage someone's cells, genetic material, or circuitry. Arban, however, do boast an impressive resistance to radioactive damage with their natural regenerative abilities. Other organisms are advised to protect themselves with adequate radiation shielding, such as lead walls, hazardous environment suits, or projected energy shields.
 
 # Sonic
 **Typical Sources:** Stun grenades, Pteru screeches, sonic booms.
 
+Intense shockwaves of sound can not only shake their targets to the bone, but also deafen them. Naturally, sound requires a medium through which to propagate, such as air, and there is no sonic damage to be found in the vacuum of space.
+
 # Thermal
 **Typical Sources:** Extreme heat or cold.
 
+Everyone has an ideal temperature range in which they can survive, and existing outside of this range for prolonged periods of time will take its toll. This type of damage is typically dealt much more slowly than other types of damage, but can easily spell doom for the ill-prepared nonetheless. Always check the temperature range of the worlds you plant to visit ahead of time and be sure to pack accordingly. Humans exhibit a resistance to thermal damage, making them well-suited to life in a wide variety of climates.
+
 # Toxic
-**Typical Sources:** Poisons, venoms, toxic gases.
+**Typical Sources:** Poisons, venoms, noxious gases.
+
+
 
 # Universal
 **Typical Sources:** Suffocation, starvation, thirst.
