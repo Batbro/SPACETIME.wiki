@@ -24,7 +24,7 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Physical
 **Typical Sources:** Blades, unarmed attacks, gravity.
 
-**Effects:** Kinetic energy imparted into the body can destroy it in a variety of ways. A sharp edge or a fine point can slice or puncture soft tissue, but the same energy applied as a blunt force can crush harder materials; every material has a breaking point.
+**Effects:** Kinetic energy imparted into the body can destroy it in a variety of ways. A sharp edge or a fine point can slice or puncture soft tissue, but the same energy applied as a blunt force can crush harder materials; everything has a breaking point.
 
 **Defenses:** The only defense against physical damage is armor, such as the tough natural carapace of a Scray.
 
