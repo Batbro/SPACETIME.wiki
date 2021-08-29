@@ -3,7 +3,7 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Electric
 **Typical Sources:** Exposed wires, lightning strikes, overloading conduits.
 
-**Effects:** High-voltage currents passing through a person's body, and any tissues, organs, or neurons in the way, can potentially inflict severe burns or uncontrollable spasms that stun the victim. Robots are particularly vulnerable to electric damage, as the current may disrupt or overload their sensitive circuitry.
+**Effects:** High-voltage currents passing through a person's body, and any tissues, organs, or neurons in the way, can potentially inflict burns or uncontrollable spasms that stun the victim. Robots are particularly vulnerable to electric damage, as the current may disrupt or overload their sensitive circuitry.
 
 **Defenses:** Protective equipment made from insulating materials is advised when dealing with electric hazards. Projected energy shields can also defend someone from arcs and discharges, but they'll be useless if the user makes contact with the electric source directly.
 
@@ -17,37 +17,37 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Laser
 **Typical Sources:** Projected Energy Weapons.
 
-**Effects:** Projected energy weaponry are some of the most common arms in use today, as kinetic projectile weapons are highly illegal in most inhabited systems. These beams of focused light impart huge amounts of energy into their target in fractions of a second. Projected energy shields can absorb laser damage, as they were designed to protect against their devastating power.
+**Effects:** Projected energy weaponry are some of the most common arms in use today, as kinetic projectile weapons are highly illegal in most inhabited systems. These beams of focused light impart huge amounts of energy into their target in fractions of a second, inflicting painful burns or even puncture wounds.
 
-**Defenses:** 
+**Defenses:** Projected energy shields are the primary and most popular defense against lasers, as they were designed specifically to counter their devastating power.
 
 # Physical
 **Typical Sources:** Blades, unarmed attacks, gravity.
 
-**Effects:** Kinetic energy imparted into the body can destroy it in a variety of ways. A sharp edge or a fine point can slice or puncture soft tissue, but the same energy applied as a blunt force can crush harder materials. The only defense against physical damage is armor, such as the tough natural carapace of a Scray.
+**Effects:** Kinetic energy imparted into the body can destroy it in a variety of ways. A sharp edge or a fine point can slice or puncture soft tissue, but the same energy applied as a blunt force can crush harder materials; every material has a breaking point.
 
-**Defenses:** 
+**Defenses:** The only defense against physical damage is armor, such as the tough natural carapace of a Scray.
 
 # Radioactive
 **Typical Sources:** Fusion reactors, cosmic rays, nuclear decay.
 
-**Effects:** High-energy ionizing radiation ejected from nuclear processes can damage people all the way down to the atomic level. These emissions can easily penetrate most materials and damage someone's cells, genetic material, or circuitry. Arban, however, do boast an impressive resistance to radioactive damage with their natural regenerative abilities. Other organisms are advised to protect themselves with adequate radiation shielding, such as lead walls, hazardous environment suits, or projected energy shields.
+**Effects:** High-energy ionizing radiation ejected from nuclear processes can damage people all the way down to the atomic level. These emissions can easily penetrate most materials and damage someone's cells, genetic material, or circuitry.
 
-**Defenses:** 
+**Defenses:** All individuals are advised to protect themselves with adequate shielding, such as lead walls, radiation suits, or projected energy shields. Arban do however boast an impressive natural resistance to radioactive damage with their regenerative abilities.
 
 # Sonic
 **Typical Sources:** Stun grenades, Pteru screeches, sonic booms.
 
-**Effects:** Intense shockwaves of sound can not only shake their targets to the bone, but also deafen them. Naturally, sound requires a medium through which to propagate, such as air, and there is no sonic damage to be found in the vacuum of space.
+**Effects:** Intense shockwaves of sound can not only shake their targets to the bone, but also leave them deafened and vulnerable to follow-up attacks.
 
-**Defenses:** 
+**Defenses:** Defending against sonic damage means defending your auditory receptors, hastily with your own appendages if you don't have time for anything better. As sound cannot propagate without a medium such as air, there is also no sonic damage in the void of space.
 
 # Thermal
 **Typical Sources:** Extreme heat or cold.
 
-**Effects:** Everyone has an ideal temperature range in which they can survive, and existing outside of this range for prolonged periods of time will take its toll. This type of damage is typically dealt much more slowly than other types of damage, but can easily spell doom for the ill-prepared nonetheless. Always check the temperature range of the worlds you plant to visit ahead of time and be sure to pack accordingly. Humans exhibit a resistance to thermal damage, making them well-suited to life in a wide variety of climates.
+**Effects:** Everyone has an ideal temperature range in which they can survive, and existing outside of this range for prolonged periods of time will take its toll. This type of damage is typically dealt much more slowly than other types of damage, but can easily spell doom for the ill-prepared nonetheless.
 
-**Defenses:** 
+**Defenses:** Always be sure to check the temperature range of the worlds you plant to visit ahead of time and pack accordingly. Humans exhibit an innate resistance to thermal damage, making them well-suited to life in a wide variety of climates.
 
 # Toxic
 **Typical Sources:** Poisons, venoms, noxious gases.
