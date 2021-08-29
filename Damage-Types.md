@@ -3,12 +3,16 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Electric
 **Typical Sources:** Exposed wires, lightning strikes, overloading conduits.
 
-Electric damage occurs when an electric current passes through a person's body, and any tissues, organs, or neurons in the way, potentially inflicting uncontrollable muscle spasms or severe burns. Robots are particularly vulnerable to electric damage, as the current may disrupt or fry their sensitive electronics. Projected energy shields may also absorb electric damage, protecting their user.
+**Effects:** Electric damage occurs when an electric current passes through a person's body, and any tissues, organs, or neurons in the way, potentially inflicting severe burns or uncontrollable spasms that stun the victim. Robots are particularly vulnerable to electric damage, as the current may disrupt or fry their sensitive electronics.
+
+**Defenses:** Protective equipment made from insulating materials is advised when dealing with electric hazards. Projected energy shields can also defend someone from arcs and discharges, but they'll be useless if the user makes contact with the electric source directly.
 
 # Fire
 **Typical Sources:** Flamethrowers, burning buildings, explosions.
 
-The extreme heat of a fire can inflict serious burns on people, and its volatile nature makes collateral damage a likelihood as the flames spread to other nearby flammable objects. Naturally, it cannot survive without oxygen, and is a non-factor in its absence.
+**Effects:** The extreme heat of a fire can inflict serious burns on people, and its volatile nature makes collateral damage a likelihood as the flames spread to other nearby flammable objects such as the target's clothes or cover.
+
+**Defenses:** Fire-resistant materials 
 
 # Laser
 **Typical Sources:** Projected Energy Weapons.
