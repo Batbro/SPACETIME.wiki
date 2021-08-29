@@ -18,7 +18,7 @@ Projected energy weaponry are some of the most common arms in use today, as kine
 # Physical
 **Typical Sources:** Blades, unarmed attacks, gravity.
 
-Kinetic energy imparted into the body can destroy it in a variety of ways. A sharp edge or a fine point can slice or puncture soft tissue, but a blunt force can crush harder materials. The only defense against physical damage is armor, such as the tough natural carapace of a Scray.
+Kinetic energy imparted into the body can destroy it in a variety of ways. A sharp edge or a fine point can slice or puncture soft tissue, but the same energy applied as a blunt force can crush harder materials. The only defense against physical damage is armor, such as the tough natural carapace of a Scray.
 
 # Radioactive
 **Typical Sources:** Fusion reactors, cosmic rays, nuclear decay.
