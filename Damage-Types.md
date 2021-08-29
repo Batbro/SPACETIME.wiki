@@ -38,7 +38,7 @@ Not all sources of damage are alike, and characters may have vulnerabilities, re
 # Sonic
 **Typical Sources:** Stun grenades, Pteru screeches, sonic booms.
 
-**Effects:** Intense shockwaves of sound can not only shake their targets to the bone, but also leave them deafened and vulnerable to follow-up attacks.
+**Effects:** Intense shockwaves of sound can not only shake their targets to the bone, but also leave them deafened and disoriented, vulnerable to follow-up attacks.
 
 **Defenses:** Defending against sonic damage means defending your auditory receptors, hastily with your own appendages if you don't have time for anything better. As sound cannot propagate without a medium such as air, there is also no sonic damage in the void of space.
 
