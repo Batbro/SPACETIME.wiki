@@ -43,3 +43,4 @@ When introduced into the body, toxic substances interfere with cellular activity
 # Universal
 **Typical Sources:** Exhaustion, suffocation, thirst.
 
+Universal damage includes all sources of damage that do not fit into any of the above categories, or any sources of damage the Narrator decides should bypass all resistances and immunity. The most obvious examples involve a character deprived of what they need to live, whether that be air, water, or a recharge, suffers universal damage, but the Narrator may find additional edge cases for its use.
