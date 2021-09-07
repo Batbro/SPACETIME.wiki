@@ -32,4 +32,4 @@ Some Talents or Equipment may allow a character to bypass certain Obstacles enti
 
 ### Atmosphere
 
-### Damage Sources
+### Other Damage Sources
