@@ -9,8 +9,12 @@ Every character within the same Space is close enough to reach one another witho
 Connections are relations between Spaces; they're not areas to be inhabited, but rather just directions of possible movement to and from a Space. Doors, windows, and ladders are some obvious examples, but any accessible path between two Spaces may qualify as a Connection. Not all Connections will be equally-accessible to all characters, depending on the Connection's Properties and what sort of Equipment or Talents they have.
 
 # Movement
+Moving from one Space to another via an accessible Connection costs 1 AP. 
 
 ## Obstacles
+Some Connections feature Obstacles, difficult obstructions in the path that must be bypassed, such as gap to leap over, a fence to climb, a camera to sneak by, or thorny brambles to avoid.
+
+If characters attempt to use these Connections, they must [make a Roll](Making-Rolls) to successfully navigate the Obstacle. Failure does not necessarily mean the character doesn't make it through; the Narrator always imposes a negative consequence on failure, whether that be damage taken, extra AP spent, or attention drawn, but they may allow the character to proceed through the Connection anyway having suffered this cost.
 
 ### Elevation
 
