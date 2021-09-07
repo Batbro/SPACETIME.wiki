@@ -1,4 +1,4 @@
-All adventures have to take place somewhere, which the Narrator constructs out of Spaces which are linked together via Connections.
+All adventures have to take place somewhere, and whether that be the cramped interior of a spaceship, the lush wilderness of an uncharted world, or the smoky back rooms of a seedy spaceport bar, they're all constructed out of Spaces linked together via Connections.
 
 # Spaces
 
