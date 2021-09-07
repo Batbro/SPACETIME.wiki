@@ -14,7 +14,7 @@ Moving from one Space to another via an accessible Connection costs 1 AP, unless
 ## Obstacles
 Some Connections feature Obstacles, difficult obstructions in the path that must be bypassed, such as gap to leap over, a fence to climb, a camera to sneak by, or thorny brambles to avoid.
 
-If characters attempt to use these Connections, they must [make a Roll](Making-Rolls) to successfully navigate the Obstacle. Failure doesn't necessarily mean the character doesn't make it through; the Narrator always imposes a negative consequence on failure, such as damage taken, extra AP spent, or attention drawn, but they may allow the character to proceed through the Connection anyway having suffered this cost.
+If characters attempt to use these Connections, they must [make a Roll](Making-Rolls) to successfully navigate the Obstacle. Failure doesn't necessarily mean the character doesn't make it through; the Narrator always imposes a negative consequence on failure, such as damage taken, extra AP spent, or attention drawn, but they may choose to allow the character to proceed through the Connection anyway having suffered this cost.
 
 Some Talents or Equipment may allow a character to bypass certain Obstacles entirely, allowing them to freely move along these Connections for 1 AP without making a roll.
 
