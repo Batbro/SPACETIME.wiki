@@ -20,13 +20,13 @@ Properties are variables that alter how characters interact with a space or conn
 Not all spaces and connections are of equal size. Some are so narrow that only small characters may fit into them, and some are large enough to allow for characters to take flight and utilize the vertical space within them.
 
 ## Elevation
-The connection between spaces may be vertical, on a world with significant enough gravity, this may present an obstacle to the connection. Additionally, the elevation difference offers a cover advantage to the higher character.
+The connection between spaces may be vertical, on a world with significant enough gravity, this may present an obstacle to the connection. Additionally, the elevation difference offers a strategic advantage to the higher character, allowing them to ignore the lower space's cover and potentially granting them their own.
 
 ## Illumination
-
+If a space is not well-lit, characters receive a +4 difficulty modifier to attempts to see or fire at targets in the darkness. Obviously, appropriate talents or equipment may allow the character to illuminate the space or detect the target through other means.
 
 ## Cover
-Some spaces feature large enough fixtures within them to use as defensive shelter. Characters in these spaces receive a -4 difficulty modifier against being detected or fired upon by characters from other spaces. Characters within the same space do not benefit from cover against each other, and characters who are flying or at a higher elevation may also bypass cover for adjacent spaces.
+Some spaces feature large enough fixtures within them to use as defensive shelter. Characters in these spaces receive a -4 difficulty modifier against being detected or fired upon by characters from other spaces. Characters within the same space do not benefit from cover against each other, and characters who are flying or at a higher elevation may ignore cover for adjacent spaces.
 
 ## Obstacles
 Some connections feature obstacles, difficult obstructions in the path that must be bypassed, such as gap to leap over, a fence to climb, a camera to sneak by, or thorny brambles to avoid.
