@@ -8,6 +8,7 @@
   * [Rule 0](Rule-0)
   * [Making Rolls](Making-Rolls)
     * [Difficulty](difficulty)
+  * [Spaces & Movement](spaces-&-movement)
   * [Taking Turns](Taking-Turns)
   * [Action Points](Action-Points)
   * [Damage & Healing](Damage-&-Healing)
