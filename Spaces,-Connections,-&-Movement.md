@@ -18,11 +18,11 @@ If characters attempt to use these Connections, they must [make a Roll](Making-R
 
 Some Talents or Equipment may allow a character to bypass certain Obstacles entirely, allowing them to freely move along these Connections for 1 AP without making a roll.
 
-### Elevation
-
 # Properties
 
 ## Size
+
+## Elevation
 
 ## Illumination
 
