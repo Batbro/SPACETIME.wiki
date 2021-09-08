@@ -17,7 +17,7 @@ Moving from one space to another via an accessible connection costs 1 AP, unless
 Properties are variables that alter how characters interact with a space or connection. Every space and connection has properties, some of which may be altered by events in the game.
 
 ## Size
-Not all spaces and connections are of equal size. Some are so narrow that only small characters may fit into them, and some are large enough to allow for characters to take flight and utilize the vertical space within them.
+Not all spaces and connections are of equal size. Some are so narrow that only small characters may fit into them, or only a few characters may occupy them at once, while others are large enough to allow for characters to take flight and utilize the vertical space within them.
 
 ## Elevation
 The connection between spaces may be vertical, on a world with significant enough gravity, this may present an obstacle to the connection. Additionally, the elevation difference offers a strategic advantage to the higher character, allowing them to ignore the lower space's cover and potentially granting them their own.
@@ -36,7 +36,10 @@ If characters attempt to use these connections, they must [make a roll](Making-R
 Some talents or equipment may allow a character to bypass certain obstacles entirely, allowing them to freely move along these connections for 1 AP without making a roll.
 
 ## Hazards
+Some spaces are occupied not just by characters, but by dangerous lingering effects that harm those caught within. There are a wide variety of possible hazards, and characters should protect themselves as best they can with defensive equipment if they cannot avoid the hazards entirely. Some hazards may be temporary and go away on their own, others may be counteracted by actions in the game, and some may be permanent features of the landscape.
 
 ### Atmosphere
+One of the most important properties of any space is its atmosphere, or lack thereof. If the space is a vacuum, non-robot characters will need to make other arrangements for their breathable air, but they will thankfully be safe from fire and sonic damage. If the space has significant enough atmosphere, even a non-breathable one, it may allow for some characters to fly.
 
 ### Other Damage Sources
+Almost any given [damage type](damage-types) can be present in a space as a hazard. Burning buildings are full of fire hazards, fusion reactors are radioactive hazards to everything around them, and less-than-temperate climates create thermal hazards across vast landscapes. It's a dangerous universe out there, after all.
