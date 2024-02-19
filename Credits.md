@@ -1,1 +1,0 @@
-Economic systems throughout the Network are as diverse as the people who create them. For their own convenience, interstellar travellers developed a secure digital currency that can be exchanged in almost all Network systems. Tragically, no one could come up with a better name for it than 'credits.'
