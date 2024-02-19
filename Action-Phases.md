@@ -11,7 +11,7 @@ At the end of the phase, make one final call for unspent actions or movement, th
 Unless otherwise specified, all characters can move up to 2 spaces during the movement phase. This movement may be broken up and done at multiple points in the phase. Characters may not take any actions during this phase beyond basic interactions such as picking up/dropping something, opening/closing doors, or climbing/jumping/squeezing past obstacles as part of their movement.
 
 ### Blocking
-A character may react to someone else's movement and attempt to block them if they attempt to enter or leave the space the character is in. Attempting this costs the blocker 1 space of movement. The blocking character rolls POWER + ATTACK against the moving character's POWER + RESIST or SPEED + EVADE, mover's choice.
+A character may react to someone else's movement and attempt to block them if they attempt to enter or leave the space the character is in. Attempting this costs the blocker 1 space of movement. The blocker rolls POWER + ATTACK against the mover's POWER + RESIST or SPEED + EVADE, mover's choice.
 
 If the blocker is successful, the mover cannot go in that direction and they lose 1 space of movement.
 
