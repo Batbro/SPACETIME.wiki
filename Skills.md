@@ -39,7 +39,7 @@ Makes a character better at interfacing with computers, wiring, and software.
 * _GUILE + ELECTRONICS = Bypass part of a circuit_
 * _INTELLECT + ELECTRONICS = Write a program_
 * _POWER + ELECTRONICS = y_
-* _PRECISION + ELECTRONICS = y_
+* _PRECISION + ELECTRONICS = Disarm an explosive_
 * _SPEED + ELECTRONICS = y_
 
 # MANEUVER
@@ -53,31 +53,31 @@ Makes a character better at climbing, jumping, sneaking, and other physical move
 * _SPEED + MANEUVER = Outrun danger_
 
 # MECHANICS
-Makes a character better at using tools to repair, alter, or sabotage physical systems.
+Makes a character better at using tools to repair, maintain, or alter physical systems.
 
 ### Example uses:
-* _GUILE + MECHANICS = y_
-* _INTELLECT + MECHANICS = y_
+* _GUILE + MECHANICS = Sabotage something to fail under stress_
+* _INTELLECT + MECHANICS = Identify the source of mechanical failure_
 * _POWER + MECHANICS = y_
 * _PRECISION + MECHANICS = y_
-* _SPEED + MECHANICS = y_
+* _SPEED + MECHANICS = Perform a rapid patch_
 
 # MEDICINE
 Makes a character better at diagnosing and treating illness and injury.
 
 ### Example uses:
-* _GUILE + MEDICINE = y_
-* _INTELLECT + MEDICINE = y_
+* _GUILE + MEDICINE = Prepare a poison_
+* _INTELLECT + MEDICINE = Identify an alien pathogen_
 * _POWER + MEDICINE = y_
-* _PRECISION + MEDICINE = y_
-* _SPEED + MEDICINE = y_
+* _PRECISION + MEDICINE = Perform delicate surgery_
+* _SPEED + MEDICINE = Stabilize a dying patient_
 
 # PILOT
 Makes a character better at operating and navigating ships and vehicles.
 
 ### Example uses:
-* _GUILE + PILOT = y_
-* _INTELLECT + PILOT = y_
-* _POWER + PILOT = y_
-* _PRECISION + PILOT = y_
+* _GUILE + PILOT = Perform evasive maneuvers_
+* _INTELLECT + PILOT = Plot an efficient course_
+* _POWER + PILOT = Maintain control through turbulence_
+* _PRECISION + PILOT = Steer through a tight passage_
 * _SPEED + PILOT = y_
