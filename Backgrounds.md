@@ -1,4 +1,4 @@
-Everyone comes from somewhere. Backgrounds can tell you a lot about about a character's life experience, what kind of people they've been around, what kind of knowledge they've picked up, what they've spent a lot of their time doing, and more.
+Everyone comes from somewhere. Backgrounds can reveal a lot about about a character's life experience, what kind of people they've been around, what kind of knowledge they've picked up, what they've spent a lot of their time doing, and more.
 
 Backgrounds may influence how certain NPCs react to characters, some may be favorable towards someone with shared experience, while others may be resentful of someone they consider "other."
 
