@@ -29,7 +29,6 @@
   * [Carry](Carry)
   * [Talents](Talents)
 * Equipment
-  * [Credits](Credits)
   * [NetCons](NetCons)
   * [Gear](Gear)
 * [Spaceships](Spaceships)
