@@ -1,8 +1,8 @@
 # Gear Overview
 The items and equipment a character has on their person greatly affects what they're capable of achieving. Every item is different, but they share the following characteristics:
 
-## Mass
-How much the item weighs; characters should take care not to exceed their [carry capacity.](carry)
+## Carry
+A measure of the item's mass and encumbrance. Characters can only [carry](carry) up to a certain amount before they become [encumbered.](conditions#encumbered)
 
 ## Use
 Which [attributes](attributes) or [skills](skills) are required to use the item effectively.
