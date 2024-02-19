@@ -1,7 +1,7 @@
 Attributes are measures of a character's natural aptitudes, and their various strengths and weaknesses in how they approach challenges. They are measured in die sizes, which are used for [making rolls](making-rolls) with that attribute.
 
 # GUILE
-Guile is a measure of a character's wits, cunning, charm, and shrewdness. It enables to a character to more effectively sneak, hide, bargain, deceive, persuade, sabotage, and more, whenever the challenge tests the character's ability to be duplicitous or tricky.
+Guile is a measure of a character's wits, cunning, and subtlety. It enables to a character to more effectively sneak, hide, bargain, deceive, persuade, sabotage, and more, whenever the challenge tests the character's ability to be tricky or shrewd.
 
 # INTELLECT
 Intellect is a measure of a character's knowledge, memory, logic, and reasoning. It enables a character to more effectively study, decipher, investigate, deduce, and more, whenever the challenge tests the character's ability to be cerebral or analytical.
