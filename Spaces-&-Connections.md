@@ -1,17 +1,14 @@
-All adventures have to take place somewhere, and whether that be the cramped interior of a spaceship, the lush wilderness of an uncharted world, or the smoky back rooms of a seedy spaceport bar, they're all constructed out of spaces linked together via connections.
+All adventures have to take place somewhere, and whether that be the cramped interior of a spaceship, the lush wilderness of an uncharted world, or a dimly lit spaceport bar, they're all constructed out of connected spaces.
 
 # Spaces
 Spaces are the areas which characters, items, and scenery inhabit. They can be as small as a closet or as large as a field, or anywhere in-between. Each space should represent a distinct, definable area within the world, but there does not need to exist a physical barrier between two spaces for them to be divided. For example, the street may be a separate space from the sidewalk.
 
-Every character within the same space is close enough to reach one another without expending any AP, within range to render medical assistance, engage each other in melee, or flank around any cover. Most things that have an area-of-effect, such as grenades or hazards, will affect everyone in the same space, friend and foe alike.
+Every character within the same space is close enough to reach one another without expending any [movement](action-phases#movement-phase), within range to engage each other in melee, render medical assistance, or flank around any cover. Dangers with areas-of-effect, such as grenades or hazards, will affect everyone in the space.
 
 If one space feels too vast or too separated for these things to be true, subdivide it into smaller spaces. These changes can even be made on-the-fly as events in the game may create new hazards, obstacles, or connections.
 
 # Connections
 Connections are relations between spaces, directions of possible movement to and from a space. Doors, windows, and ladders are some obvious examples, but any accessible path between two spaces may qualify as a connection. Not all connections will be equally accessible to all characters, depending on the connection's properties and what sort of equipment or talents they have.
-
-# Movement
-Moving from one space to another via an accessible connection costs 1 AP, unless otherwise specified. Movement within a space costs 0 AP, but offers no tactical advantages.
 
 # Properties
 Properties are variables that alter how characters interact with a space or connection. Every space and connection has properties, some of which may be altered by events in the game.
@@ -36,7 +33,7 @@ If characters attempt to use these connections, they must [make a roll](Making-R
 Some talents or equipment may allow a character to bypass certain obstacles entirely, allowing them to freely move along these connections for 1 AP without making a roll.
 
 ## Hazards
-Some spaces are occupied not just by characters, but by dangerous lingering effects that harm those caught within. There are a wide variety of possible hazards, and characters should protect themselves as best they can with defensive equipment if they cannot avoid the hazards entirely. Some hazards may be temporary and go away on their own, others may be counteracted by actions in the game, and some may be permanent features of the landscape.
+Some spaces have dangerous lingering effects that harm those caught within. There are a wide variety of possible hazards, and characters should protect themselves as best they can with defensive equipment if they cannot avoid the hazards entirely. Some hazards may be temporary and go away on their own, others may be counteracted by actions in the game, and some may be permanent features of the landscape.
 
 ### Atmosphere
 One of the most important properties of any space is its atmosphere, or lack thereof. If the space is a vacuum, non-robot characters will need to make other arrangements for their breathable air, but they will thankfully be much safer from fire and sonic damage. If the space has significant enough atmosphere, even a non-breathable one, it may allow for some characters to fly.
