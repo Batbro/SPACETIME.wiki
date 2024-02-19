@@ -53,7 +53,7 @@ Makes a character better at climbing, jumping, sneaking, and other physical move
 * _SPEED + MANEUVER = Outrun danger_
 
 # MECHANICS
-Makes a character better at 
+Makes a character better at using tools to repair, alter, or sabotage physical systems.
 
 ### Example uses:
 * _GUILE + MECHANICS = y_
@@ -63,7 +63,7 @@ Makes a character better at
 * _SPEED + MECHANICS = y_
 
 # MEDICINE
-Makes a character better at 
+Makes a character better at diagnosing and treating illness and injury.
 
 ### Example uses:
 * _GUILE + MEDICINE = y_
@@ -73,7 +73,7 @@ Makes a character better at
 * _SPEED + MEDICINE = y_
 
 # PILOT
-Makes a character better at 
+Makes a character better at operating and navigating ships and vehicles.
 
 ### Example uses:
 * _GUILE + PILOT = y_
