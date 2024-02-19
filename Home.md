@@ -8,7 +8,7 @@
   * [Rule 0](Rule-0)
   * [Making Rolls](Making-Rolls)
     * [Difficulty](difficulty)
-  * [Spaces, Connections, & Movement](Spaces,-Connections,-&-Movement)
+  * [Spaces & Connections](Spaces--Connections)
   * [Action Phases](action-phases)
   * [Damage](Damage)
     * [Damage Types](Damage-Types)
