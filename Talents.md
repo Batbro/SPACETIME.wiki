@@ -1,6 +1,4 @@
-Talents are purchasable specializations for characters, each providing unique bonuses to specific actions or abilities. Characters may purchase as many talents as they can afford, and can learn new ones after character creation is complete, but they may only purchase each talent once.
-
-Every talent costs 100 [XP](experience).
+Talents are unique abilities related to a character's [species](species) or specializations. Every character starts with a few talents, and they can pick up more as they grow and learn on their adventures.
 
 # Acuity
 _Xel Only_
