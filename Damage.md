@@ -10,7 +10,7 @@ If this roll fails, mark off the injury slot. The next time the character takes 
 When the third injury slot is marked off, the character is [downed](Damage#downed).
 
 # Downed
-A downed character is [prone](conditions#prone) and virtually helpless. They can muster the last of their strength to either [move one space](action-phases#movement-phase) or to [take one action](action-phases#action-phase), but doing so will render them unconscious immediately afterwards.
+A downed character is [prone](conditions#prone) and virtually helpless. They can muster the last of their strength to either [move one space](Movement-&-Action#movement-phase) or to [take one action](action-phases#action-phase), but doing so will render them unconscious immediately afterwards.
 
 If character takes damage while downed, they die. There is no return from death; dead characters are permanently removed from play.
 
