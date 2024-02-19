@@ -12,7 +12,6 @@
   * [Action Phases](action-phases)
   * [Damage](Damage)
     * [Damage Types](Damage-Types)
-  * [Time](Time)
   * [Conditions](Conditions)
 * [Characters](Characters)
   * [Creating A Character](Creating-A-Character)
