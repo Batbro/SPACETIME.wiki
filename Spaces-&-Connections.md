@@ -23,7 +23,7 @@ The connection between spaces may be vertical, and on a world with significant e
 If a space is not well-lit, characters receive a +4 difficulty modifier to attempts to see or fire at targets in the darkness. Obviously, appropriate talents or equipment may allow the character to illuminate the space or detect the target through other means.
 
 ## Cover
-Some spaces feature large enough fixtures within them to use as defensive shelter. Characters in these spaces receive a -4 difficulty modifier against being detected or fired upon by characters from other spaces. Characters within the same space do not benefit from cover against each other, and characters who are flying or at a higher elevation may ignore cover for adjacent spaces.
+Some spaces feature large enough fixtures within them to use as defensive shelter. Characters in these spaces apply an [upgrade](making-rolls#upgrades--downgrades) to any roll being detected or fired upon by characters from other spaces. Characters within the same space do not benefit from cover against each other, and characters who are flying or at a higher elevation may ignore cover for adjacent spaces.
 
 ## Obstacles
 Some connections feature obstacles, difficult obstructions in the path that must be bypassed, such as gap to leap over, a fence to climb, a camera to sneak by, or thorny brambles to avoid.
