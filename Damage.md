@@ -1,9 +1,9 @@
-# Damage
+# Damage & Injury
 Characters take damage when they are hit by attacks or suffer from hazards.
 
 When a character takes damage, add it to the total in their first unmarked injury slot, then make a POWER + RESIST roll to resist getting injured. The difficulty of this roll is equal to the total damage in the injury slot.
 
-If this roll is a success, they are not injured, but the damage remains. If they take more damage, add it to this total and repeat the roll with the adjusted difficulty.
+If this roll succeeds, they are not injured, but the damage remains. If they take more damage, add it to this total and repeat the roll with the adjusted difficulty.
 
 If this roll fails, mark off the injury slot. The next time the character takes damage, start a new sum in the next injury slot and repeat the process.
 
