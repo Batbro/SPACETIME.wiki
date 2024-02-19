@@ -17,4 +17,4 @@ All species have unique strengths, weaknesses, and abilities, but they all hold 
 Select 2 [backgrounds](backgrounds) for your character.
 
 # 7. Fill In Details
-Fill in your character's name, pronouns, and age.
+Fill in your character's name, pronouns, age, and [carry](carry) capacity.
