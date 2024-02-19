@@ -14,7 +14,6 @@
     * [Damage Types](Damage-Types)
   * [Time](Time)
   * [Conditions](Conditions)
-  * [Star Tokens](Star-Tokens)
 * [Characters](Characters)
   * [Creating A Character](Creating-A-Character)
   * [Species](Species)
