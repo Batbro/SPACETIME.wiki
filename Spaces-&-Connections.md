@@ -30,7 +30,7 @@ Some connections are less easy to see through than others, such as doorways and 
 ## Obstacles
 Some connections feature obstacles, difficult obstructions in the path that must be bypassed, such as gap to leap over, a fence to climb, a camera to sneak by, or thorny brambles to avoid.
 
-If characters attempt to use these connections, they must [make a roll](Making-Rolls) to successfully navigate the obstacle. Failure doesn't necessarily mean the character doesn't make it through; the Narrator may offer a negative consequence as a choice, such as taking [damage](damage), spending extra [movement](action-phases#movement-phase), or drawing someone's attention, or the character may give up the attempt and lose the space of movement.
+If characters attempt to use these connections, they must [make a roll](Making-Rolls) to successfully navigate the obstacle. Failure doesn't necessarily mean the character doesn't make it through; the Narrator may offer a negative consequence as a choice, such as taking [damage](damage), spending extra [movement](Movement-&-Action#movement-phase), or drawing someone's attention, or the character may give up the attempt and lose the space of movement.
 
 ## Hazards
 Some spaces have dangerous lingering effects that harm those caught within. There are a wide variety of possible hazards, and characters should protect themselves as best they can with defensive equipment if they cannot avoid the hazards entirely. Some hazards may be temporary and go away on their own, others may be counteracted by actions in the game, and some may be permanent features of the landscape.
