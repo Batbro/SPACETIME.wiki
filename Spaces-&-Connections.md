@@ -17,26 +17,23 @@ Properties are variables that alter how characters interact with a space or conn
 Not all spaces and connections are of equal size. Some are so narrow that only small characters may fit into them, or only a few characters may occupy them at once, while others are large enough to allow for characters to take flight and utilize the vertical space within them.
 
 ## Elevation
-The connection between spaces may be vertical, and on a world with significant enough gravity, this may present an obstacle to the connection. Additionally, the elevation difference offers a strategic advantage to the higher character, allowing them to ignore the lower space's cover and potentially granting them their own.
+The connection between spaces may be vertical, and gravity may present an obstacle to the connection. Additionally, the elevation difference offers a strategic advantage to characters with the high ground, allowing them to ignore the lower space's cover and potentially granting them their own.
 
 ## Illumination
-If a space is not well-lit, characters receive a +4 difficulty modifier to attempts to see or fire at targets in the darkness. Obviously, appropriate talents or equipment may allow the character to illuminate the space or detect the target through other means.
+If a space is not well-lit, characters apply a [downgrade](making-rolls#upgrades--downgrades) to attempts to see or attack targets in the darkness. Appropriate talents or equipment may allow the character to illuminate the space or detect the target through other means.
 
 ## Cover
-Some spaces feature large enough fixtures within them to use as defensive shelter. Characters in these spaces apply an [upgrade](making-rolls#upgrades--downgrades) to any roll being detected or fired upon by characters from other spaces. Characters within the same space do not benefit from cover against each other, and characters who are flying or at a higher elevation may ignore cover for adjacent spaces.
+Some connections are less easy to see through than others, such as doorways and windows, or there may be large obstructions such as furniture. Characters apply an [upgrade](making-rolls#upgrades--downgrades) to any roll against being detected or attacked by anyone through these connections. Characters who are flying or at a higher elevation might be able to see over cover for adjacent spaces.
 
 ## Obstacles
 Some connections feature obstacles, difficult obstructions in the path that must be bypassed, such as gap to leap over, a fence to climb, a camera to sneak by, or thorny brambles to avoid.
 
-If characters attempt to use these connections, they must [make a roll](Making-Rolls) to successfully navigate the obstacle. Failure doesn't necessarily mean the character doesn't make it through; the Narrator always imposes a negative consequence on failure, such as damage taken, extra AP spent, or attention drawn, but they may choose to allow the character to proceed through the connection anyway having suffered this cost.
+If characters attempt to use these connections, they must [make a roll](Making-Rolls) to successfully navigate the obstacle. Failure doesn't necessarily mean the character doesn't make it through; the Narrator may offer a negative consequence as a choice, such as taking [damage](damage), spending extra [movement](action-phases#movement-phase), or drawing someone's attention, or the character may give up the attempt and lose the space of movement.
 
-Some talents or equipment may allow a character to bypass certain obstacles entirely, allowing them to freely move along these connections for 1 AP without making a roll.
+Some talents or equipment may allow a character to bypass certain obstacles entirely, allowing them to freely move along these connections without rolling.
 
 ## Hazards
 Some spaces have dangerous lingering effects that harm those caught within. There are a wide variety of possible hazards, and characters should protect themselves as best they can with defensive equipment if they cannot avoid the hazards entirely. Some hazards may be temporary and go away on their own, others may be counteracted by actions in the game, and some may be permanent features of the landscape.
 
 ### Atmosphere
 One of the most important properties of any space is its atmosphere, or lack thereof. If the space is a vacuum, non-robot characters will need to make other arrangements for their breathable air, but they will thankfully be much safer from fire and sonic damage. If the space has significant enough atmosphere, even a non-breathable one, it may allow for some characters to fly.
-
-### Other Damage Sources
-Almost any given [damage type](damage-types) can be present in a space as a hazard. Burning buildings are full of fire hazards, fusion reactors are radioactive hazards to everything around them, and less-than-temperate climates create thermal hazards across vast landscapes. It's a dangerous universe out there, after all.
