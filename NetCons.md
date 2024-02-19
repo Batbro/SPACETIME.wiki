@@ -4,7 +4,7 @@ Their basic functions include:
 * [Timekeeping](time)
 * Wireless communication
 * Data transfer and storage
-* [Credit](credits) exchange
+* Currency exchange
 * Translator
 * Camera
 * Map
