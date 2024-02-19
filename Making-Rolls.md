@@ -1,4 +1,5 @@
 # When to Make a Roll
+Rolls are to be called for any time the characters undertake a task that carries with it a degree of risk and uncertainty. When success is not near-guaranteed, the character's skills are meaningfully tested, and failure carries the risk of escalating danger. If any one of these three criteria are not met, the characters can perform the task without a roll and move the story along.
 
 # How to Make a Roll
 Rolls are always made with at least two dice, one taken from a character's [attributes](attributes) and another from either one of their [defenses](defenses) or one of their [skills](skills). The Narrator will tell the player which ones are most appropriate for the situation, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
