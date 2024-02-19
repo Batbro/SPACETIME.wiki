@@ -27,6 +27,7 @@
   * [Defenses](Defenses)
   * [Skills](Skills)
   * [Carry](Carry)
+  * [Backgrounds](Backgrounds)
   * [Talents](Talents)
 * Equipment
   * [NetCons](NetCons)
