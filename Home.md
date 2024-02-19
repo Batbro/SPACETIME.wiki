@@ -31,7 +31,6 @@
   * [Skills](Skills)
   * [Carry](Carry)
   * [Talents](Talents)
-  * [Experience](Experience)
 * Equipment
   * [Credits](Credits)
   * [NetCons](NetCons)
