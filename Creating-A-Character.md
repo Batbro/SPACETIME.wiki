@@ -2,12 +2,16 @@
 All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Copy the character's species, base [attributes](attributes), [defenses](defenses), [carry](carry), and [talents](talents) from the species' page.
 
 # 2. Determine [Attributes](attributes)
+## Base Attributes
+## Customizing Attributes
 
-# 3. Customize [Defenses](defenses)
+# 3. Determine [Defenses](defenses)
+## Base Defenses
+## Customizing Defenses
 
-# 4. Learn [Skills](skills)
+# 4. Choose [Skills](skills)
 
-# 5. Pick [Talents](talents)
+# 5. Choose [Talents](talents)
 
 # 6. Pick [Backgrounds](backgrounds)
 Select 2 [backgrounds](backgrounds) for your character.
