@@ -5,7 +5,7 @@ Which [attribute](attributes) they are used with will vary based on the approach
 # ANALYZE
 Makes a character better at gathering information about things they study.
 
-## Example uses:
+### **Example uses:**
 * _GUILE + ANALYZE = Determine someone's possible motives_
 * _INTELLECT + ANALYZE = Gather conclusions out of research data_
 * _POWER + ANALYZE = Estimate an opponent's physical abilities_
@@ -15,7 +15,7 @@ Makes a character better at gathering information about things they study.
 # ATTACK
 Makes a character better at punching, grappling, and using weapons offensively.
 
-## Example uses:
+### Example uses:
 * _GUILE + ATTACK = Feint to mislead an opponent_
 * _INTELLECT + ATTACK = y_
 * _POWER + ATTACK = Smash with a heavy weapon_
@@ -25,7 +25,7 @@ Makes a character better at punching, grappling, and using weapons offensively.
 # COMMUNICATE
 Makes a character better at conveying information and convincing others to listen.
 
-## Example uses:
+### Example uses:
 * _GUILE + COMMUNICATE = Lie to someone_
 * _INTELLECT + COMMUNICATE = Reason with someone_
 * _POWER + COMMUNICATE = Command someone_
@@ -35,7 +35,7 @@ Makes a character better at conveying information and convincing others to liste
 # ELECTRONICS
 Makes a character better at interfacing with computers, wiring, and software.
 
-## Example uses:
+### Example uses:
 * _GUILE + ELECTRONICS = Bypass part of a circuit_
 * _INTELLECT + ELECTRONICS = Write a program_
 * _POWER + ELECTRONICS = y_
@@ -45,7 +45,7 @@ Makes a character better at interfacing with computers, wiring, and software.
 # MANEUVER
 Makes a character better at climbing, jumping, sneaking, and other physical movement.
 
-## Example uses:
+### Example uses:
 * _GUILE + MANEUVER = Sneak quietly_
 * _INTELLECT + MANEUVER = Find the quickest path_
 * _POWER + MANEUVER = Jump a large gap_
@@ -55,7 +55,7 @@ Makes a character better at climbing, jumping, sneaking, and other physical move
 # MECHANICS
 Makes a character better at 
 
-## Example uses:
+### Example uses:
 * _GUILE + MECHANICS = y_
 * _INTELLECT + MECHANICS = y_
 * _POWER + MECHANICS = y_
@@ -65,7 +65,7 @@ Makes a character better at
 # MEDICINE
 Makes a character better at 
 
-## Example uses:
+### Example uses:
 * _GUILE + MEDICINE = y_
 * _INTELLECT + MEDICINE = y_
 * _POWER + MEDICINE = y_
@@ -75,7 +75,7 @@ Makes a character better at
 # PILOT
 Makes a character better at 
 
-## Example uses:
+### Example uses:
 * _GUILE + PILOT = y_
 * _INTELLECT + PILOT = y_
 * _POWER + PILOT = y_
