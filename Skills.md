@@ -1,6 +1,6 @@
-Skills are measures of a character's proficiency in various areas of expertise. They are measured in die sizes, which are used for [making rolls](making-rolls) with that skill.
+Skills are measures of a character's proficiency in various areas of expertise from training or life experience. They are measured in die sizes, which are used for [making rolls](making-rolls) with that skill.
 
-Which [attribute](attributes) they are used with will vary, though some general examples have been provided. The Narrator is free to call for any combination of attributes and skills they deem most appropriate, and players are encouraged to look for unique approaches that allow them to utilize their characters' strengths.
+Which [attribute](attributes) they are used with will vary based on the approach the character is taking and what is being tested by the challenge. The Narrator is free to call for any combination they deem most appropriate, and players are encouraged to look for unique approaches that allow them to utilize their characters' strengths.
 
 # ACCURACY
 Ranged precision.
