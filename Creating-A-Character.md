@@ -10,6 +10,7 @@ All species have unique strengths, weaknesses, and abilities, but they all hold 
 # 5. Pick [Talents](talents)
 
 # 6. Pick [Backgrounds](backgrounds)
+Select 2 [backgrounds](backgrounds) for your character.
 
 # 7. Fill In Details
-Every character has a name, pronouns, and age.
+Fill in your character's name, pronouns, and age.
