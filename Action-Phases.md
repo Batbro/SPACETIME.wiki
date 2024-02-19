@@ -8,9 +8,14 @@ Go through the turn order one character at a time from highest to lowest. As eac
 At the end of the phase, make one final call for unspent actions or movement, then proceed to the next phase.
 
 # Movement Phase
-Unless otherwise specified, all characters can move up to 2 spaces during the movement phase. This movement may be broken up and done at multiple points in the phase. Characters may not take any actions during this phase beyond basic interactions such as picking up/dropping something, opening/closing doors, or climbing/jumping/squeezing past obstacles.
+Unless otherwise specified, all characters can move up to 2 spaces during the movement phase. This movement may be broken up and done at multiple points in the phase. Characters may not take any actions during this phase beyond basic interactions such as picking up/dropping something, opening/closing doors, or climbing/jumping/squeezing past obstacles as part of their movement.
 
-A character may react to someone else's movement and attempt to block them if they attempt to enter or leave the space the character is in. Attempting this costs 1 space of movement from this phase. The blocking character rolls POWER + ATTACK against the moving character's POWER + RESIST or SPEED + EVADE, mover's choice. If the blocker is successful, the moving character cannot go that direction this phase and loses a space of movement. If the mover is successful, they can continue moving freely and the blocker may not attempt to block them again this phase.
+### Blocking
+A character may react to someone else's movement and attempt to block them if they attempt to enter or leave the space the character is in. Attempting this costs the blocker 1 space of movement. The blocking character rolls POWER + ATTACK against the moving character's POWER + RESIST or SPEED + EVADE, mover's choice.
+
+If the blocker is successful, the mover cannot go in that direction and they lose 1 space of movement.
+
+If the mover is successful, they can continue moving freely and the blocker may not attempt to block them again this phase unless the mover tries to re-enter the blocker's space.
 
 # Action Phase
 During the action phase, each character can take one action, usually something complex enough to warrant [making a roll](making-rolls). This can be attacking an opponent, repairing a device, hacking a control panel, hiding somewhere, administering first aid, creating a diversion, or anything else the players can think of and their characters are able to try.
