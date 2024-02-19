@@ -2,7 +2,7 @@ All rolls have a difficulty, set by the Narrator based on how complex and challe
 
 The following table provides some rough guidelines for gauging and setting a roll's difficulty:
 
-|Difficulty|Roll |
+|Difficulty|#|
 |----------|-----|
 |Easy      |6|
 |Average   |8|
