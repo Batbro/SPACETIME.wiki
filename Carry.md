@@ -1,5 +1,5 @@
-A character's carry capacity is the maximum amount of [gear](gear) they can keep on their person without overburdening themselves, measured in kilograms (kg).
+A character's carry capacity is the maximum amount of [gear](gear) they can keep on their person without overburdening themselves. It is an abstract measure of the object's mass as well as the dedicated space carrying it requires.
 
-If a character exceeds their carry capacity they are [encumbered](conditions#encumbered). Their speed is reduced by 2m, they have [disadvantage](Making-Rolls#advantage--disadvantage) on all [AGI](attributes#agility) rolls, and their arms are occupied holding some of the gear.
+If a character exceeds their carry capacity they are [encumbered](conditions#encumbered). Their movement speed is reduced by 1 space and they apply a [downgrade](Making-Rolls#upgrades--downgrades) to all [SPEED](attributes#speed) rolls.
 
-An encumbered character may carry up to 2x their carry capacity, or 4x their carry capacity for the cost of 1 [SP](Focus-&-Stamina) per round.
+An encumbered character may carry up to twice their carrying capacity, or up to 4 times their maximum by applying another downgrade to all SPEED rolls.
