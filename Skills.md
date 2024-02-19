@@ -2,63 +2,82 @@ Skills are measures of a character's proficiency in various areas of expertise f
 
 Which [attribute](attributes) they are used with will vary based on the approach the character is taking and what is being tested by the challenge. The Narrator is free to call for any combination they deem most appropriate, and players are encouraged to look for unique approaches that allow them to utilize their characters' strengths.
 
-# ACCURACY
-Ranged precision.
-* _Aiming a weapon = SENSE + ACCURACY_
-* _Throwing an object = MOBILITY + ACCURACY_
+# ANALYZE
+Enables a character to gather more information about things they study.
 
-# APPEAL
-Persuading, charming, and negotiating.
-* _Making an emotional plea = SOCIAL + APPEAL_
-* _Engaging in intellectual debate = MIND + APPEAL_
+## Example uses:
+* _GUILE + ANALYZE = Determine someone's possible motives_
+* _INTELLECT + ANALYZE = Gather conclusions out of research data_
+* _POWER + ANALYZE = Estimate an opponent's physical abilities_
+* _PRECISION + ANALYZE = y_
+* _SPEED + ANALYZE = Memorize something quickly_
 
-# ATHLETICS
-Performing feats of physical strength and agility.
-* _Climbing a fence = MOBILITY + ATHLETICS_
-* _Smashing through a door = BODY + ATHLETICS_
+# ATTACK
+Enables a character to more effectively punch, grapple, and use weapons offensively.
 
-# COERCION
-Intimidating and commanding others.
-* _Holding someone up by the collar = BODY + INTIMIDATE_
-* _Assessing what they're afraid of = SENSE + INTIMIDATE_
+## Example uses:
+* _GUILE + ATTACK = Feint to mislead an opponent_
+* _INTELLECT + ATTACK = y_
+* _POWER + ATTACK = Smash with a heavy weapon_
+* _PRECISION + ATTACK = Shoot with a ranged weapon_
+* _SPEED + ATTACK = Strike quickly with a light weapon_
 
-# CULTURE
-Knowledge of history, law, language, or etiquette.
-* _Navigating a bureaucracy = MIND + CULTURE_
-* _Blending into a crowd = SOCIAL + CULTURE_
+# COMMUNICATE
+Enables a character to 
 
-# DECEPTION
-Convincingly hiding the truth from others.
-* _Telling a lie = SOCIAL + DECEPTION_
-* _Sneaking silently = MOBILITY + DECEPTION_
+## Example uses:
+* _GUILE + COMMUNICATE = y_
+* _INTELLECT + COMMUNICATE = y_
+* _POWER + COMMUNICATE = y_
+* _PRECISION + COMMUNICATE = y_
+* _SPEED + COMMUNICATE = y_
 
 # ELECTRONICS
-Using, hacking, and troubleshooting digital devices.
-* _Reprogramming a machine = MIND + ELECTRONICS_
-* _Identifying security vulnerabilities = SENSE + ELECTRONICS_
+Enables a character to 
+
+## Example uses:
+* _GUILE + ELECTRONICS = y_
+* _INTELLECT + ELECTRONICS = y_
+* _POWER + ELECTRONICS = y_
+* _PRECISION + ELECTRONICS = y_
+* _SPEED + ELECTRONICS = y_
+
+# MANEUVER
+Enables a character to 
+
+## Example uses:
+* _GUILE + MANEUVER = y_
+* _INTELLECT + MANEUVER = y_
+* _POWER + MANEUVER = y_
+* _PRECISION + MANEUVER = y_
+* _SPEED + MANEUVER = y_
 
 # MECHANICS
-Repairing, maintaining, or sabotaging machinery.
-* _Diagnosing a mysterious problem = SENSE + MECHANICS_
-* _Affecting repairs = MIND + MECHANICS_
+Enables a character to 
 
-# MEDICAL
-Diagnosing and treating injuries and illnesses.
-* _Applying first aid = MIND + MEDICAL_
-* _Performing delicate surgery = MOBILITY + MEDICAL_
+## Example uses:
+* _GUILE + MECHANICS = y_
+* _INTELLECT + MECHANICS = y_
+* _POWER + MECHANICS = y_
+* _PRECISION + MECHANICS = y_
+* _SPEED + MECHANICS = y_
 
-# MELEE
-Close-quarters fighting and grappling.
-* _Wrestling = BODY + MELEE_
-* _Fencing = MOBILITY + MELEE_
+# MEDICINE
+Enables a character to 
+
+## Example uses:
+* _GUILE + MEDICINE = y_
+* _INTELLECT + MEDICINE = y_
+* _POWER + MEDICINE = y_
+* _PRECISION + MEDICINE = y_
+* _SPEED + MEDICINE = y_
 
 # PILOT
-Maneuvering and navigating starships, rovers, aircraft, and other vehicles.
-* _Performing evasive maneuvers = MANEUVERING + PILOT_
-* _Manually plotting a course = MIND + PILOT_
+Enables a character to 
 
-# SCIENCE
-Knowledge about scientific fields such as biology, physics, or chemistry and their leading theories.
-
-* _Recognizing scientific concepts out of context = SENSE + SCIENCE_
-* _Researching an anomaly = MIND + SCIENCE_
+## Example uses:
+* _GUILE + PILOT = y_
+* _INTELLECT + PILOT = y_
+* _POWER + PILOT = y_
+* _PRECISION + PILOT = y_
+* _SPEED + PILOT = y_
