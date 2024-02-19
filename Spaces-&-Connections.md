@@ -20,7 +20,9 @@ Not all spaces and connections are of equal size. Some are so narrow that only s
 The connection between spaces may be vertical, and gravity may present an obstacle to the connection. Additionally, the elevation difference offers a strategic advantage to characters with the high ground, allowing them to ignore the lower space's cover and potentially granting them their own.
 
 ### Illumination
-If a space is not well-lit, characters apply a [downgrade](making-rolls#upgrades--downgrades) to attempts to see or attack targets in the darkness. Appropriate talents or equipment may allow the character to illuminate the space or detect the target through other means.
+If a space is dimly-lit, characters apply a [downgrade](making-rolls#upgrades--downgrades) to attempts to see or attack anything in the space.
+
+If a space is in darkness, characters are considered [blinded](conditions#blinded) to anything happening inside it, applying 2 downgrades to attempts to see or attack anything in the space.
 
 ### Cover
 Some connections are less easy to see through than others, such as doorways and windows, or there may be large obstructions such as furniture. Characters apply an [upgrade](making-rolls#upgrades--downgrades) to any roll against being detected or attacked by anyone through these connections. Characters who are flying or at a higher elevation might be able to see over cover for adjacent spaces.
