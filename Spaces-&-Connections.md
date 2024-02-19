@@ -3,7 +3,7 @@ All adventures have to take place somewhere, and whether that be the cramped int
 # Spaces
 Spaces are the areas which characters, items, and scenery inhabit. They can be as small as a closet or as large as a field, or anywhere in-between. Each space should represent a distinct, definable area within the world, but there does not need to exist a physical barrier between two spaces for them to be divided. For example, the street may be a separate space from the sidewalk.
 
-Every character within the same space is close enough to reach one another without expending any [movement](action-phases#movement-phase), within range to engage each other in melee, render medical assistance, or flank around any cover. Dangers with areas-of-effect, such as grenades or hazards, will affect everyone in the space.
+Every character within the same space is close enough to reach one another without expending any [movement](Movement-&-Action#movement-phase), within range to engage each other in melee, render medical assistance, or flank around any cover. Dangers with areas-of-effect, such as grenades or hazards, will affect everyone in the space.
 
 If one space feels too vast or too separated for these things to be true, subdivide it into smaller spaces. These changes can even be made on-the-fly as events in the game may create new hazards, obstacles, or connections.
 
