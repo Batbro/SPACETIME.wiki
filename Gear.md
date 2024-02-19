@@ -17,13 +17,13 @@ What the item accomplishes when used successfully.
 Some items are finite in their usage and must be recharged or restocked. Items with Power (PP) can fully recharge in just 1 hour, but refilling kits requires procuring additional supplies.
 
 ## Range
-The optimal distance at which to use the item. Items may be used outside of this range with [disadvantage](Making-Rolls#advantage--disadvantage), up to double this value.
+The optimal distance at which to use the item. Items may be used at up to double this range with a [downgrade](Making-Rolls#upgrades--downgrades) applying for each extra space of distance.
 
 ## Damage
-If the item is a weapon, this is how much it hurts.
+How much damage weapons inflict.
 
 ## Defense
-Some items force the target to make a defense roll, imposing an additional [condition](condition) on the target if they fail.
+Some items force the target to [defend](defenses) themselves, imposing a [condition](condition) on the target if they fail.
 
 ## Price
 The average market price for a new one of these items, listed in [Credits (C)](credits).
