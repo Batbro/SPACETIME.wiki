@@ -27,6 +27,7 @@
     * [Xel](Xel)
     * [Robots](Robots)
   * [Attributes](Attributes)
+  * [Defenses](Defenses)
   * [Skills](Skills)
   * [Carry](Carry)
   * [Talents](Talents)
