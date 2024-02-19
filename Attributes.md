@@ -1,19 +1,16 @@
-Attributes are measures of a character's natural aptitudes. They are measured in die sizes, which are used for [making rolls](making-rolls) with that attribute.
+Attributes are measures of a character's natural aptitudes, and their various strengths and weaknesses in how they approach challenges. They are measured in die sizes, which are used for [making rolls](making-rolls) with that attribute.
 
-# BODY
-Body is a measure of a character's physical fitness and fortitude. It's used to perform actions that require exerting or withstanding great force, such as contests of strength or endurance. It also determines a character's ability to resist and recover from injuries.
+# GUILE
+Guile is a measure of a character's wits, cunning, charm, and shrewdness. It enables to a character to more effectively sneak, hide, bargain, deceive, persuade, sabotage, and more, whenever the challenge tests the character's ability to be duplicitous or tricky.
 
-# MIND
-Mind is a measure of a character's logical reasoning and memory. It's used to perform actions which require using one's intellect or education, such as applying first aid, repairing technology, or analyzing data.
+# INTELLECT
+Intellect is a measure of a character's knowledge, memory, logic, and reasoning. It enables a character to more effectively study, decipher, investigate, deduce, and more, whenever the challenge tests the character's ability to be cerebral or analytical.
 
-# MOBILITY
-Mobility is a measure of a character's dexterity and reflexes. It's used to perform actions that require skillful and nimble movement, such as dodging, sneaking, and climbing.
+# POWER
+Power is a measure of a character's strength, vitality, and resilience. It enables a character to more effectively lift, push, jump, grapple, endure, smash, and more, whenever the challenge tests the character's ability to be physical or forceful.
 
-# SENSE
-Sense is a measure of a character's perception and intuition. It's used to perform actions that require awareness and quick processing of information, such as aiming weapons, noticing small details, and deducing people's intentions.
+# PRECISION
+Precision is a measure of a character's accuracy and dexterity. It enables a character to more effectively aim, throw, catch, shoot, manipulate, and more, whenever the challenge tests the character's ability to be accurate or deft.
 
-# SOCIAL
-Social is a measure of a character's charisma and communication skills. It's used to perform actions that require interpersonal skills, such as haggling over prices, lying to someone, or blending into a crowd.
-
-# LUCK
-Luck is a measure of a character's good fortune, and it is not used for any actions. The Luck die is used for [critical successes](Making-Rolls#criticals) or to break ties between players.
+# SPEED
+Speed is a measure of a character's reflexes, agility, and hustle. It enables a character to more effectively run, dodge, rush tasks, act before others, and more, whenever the challenge tests the character's ability to react or be quick.
