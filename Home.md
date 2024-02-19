@@ -9,7 +9,7 @@
   * [Making Rolls](Making-Rolls)
     * [Difficulty](difficulty)
   * [Spaces & Connections](Spaces-&-Connections)
-  * [Action Phases](action-phases)
+  * [Movement & Action](Movement-&-Action)
   * [Damage](Damage)
     * [Damage Types](Damage-Types)
   * [Conditions](Conditions)
