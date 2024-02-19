@@ -17,4 +17,4 @@ During the action phase, each character can take one action, usually something c
 
 A character can forgo their action for this phase to instead move 1 space, provided they can move and are not blocked in that direction.
 
-A character may prepare actions during this phase to be triggered upon stated conditions any time before their next action phase turn. These prepared actions are lost if the character moves or takes any other action.
+A character may prepare actions during this phase to be triggered upon stated conditions any time before their next action phase turn. These prepared actions are lost if the character moves or takes any other action before triggering them.
