@@ -26,7 +26,6 @@ How much damage weapons inflict.
 Some items force the target to [defend](defenses) themselves, imposing a [condition](condition) on the target if they fail.
 
 ## Price
-The average market price for a new one of these items, listed in [Credits (C)](credits).
 
 # Gear Tables
 
