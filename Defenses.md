@@ -12,7 +12,7 @@ Used when the character needs to quickly dodge out of the way of the danger.
 * _SPEED + EVADE = Dive out of the way_
 
 # RESIST
-Used when the character needs to withstand or endure something, or to resist injury when the character takes damage.
+Used when the character needs to withstand or endure something, or to [resist injury](damage#damage--injury) when the character takes [damage](damage).
 ### Example uses:
 * _INTELLECT + RESIST = Avoid getting disoriented_
 * _POWER + RESIST = Withstand pain_
