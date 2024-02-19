@@ -13,11 +13,25 @@ If the character's roll beats the action's [difficulty](difficulty) by 8 or more
 # Upgrades & Downgrades
 Sometimes a roll's outcome is influenced by circumstances outside of the character's abilities. In these situations the Narrator may apply upgrades or downgrades to the roll.
 
-When a roll is upgraded, add an additional d4 to the roll and sum up only the two highest results. If more than one upgrade applies, step up the size of the d4 for each one, to d6, d8, d10, or a maximum of d12.
+When a roll is upgraded, add an additional d4 to the roll and sum up only the two highest results. If more than one upgrade applies, step up the size of the additional die for each one, to d6, d8, d10, up to a maximum of d12.
 
-When a roll is downgraded, add an additional d12 to the roll and sum up only the two lowest results. If more than one downgrade applies, step down the size of the d12 for each one, to d10, d8, d6, to a minimum of d4.
+When a roll is downgraded, add an additional d12 to the roll and sum up only the two lowest results. If more than one downgrade applies, step down the size of the additional die for each one, to d10, d8, d6, down to a minimum of d4.
 
 Upgrades and Downgrades cancel each other out. As an example: if a roll would have 3 upgrades and 1 downgrade applied to it, it would have a total of 2 upgrades, and the player would add an additional d6 to the roll, summing the two highest results.
+
+|Total Upgrades/Downgrades    |Die to add|Sum      |
+|-----------------------------|----------|---------|
+|5 Upgrades                   |d12       |2 highest|
+|4 Upgrades                   |d10       |"        |
+|3 Upgrades                   |d8        |"        |
+|2 Upgrades                   |d6        |"        |
+|1 Upgrade                    |d4        |"        |
+|0                            |--        |--       |
+|1 Downgrade                  |d12       |2 lowest |
+|2 Downgrades                 |d10       |"        |
+|3 Downgrades                 |d8        |"        |
+|4 Downgrades                 |d6        |"        |
+|5 Downgrades                 |d4        |"        |
 
 # Assisting Rolls
 When one character wants to help another, they may attempt an assisting roll. Players should describe how their characters are using their skills to aid their ally's action.
