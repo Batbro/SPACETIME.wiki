@@ -5,7 +5,7 @@ In order for a roll to succeed, the sum of the two dice must be greater than or 
 # Criticals
 If both dice land on 1, the result is a critical failure. The character not only doesn't accomplish their goal, but their attempt is counterproductive in some manner.
 
-If the character's roll beats the action's [Difficulty](Difficulty) by 8 or more, the result is a critical success. The character not only accomplishes their goal, but does so in spectacular fashion and with an additional positive effect.
+If the character's roll beats the action's [difficulty](difficulty) by 8 or more, the result is a critical success. The character not only accomplishes their goal, but does so in spectacular fashion and with an additional positive effect.
 
 # Upgrades & Downgrades
 Sometimes a roll's outcome is influenced by circumstances outside of the character's abilities. In these situations the Narrator may apply upgrades or downgrades to the roll.
