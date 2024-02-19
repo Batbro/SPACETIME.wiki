@@ -1,16 +1,16 @@
 # You Will Need
 
 * ## This Wiki
-     Obviously
+     For rules reference.
 
-* ## The Commander
-     One person takes on the title and responsibilities of Commander.  They are the lead storyteller who establishes the setting for the adventure, roleplays every non-player character, provides obstacles and rewards, and resolves all disputes. They do a lot, so please be nice to them.
+* ## The Narrator
+     One person takes on the title and responsibilities of Narrator, who establishes the setting for the adventure, roleplays non-player characters, provides challenges and rewards, and adjudicates the rules.
 
 * ## 3-6 Players
      The players will create and play characters that serve as the protagonists of the adventure. Everything they do in the story will be done through this character's actions, and only they can say what those will be.
 
 * ## [Dice](Dice)
-     Most rolls require 2 dice, so each player having at least 2 of each size is recommended.
+     Most rolls require 2 dice, so it's recommended each player has at least 2 complete sets. If a third die is needed, it's encouraged to lend or borrow one from another player or the Narrator.
 
 * ## [Character Sheets](character-sheet)
      At least one for each player.
@@ -25,17 +25,8 @@
 * ## Maps
      Star systems, planets, cities, everywhere the adventure goes!
 
-* ## Grid & Miniatures
-     For those who want tactical gameplay and combat.
-
-* ## Tokens
-     For tracking [pools](pools) or other resources.
-
 * ## [Item Cards](Item-Cards)
      For tracking [gear](gear). Index cards can work too.
 
 * ## Starship Sheet
      If the characters have one.
-
-* ## Clock
-     For tracking [time](Time).
