@@ -18,9 +18,9 @@ A held character cannot move from their current space until they break free.
 A character that is prone can only move a maximum of 1 space per phase, and they cannot move to block anyone. Standing up from prone costs 1 space of movement or 1 action.
 
 # Restrained
-A restrained character cannot move from their current space, and they suffer a downgrade to all SPEED and EVADE rolls.
+A restrained character cannot move from their current space, and they suffer a [downgrade](making-rolls#upgrades--downgrades) to all [SPEED](attributes#speed) and [EVADE](defenses#evade) rolls.
 
 # Stunned
 
 # Unconscious
-An unconscious character cannot move or take any actions. They are largely unaware of their surroundings, cannot EVADE, and apply 2 downgrades to all SENSE rolls.
+An unconscious character cannot move or take any actions. They are largely unaware of their surroundings, cannot [EVADE](defenses#evade), and apply 2 [downgrades](making-rolls#upgrades--downgrades) to all [SENSE](defenses#sense) rolls.
