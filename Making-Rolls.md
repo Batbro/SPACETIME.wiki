@@ -1,3 +1,6 @@
+# When to Make a Roll
+
+# How to Make a Roll
 Rolls are always made with at least two dice, one taken from a character's [attributes](attributes) and another from either one of their [defenses](defenses) or one of their [skills](skills). The Narrator will tell the player which ones are most appropriate for the situation, but there is some flexibility in this, and players are encouraged to look for clever ways to apply their character's particular strengths.
 
 In order for a roll to succeed, the sum of the two dice must be greater than or equal to the action's [Difficulty](Difficulty), set by the Narrator before the roll is made.
