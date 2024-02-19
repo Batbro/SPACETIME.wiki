@@ -1,21 +1,28 @@
 # Damage
-When a character is hit by an attack or a hazard, they take damage. The character must make a roll of 2dBODY against a difficulty equal to the total amount of damage they currently have.
+Characters take damage when they are hit by attacks or suffer from hazards.
 
-If this roll is a success, they are not injured, but the damage remains. If this roll fails, they take an Injury, and all damage currently on the character moves onto that injury. The next time the character gets hit, their total damage starts again at 0, since all of the previous damage is now on the injury.
+When a character takes damage, add it to the total in their first unmarked injury slot, then make a POWER + RESIST roll to resist getting injured. The difficulty of this roll is equal to the total damage in the injury slot.
 
-# Injuries
-Each injury is a downgrade applied to a randomly-selected one of the character's [attributes](attributes). The same attribute cannot be injured twice. If a character has 3 or more injuries, they are [Downed](Damage-&-Healing#downed--dead).
+If this roll is a success, they are not injured, but the damage remains. If they take more damage, add it to this total and repeat the roll with the adjusted difficulty.
 
-# Downed & Dead
-A downed character is unconscious, unable to move, take action, or react. If they take damage again in this state, they die.
+If this roll fails, mark off the injury slot. The next time the character takes damage, start a new sum in the next injury slot and repeat the process.
 
-Despite many miraculous advances in medical technology, there is no return from death. Dead characters are permanently removed from play.
+When the third injury slot is marked off, the character is [downed](Damage#downed).
 
-A downed character may be restored to consciousness by reducing them to 2 or fewer injuries.
+# Downed
+A downed character is prone and virtually helpless. They can muster the last of their strength to either move one space or to take one action, but doing so will render them unconscious immediately afterwards.
+
+If character takes damage while downed, they die.
+
+There is no return from death; dead characters are permanently removed from play.
+
+A downed character can be restored by removing at least one of their injuries.
 
 # Healing
-Damage may be removed from either injuries or characters by resting or using medical supplies.
+Damage may be removed by resting or using medical supplies.
 
-For every 6 hours spent resting, a character may heal 2dBODY damage.
+Damage may be recovered at a rate of POWER + RESIST damage per hour spent resting.
 
-If all damage is removed from an injury, it is healed and goes away.
+If all damage is removed from an injury, it is healed and can be unmarked.
+
+Medical attention can reduce recovery times, a successful MEDICINE roll against a difficulty of the damage in an injury slot allows the patient to heal POWER + RESIST damage from that injury.
