@@ -4,7 +4,7 @@ Backgrounds may influence how certain NPCs react to characters, some may be favo
 
 A character's background can also color the kind of information they'll receive from the Narrator. An engineer may know something interesting about how an exotic spaceship is put together, while a pilot would have a better understanding of how it controls.
 
-Characters pick 2 backgrounds each at [character creation](creating-a-character).
+Characters pick 2 backgrounds at [character creation](creating-a-character).
 
 # Backgrounds
 
