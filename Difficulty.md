@@ -2,7 +2,7 @@ All [rolls](making-rolls) have a difficulty, set by the Narrator based on how co
 
 If the roll's result is greater than the difficulty by 8 or more, they achieve a [critical success](making-rolls#criticals).
 
-The following table provides some rough guidelines for gauging and setting a roll's difficulty:
+The following table provides some rough guidelines for setting a roll's difficulty:
 
 |Difficulty|#|
 |----------|-----|
