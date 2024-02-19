@@ -7,7 +7,7 @@ A character that is blinded cannot see. Attempting any action that requires sigh
 A character that is deafened cannot hear. Attempting any action that requires hearing by using another sense applies 2 [downgrades](making-rolls#upgrades--downgrades) to the roll.
 
 # Encumbered
-A character becomes encumbered when they exceed their [carry](carry) capacity. Their [movement](action-phases#movement-phase) is reduced by 1 space and they apply a [downgrade](making-rolls#upgrades--downgrades) to all [SPEED](attributes#speed) rolls.
+A character becomes encumbered when they exceed their [carry](carry) capacity. Their [movement](Movement-&-Action#movement-phase) is reduced by 1 space and they apply a [downgrade](making-rolls#upgrades--downgrades) to all [SPEED](attributes#speed) rolls.
 
 # Held
 A held character cannot move from their current space until they break free.
