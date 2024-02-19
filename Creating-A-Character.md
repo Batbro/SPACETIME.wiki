@@ -1,5 +1,5 @@
 # 1. Select A [Species](Species)
-All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Copy the character's species, base attributes, defenses, [carry](carry), and talents from the species' page.
+All species have unique strengths, weaknesses, and abilities, but they all hold great potential within them. Copy the character's species, base [attributes](attributes), [defenses](defenses), [carry](carry), and [talents](talents) from the species' page.
 
 # 2. Determine [Attributes](attributes)
 
