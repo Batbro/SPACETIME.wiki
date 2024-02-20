@@ -6,7 +6,7 @@ A character's background can also color the kind of information they'll receive 
 
 Characters pick 2 backgrounds at [character creation](creating-a-character).
 
-# Backgrounds
+# List of Backgrounds
 
 ## Academic
 Students, professors, archivists, and other scholars.
